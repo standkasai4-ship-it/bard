@@ -1,0 +1,5487 @@
+Signature-Version: 1.0
+Created-By: Android Gradle 8.7.2
+SHA-256-Digest-Manifest: MaDgm4WAX4I1FkDEIg8doUXZh7+t1iUnyGabLzI8Ym0=
+X-Android-APK-Signed: 2
+
+Name: AndroidManifest.xml
+SHA-256-Digest: f7z6iL4Mzd8eDIsrNzXOzaDysiQal4d3pCx/I1/JTvA=
+
+Name: DebugProbesKt.bin
+SHA-256-Digest: f1VLL3ND49UIB8KI6Qz30xG64Fz+tJnIVlR2zwEcJAM=
+
+Name: META-INF/androidx.activity_activity-ktx.version
+SHA-256-Digest: yZ/NhH5EfMMN6/wUa0s7W6vZHFZs00PJG0IUBF5qDuY=
+
+Name: META-INF/androidx.activity_activity.version
+SHA-256-Digest: W8Y4bLXEhpzp9Ri3mdMfcYyi0zuacb+b+BqNPwCP9n8=
+
+Name: META-INF/androidx.annotation_annotation-experimental.version
+SHA-256-Digest: EzM0+E5iHHuwy1qvYlX203WLBvPdKME6UghaYpvIwfw=
+
+Name: META-INF/androidx.appcompat_appcompat-resources.version
+SHA-256-Digest: d8qnGN0xpQnZXwhik1KeeAcyufb6b2l+Ods8bsHKkVE=
+
+Name: META-INF/androidx.appcompat_appcompat.version
+SHA-256-Digest: YwDR0Rxo15s+KFBZKd2nWg6Xm4mF+YmpBoHOItYOSoU=
+
+Name: META-INF/androidx.arch.core_core-runtime.version
+SHA-256-Digest: Xk4gTfXbSoRbgEIAb7dJD1H+qZ+KHFOrQAuZz81pi5U=
+
+Name: META-INF/androidx.core_core-ktx.version
+SHA-256-Digest: 91wpDgmJ9uH/C3xMKr/D16Lb6Nb8k7UCpVegLe4sivU=
+
+Name: META-INF/androidx.core_core.version
+SHA-256-Digest: ESBoeSxnc3VF5oAcSuMGNrSwIB2YgXiCyLKHYSlExCA=
+
+Name: META-INF/androidx.cursoradapter_cursoradapter.version
+SHA-256-Digest: 9NVKlG7NeVnMyrB1WgWyxDka/xV6GCB5Deq12PVcRHg=
+
+Name: META-INF/androidx.customview_customview-poolingcontainer.version
+SHA-256-Digest: u+D8iUhvf2LL17kUSDHW7+NYUmhmj8Goy2no/8GUqVk=
+
+Name: META-INF/androidx.customview_customview.version
+SHA-256-Digest: sBXfV6fOpm4gx92kOvMmYlDyT3/2yEwDvZwNUXog7ZY=
+
+Name: META-INF/androidx.datastore_datastore.version
+SHA-256-Digest: bw0RAnqAIByxRjrIR/5oHek28rwYkzX2n8Y7nXD0Rks=
+
+Name: META-INF/androidx.drawerlayout_drawerlayout.version
+SHA-256-Digest: ev1cdi6MfVTvsmeg4DxA2GqCIaAFtLjdawfK+SddtJ0=
+
+Name: META-INF/androidx.fragment_fragment.version
+SHA-256-Digest: XOxJH0HTExpYdpZxeT4M31LfNDBw0xZZsrJwbI+o1PM=
+
+Name: META-INF/androidx.interpolator_interpolator.version
+SHA-256-Digest: cXcB/K2AKR4NBsyLxMJm/YrOYXNSLW1iPNN+HpKtyZ4=
+
+Name: META-INF/androidx.lifecycle_lifecycle-livedata-core.version
+SHA-256-Digest: E8cIYkEealcOFzxGMg5xhOnTbk7g3W9ZU1dM703OTUQ=
+
+Name: META-INF/androidx.lifecycle_lifecycle-livedata.version
+SHA-256-Digest: /Q3gyGgaokN1fug5gDx1+yKezMDXo2Vw1G+aBmBmIcs=
+
+Name: META-INF/androidx.lifecycle_lifecycle-process.version
+SHA-256-Digest: ahLk6mEKqUdVMJ6ZdNUyycR/32MLgXP5MXyfqtvXaO4=
+
+Name: META-INF/androidx.lifecycle_lifecycle-runtime-ktx.version
+SHA-256-Digest: I0FT+P4hWLbUWH8hjmSO0D91UFYNG/vFGO/jw4rbKVI=
+
+Name: META-INF/androidx.lifecycle_lifecycle-runtime.version
+SHA-256-Digest: 8meXHK6M6JVL79XSrLYCvI3YWHkNe0BmbQI91mzrLgg=
+
+Name: META-INF/androidx.lifecycle_lifecycle-service.version
+SHA-256-Digest: GP1BISkCn9SwHq5BR1E/5szAZlpPkKvRSxQRFEgLwRw=
+
+Name: META-INF/androidx.lifecycle_lifecycle-viewmodel-ktx.version
+SHA-256-Digest: udQDSiGNC1J2qI1v9JhJzEpZOBVMXcnpa15JQlczIwg=
+
+Name: META-INF/androidx.lifecycle_lifecycle-viewmodel-savedstate.versi
+ on
+SHA-256-Digest: J14A0CzPS3jnxvXmft5e5quhAiDrSqRpOYPoieF6KwM=
+
+Name: META-INF/androidx.lifecycle_lifecycle-viewmodel.version
+SHA-256-Digest: AY+3dVTJ6a9piGPUjPhrAQ/YtLGcC/LSJw9V3Yewj/I=
+
+Name: META-INF/androidx.loader_loader.version
+SHA-256-Digest: U/8Mggt0wI0pqD9haINJnmP8D0bZQQ02nLntwOd7zfc=
+
+Name: META-INF/androidx.profileinstaller_profileinstaller.version
+SHA-256-Digest: pnNtSzot9NG0OYXc82DsaO8bLbqoTy5Hcpe9+upL6oY=
+
+Name: META-INF/androidx.recyclerview_recyclerview.version
+SHA-256-Digest: tgz88PCFxSfdPnfHJ2qD9ta7k/Cs2mP4VPz4+D48BH0=
+
+Name: META-INF/androidx.room_room-runtime.version
+SHA-256-Digest: LlmvsuEBHFIcRHIxMijG+rPD39PPNaAKk2GEmxUDZWM=
+
+Name: META-INF/androidx.savedstate_savedstate-ktx.version
+SHA-256-Digest: OPCbHb9nW72R1aYIlZ5RRtofCHa5yWpOYpiNXNMkZ+s=
+
+Name: META-INF/androidx.savedstate_savedstate.version
+SHA-256-Digest: oUrCOrSuWLFGZkgyZ1Kl35SmYjcht2O7omY+RLYD8JU=
+
+Name: META-INF/androidx.sqlite_sqlite-framework.version
+SHA-256-Digest: aCJOhS+HkQabjHUDW+K6kcmUF2rG4DmEoBKLMBldhNM=
+
+Name: META-INF/androidx.sqlite_sqlite.version
+SHA-256-Digest: owcdBnhbHq2Nu7180bRozZDs541a6544myaIgfk3SCE=
+
+Name: META-INF/androidx.startup_startup-runtime.version
+SHA-256-Digest: WApCl2ZQ73cErBtpLBlMhj7v1xXQneilC5gXW/J6Ld0=
+
+Name: META-INF/androidx.tracing_tracing.version
+SHA-256-Digest: JH1h4G4PJTQ7Lfk4BRGypl727qvMGl63/MF/nb+FB0Y=
+
+Name: META-INF/androidx.transition_transition.version
+SHA-256-Digest: gjoARiujTTgSBt8HXgfryXayYDG9q3qbEnK1p7LvxBM=
+
+Name: META-INF/androidx.vectordrawable_vectordrawable-animated.version
+SHA-256-Digest: wqCaKhd9lUrhrwsPIu2b0kz+XlDwwNZPH+9GyrRtU+E=
+
+Name: META-INF/androidx.vectordrawable_vectordrawable.version
+SHA-256-Digest: SxJ5Gle3gvkgInXn6Ufnwb2kXx0fr2pgozqmeXMTFOs=
+
+Name: META-INF/androidx.versionedparcelable_versionedparcelable.versio
+ n
+SHA-256-Digest: s/0pgtuKcRTX+BvAcqcODytXp6q48QathsOscGo3Zzg=
+
+Name: META-INF/androidx.viewpager2_viewpager2.version
+SHA-256-Digest: AXJIctqyiKsCpX7+gkXjvTDx3/yqxSbZhzyazrrPefQ=
+
+Name: META-INF/androidx.viewpager_viewpager.version
+SHA-256-Digest: vU90lQInBk3t53YggAT4tlv1ISvSbqeBYu+DYpKtTeQ=
+
+Name: META-INF/androidx.webkit_webkit.version
+SHA-256-Digest: cHi74OiKhUJT5DeHcVajBCnTpZpD3JMmWW57aipDhH4=
+
+Name: META-INF/androidx.work_work-runtime-ktx.version
+SHA-256-Digest: ytBXvcj8QOWcr1CmszKU/MjQE4rKSIn278dFeBwS0oI=
+
+Name: META-INF/androidx.work_work-runtime.version
+SHA-256-Digest: 1LFow1SwTotQ0Egu175ykwJyooW/HU+TZX3zOHglb+g=
+
+Name: META-INF/com/android/build/gradle/app-metadata.properties
+SHA-256-Digest: kP/X3HlWwYTAXttf83X8ebFcxLKickHBZym8CorV6wQ=
+
+Name: META-INF/com/ironsource/adapters/yandexadapter/verification.prop
+ erties
+SHA-256-Digest: OntcLbtlnax+wk+o0Mb2wm0Tec0EVENrm97hHJnegbE=
+
+Name: META-INF/kotlinx_coroutines_android.version
+SHA-256-Digest: WrwvG1dlXBDo+l6OUx7RvnZySNm8nnKhjZqtPe9yV64=
+
+Name: META-INF/kotlinx_coroutines_core.version
+SHA-256-Digest: WMiDZRbFfBa51tSYjNXwPtwxNWTwizmSAlqXS+/Qd3o=
+
+Name: META-INF/services/kotlinx.coroutines.CoroutineExceptionHandler
+SHA-256-Digest: mtzAhgWWbt+0H02kt4daMxSOhqxKfAGqpoJ3TAIFR3Q=
+
+Name: META-INF/services/kotlinx.coroutines.internal.MainDispatcherFact
+ ory
+SHA-256-Digest: CvpiKzNhVHqONkAL//lJVL9QOZGQGXeAZRDX9l7tM4E=
+
+Name: META-INF/version-control-info.textproto
+SHA-256-Digest: bGPYrKSsmb5tpmtltqs82gWayRJtXwCM3VXJFk8mnb8=
+
+Name: assets/ad-viewer/245.2c89b6e7.js
+SHA-256-Digest: k3wiiUTlZad1/1+7mHDNmf06AWf1DII9IEhrmFgfF34=
+
+Name: assets/ad-viewer/3.8b9677aa.js
+SHA-256-Digest: bfnytlJojwF2Ue5DjRdhvTuBq2pM3qHXIDb026+lK9I=
+
+Name: assets/ad-viewer/44.db5552a9.js
+SHA-256-Digest: oCBs+wbqduC9/hB9zgtt5TBdFKcpNa8vUHbgIbvjgwo=
+
+Name: assets/ad-viewer/ad-viewer-vendors.aa8108b8.js
+SHA-256-Digest: fpu2rODZwwqZ86C2T/UL9rrv9P748Ro6wZTwLs4HNl8=
+
+Name: assets/ad-viewer/ad-viewer.v1.37.1-ad-viewer.html
+SHA-256-Digest: 1npATSOO2tDDVOPnX/N9RqI0J3mPyI2pR+bTjzyGI/g=
+
+Name: assets/ad-viewer/adViewer.3ac112b9.js
+SHA-256-Digest: rrQ+Amjl8dwdHCx/fOUcaXOAnzoVqMozNcF64LBbrWc=
+
+Name: assets/ad-viewer/config.ad-viewer.json
+SHA-256-Digest: QRU2m2UT1TwCVg7amVrK3/GDPX+ckBYYuAZqckXfnUQ=
+
+Name: assets/ad-viewer/da_DK.2e412e42.js
+SHA-256-Digest: odejWyZV4J4JTsET3OBe3+yZxHj9YwCIx1Yx8jQTjKw=
+
+Name: assets/ad-viewer/de.5221b25b.js
+SHA-256-Digest: ExD0kACaUWPolumQwOorKW7cHH0gyJTKQFm3Z0wVpVA=
+
+Name: assets/ad-viewer/es.a1bb1dd4.js
+SHA-256-Digest: 8AOVD0z/Rz15OARrgtVwKFvVRdjWr3OhrJgREyxdeAM=
+
+Name: assets/ad-viewer/fi.9d322d2f.js
+SHA-256-Digest: cC2WPpd9Foew4zG+dka2OhPU9saLoB+ee6szOiIyW1Y=
+
+Name: assets/ad-viewer/fr.c87f7f8c.js
+SHA-256-Digest: Az3UHnh75aJi5GTaJtHW8x6aCJH/ofABv9aP78ueYWk=
+
+Name: assets/ad-viewer/is.cf86432c.js
+SHA-256-Digest: TyDcmSBEjo9hVEd4rewBb8W94IepNzQcseD8xodO9Ew=
+
+Name: assets/ad-viewer/it.f54da851.js
+SHA-256-Digest: 7UidKoY3LhMeXW7+redDZPnxYGQ0GKjms7PlMPTd6iE=
+
+Name: assets/ad-viewer/ja.9957fa62.js
+SHA-256-Digest: HlWvh99SwjnUWp2feR3uDT3sTMum1I2d9Z66exjemPI=
+
+Name: assets/ad-viewer/ko.5d69c609.js
+SHA-256-Digest: +68AdvXKrGQ52inhW29k+5f4RyhAWqHPTKw3AZbei4k=
+
+Name: assets/ad-viewer/lt.2eaf757f.js
+SHA-256-Digest: ABtrS9vWllctyWQ3ri01wiDqtUgATxM0FjhPaxUArlk=
+
+Name: assets/ad-viewer/mraid.0.0.6.js
+SHA-256-Digest: JDewwvoNFpgQ5zGpqQtbXjV8A/Kq5wQkflssX8hXmlg=
+
+Name: assets/ad-viewer/nb.9ce7e5f8.js
+SHA-256-Digest: FXCfDalnaL3NkumLDrrO7S/RiMtGM9f4g+Y43yLjO8c=
+
+Name: assets/ad-viewer/omid-session-client-v1.js
+SHA-256-Digest: JeeQSpruKPh+gx0RodNKQAhTIh8gT/R/K6AACIexFCI=
+
+Name: assets/ad-viewer/omsdk-v1.js
+SHA-256-Digest: t0sqQXK1rvI0WsORZ8t2z51NZIYOhC50iFnI9CoetY8=
+
+Name: assets/ad-viewer/pt.6cff0ff1.js
+SHA-256-Digest: DZtjmNdDHPsJ4aQBcYPN5R11+WZvY2P1KmNSnvYD4M8=
+
+Name: assets/ad-viewer/pt_BR.040a0dc0.js
+SHA-256-Digest: qAkfOjUWgpWeAK9IYrjZZyQ9n7o4dG99Ixvy8mP5SNA=
+
+Name: assets/ad-viewer/ro.bfcd1d07.js
+SHA-256-Digest: W/z9vH4pVzJZpb5W7M7RfRjriBsKDmoe77LEF8m4lZA=
+
+Name: assets/ad-viewer/ru.8befa1d9.js
+SHA-256-Digest: FOYJd9cZ0cszjWCBB3y79BONfdCBT6LI2gV1Y5pz6Kg=
+
+Name: assets/ad-viewer/sv.f2e50e63.js
+SHA-256-Digest: QebumT5rAOwpHGXCp/dJx4NQC6IH+OGhqwGAiaHz5LU=
+
+Name: assets/ad-viewer/tr.a4b783ac.js
+SHA-256-Digest: y12Tx7Cp5z0OIA6Ge9S0MkMALblVvjtz7p88lo2vjL8=
+
+Name: assets/ad-viewer/zh_Hans.1cbe8a79.js
+SHA-256-Digest: iDRhfXsx7AL1gj7cwcSlr+8YdEZJH8p+WgKmlaiycKI=
+
+Name: assets/ad-viewer/zh_Hant.94192f5b.js
+SHA-256-Digest: pBMScaXvfOHRqDJXWp2gtj6XpEEAUofn43e6zuZiUCw=
+
+Name: assets/dexopt/baseline.prof
+SHA-256-Digest: 3h3q/QNBJaPEw0g1vkMnadzV0Ao7Q5HtZm2U5eKoKWw=
+
+Name: assets/dexopt/baseline.profm
+SHA-256-Digest: JVZ32d7zsNMbKMxqvomiL+ZES2jhWPxvNp8vEKP53cM=
+
+Name: assets/fonts/unifont.ttf
+SHA-256-Digest: de0ioY4h5nZeVUKZGcxENitzJTF+7efxg7bxPnjX6vo=
+
+Name: assets/layers/bear.json
+SHA-256-Digest: vPj7RecEO9sVGaSDjUUBVzAbkHDHqyxm/hoNSK0REio=
+
+Name: assets/layers/beardad.json
+SHA-256-Digest: nsUzKBMQ6b8291LqojNcoKxIHTGNq7bE2c8dZPXL3Tc=
+
+Name: assets/layers/bearmom.json
+SHA-256-Digest: fc93SzC9F9aZDWG8MIruE+cNlWrylvQyTQuZPHMKv0s=
+
+Name: assets/layers/bearsanta.json
+SHA-256-Digest: sCd7MQPXQCrdzFckCjf/4iNNfIlV1f6keSwIVk5uvHY=
+
+Name: assets/layers/bearsister.json
+SHA-256-Digest: 7n+X2t/DzQnXKAuSXKoQhnDdGeT5TmEpZJIEj2rfces=
+
+Name: assets/layers/bearuncle.json
+SHA-256-Digest: AifjfGEFc3t6MIh9jMqs3KZel2Okjdx+fhU4VJH8vW0=
+
+Name: assets/layers/cell.json
+SHA-256-Digest: jhXFoug8C8PCJZpLoUJh65O3ny7IAscfpUwQUXirh+Q=
+
+Name: assets/layers/lwp_bg1.json
+SHA-256-Digest: Ru6OogufHEDLXfyg44hA8JwCpJxnftQ0MoUtg/q80TQ=
+
+Name: assets/layers/lwp_bg2.json
+SHA-256-Digest: PHXT8w7FRMgXQc2lPSIXg937NiZYtpRgDmoqE3tyWqg=
+
+Name: assets/layers/lwp_bg3.json
+SHA-256-Digest: PLcSLGVxtbEiawlwf8m71Ltzw1M1DG7micZC5PvAk98=
+
+Name: assets/layers/lwp_controls.json
+SHA-256-Digest: Fw9nCklQ9LhRnO691on+NeLSCO1Pgyvs/ZTE1xX+DTU=
+
+Name: assets/layers/motel.json
+SHA-256-Digest: xYmmJwIW9tGlrcF9SPQkUKgIwuLywTz43/nHCMTW1xU=
+
+Name: assets/layers/motel_cemetery.json
+SHA-256-Digest: yEkfX+gvHxCj10HNSymu7Hsi3yBQpR0KVdcJzQBR2j8=
+
+Name: assets/layers/motel_day.json
+SHA-256-Digest: KovQ1WoyAxwe5OdYiQ96ibr41McA8PUB3bl7/BBBx2c=
+
+Name: assets/layers/motel_east.json
+SHA-256-Digest: fgCHRjb9AXQew0cElTLlCFNB6Nnao08C4WFuszrfd1E=
+
+Name: assets/layers/motel_west.json
+SHA-256-Digest: EHnfrKy84YWM7LZp+oP1zsJhR2+H8KP6KdPVbXQD5PY=
+
+Name: assets/layers/room_101.json
+SHA-256-Digest: Nt6JKSC0tRwYtS12w1nuDYxUjGgtPYjz58/dS7NQCN8=
+
+Name: assets/layers/room_102.json
+SHA-256-Digest: sOJShDFToNy6PrfCBM9ZFEmeexw9b77b7PnPLdLUxyc=
+
+Name: assets/layers/room_103.json
+SHA-256-Digest: +hMtXIiH604EJaMpp8Ysif7mM8BT8Ao/tsYzJgVNgwA=
+
+Name: assets/layers/room_104.json
+SHA-256-Digest: nifNrysjkT4hyReti+reBMnXnwB9LXKcDbC9hBX7N84=
+
+Name: assets/layers/room_105.json
+SHA-256-Digest: GoRdlklIMXmX8p5q6LhBRURAc5fk5QEf/IwPkiKEMUU=
+
+Name: assets/layers/room_106.json
+SHA-256-Digest: jFLwkqyOLKFQ17lKu+LSsqZsfeSbieSzVDNnOvSNLuY=
+
+Name: assets/layers/room_107.json
+SHA-256-Digest: T7v6O/h2tQTfFJKdbazuqUxERMxn8WaUTHfUEYOpFBI=
+
+Name: assets/layers/room_crypt.json
+SHA-256-Digest: 3wnmMztSSBzHC80bNswASnMkTmRJQnzBD7xFe4sC3Rs=
+
+Name: assets/layers/room_laundry.json
+SHA-256-Digest: 0UFxyleywQJGA5e49CEvZWOtxXqgsBQPeCXylRvaa+M=
+
+Name: assets/layers/room_reception.json
+SHA-256-Digest: VSH3Vuh+9SUkJXrw3+wfCKzHBhJO4ropnTOQyAEVcpI=
+
+Name: assets/layers/room_repair.json
+SHA-256-Digest: vC5AkYSv0KeJx4mQbilmC+lyvw8wF1JGqGzZ9MGNY+8=
+
+Name: assets/layers/room_shop.json
+SHA-256-Digest: h7qjLGLSDRZBolqCSs62EqTJ7Vh7h6t6YS8EFzEgBHo=
+
+Name: assets/layers/room_store.json
+SHA-256-Digest: PVeIGwohbqkrsRgxXdwgnYLmZLKV/f/cHmpwnJtEWPw=
+
+Name: assets/layers/room_unlock.json
+SHA-256-Digest: uHH5akbBVeivYObj31KAcxgXbh1AwmRKN9jRQcnvoVY=
+
+Name: assets/layers/scene_diary.json
+SHA-256-Digest: g2fF48V4QwxCqMXzqHPFXAXuLS3SkLL7dBA2Bj3wBmA=
+
+Name: assets/layers/scene_intro.json
+SHA-256-Digest: VRnMmYC361JRqR4Q41eDANpajn181Y9Aojlismc/Cnk=
+
+Name: assets/music/darkness.wav
+SHA-256-Digest: v5izlkdJ3cAyg70mt+YsZOp0IGaBbpSGT9TC5qUAgVw=
+
+Name: assets/music/salut.wav
+SHA-256-Digest: d3dDFG0ccy+zXIbpBLB9c09Gay7j/Wl+HlkF148dVNc=
+
+Name: assets/music/snow.wav
+SHA-256-Digest: yL/C+EFR201+wj0TTVdJ9fi/otn6HNEFP/6BrLdfcZ8=
+
+Name: assets/music/tick.wav
+SHA-256-Digest: HmqZeyIkIrP218km33qG7U7CM2c7DeFt587fJuLdNIs=
+
+Name: assets/music/typing.wav
+SHA-256-Digest: PuV1G2Ydr1liPBLEizui9zwVQ8uQ0CvtpbtUiSF2HOM=
+
+Name: assets/music/voice1.wav
+SHA-256-Digest: 5IlDKf4aqJJjxv9hu/70o/2wwwADaN6RDx8SozfXkso=
+
+Name: assets/music/voice2.wav
+SHA-256-Digest: Im265HHeYWU6saYZ/XmzchbEdpnd2NDfbNXkyVJUKUU=
+
+Name: assets/music/voice3.wav
+SHA-256-Digest: WfRoU8ny3mVl4dX7fk60w3gAi5xyDcwfNY/di6A+pfs=
+
+Name: assets/music/voice4.wav
+SHA-256-Digest: D7SMQQK2E7z2bRjtXchKv0Tj+HTx8sYRlRGqzDeKNlk=
+
+Name: assets/particles/electro.par
+SHA-256-Digest: WN5z31d/HOPnfXC3d8jMVcCriBpFeDC9IvBSjzsUUQA=
+
+Name: assets/particles/particle.png
+SHA-256-Digest: V+p01NmMdF+U8zcJOlhSSkfFbaLphVaol0ADbtxAh7I=
+
+Name: assets/particles/salut.par
+SHA-256-Digest: a4jRT+PXBiUpUKi0mKkuZmb1ZyTvEZ7giE/Rl7QXO8A=
+
+Name: assets/particles/snow.par
+SHA-256-Digest: XP5KZTiaCW72Yx8iXfPkE6YFQaRAi5X+xQ/HtOQx3TI=
+
+Name: assets/shaders/base.vert
+SHA-256-Digest: g21Kt2DzEye8ptnLXXmexL9rCw63uim7++lXUmlVxWg=
+
+Name: assets/shaders/dist.frag
+SHA-256-Digest: sr1luNgum7ZNKYadEPAdmIIIeuGoi14Blxrrp3zEGC8=
+
+Name: assets/shaders/edge.frag
+SHA-256-Digest: Uz40WLs9KWg0l/OlsSfFY6MlvoFbPNBV1xfv7cUWY10=
+
+Name: assets/shaders/outline.frag
+SHA-256-Digest: tYaJe31YQzB62G78FlER9vpbdEuxKfMG4vYsM0mUXqo=
+
+Name: assets/sounds/alarm.wav
+SHA-256-Digest: ATkz/vFnUy9X78Jj9iMuQo1xlJ+Lfve8ifQZUxqUIgU=
+
+Name: assets/sounds/ambient.wav
+SHA-256-Digest: AIBs0im7q6Sw9EoqawrzO8wr9kkkzWwOTZgMZJY6OzI=
+
+Name: assets/sounds/bells.wav
+SHA-256-Digest: vOwOfaoltwlFmum7t6ztap0Gl+2rMErcx14SrZ0IFYA=
+
+Name: assets/sounds/boing.wav
+SHA-256-Digest: s783aNs8NdJjAVLcS9FUKTuVFHaZxnP2Ec/Y1rj9KQs=
+
+Name: assets/sounds/breath.wav
+SHA-256-Digest: dZXD1g8aonPOTnKW9kSZU28o72mry5Mf1wjmPyNKips=
+
+Name: assets/sounds/camin.wav
+SHA-256-Digest: oUj253//rDjebTPkn96cs2tXvsmVTU6XYrEexn4biWY=
+
+Name: assets/sounds/camout.wav
+SHA-256-Digest: NIhgwX2O/4RWPjhB3kMwBBoiRTz9scx7uaEzS7FKSxY=
+
+Name: assets/sounds/cell.wav
+SHA-256-Digest: d3KSpqW5RWD+OF17pa2DuUnTYe/z0YNPVO8HqaTP8Gg=
+
+Name: assets/sounds/clock.wav
+SHA-256-Digest: bhccZTUz24WapNXrG119vzxFAzLk9B3Fc/HqE/k0GIo=
+
+Name: assets/sounds/crunch.wav
+SHA-256-Digest: rCioIfjFtjsLxmwAP2Cu1sjE9SyR3EGkAsIffDm6x5M=
+
+Name: assets/sounds/desktop.ini
+SHA-256-Digest: GiWi2nKHpHVTQSj/uxwty/TF6BUm75U1Bmdbhxz8Zdg=
+
+Name: assets/sounds/electro.wav
+SHA-256-Digest: XpdwOXAW2PPnXNSaWjECbDXkuAnfgSFXNrPXrJOGzcw=
+
+Name: assets/sounds/evil.wav
+SHA-256-Digest: 48R9qinp9TZbXT+frPP0bW38Ae0MwldK0l4glf03bGQ=
+
+Name: assets/sounds/fan.wav
+SHA-256-Digest: MppOWpoCB5pBoEeQnvgzzd97pYZMUsMCn4/ezBoGA94=
+
+Name: assets/sounds/fear.wav
+SHA-256-Digest: pVHlDaozMM3J5ycWuHgjIu4fqsmr8RJtby34jhgrtT4=
+
+Name: assets/sounds/fix.wav
+SHA-256-Digest: bd4+uM3lHssJlw7JI17P4sozv6dfSf70MUsUb6V9wmk=
+
+Name: assets/sounds/fsnow.wav
+SHA-256-Digest: rKiCOY5USFzGVRKPqtANgvlbTthLVWy5L+gWgALhtfw=
+
+Name: assets/sounds/hangup.wav
+SHA-256-Digest: cd+pFh1jt7PEANDqXgoRDkR8uC9rxVWEbilQt9jDOM4=
+
+Name: assets/sounds/haunted.wav
+SHA-256-Digest: j7Jksa92oEC6GWVZlcE9J9PV98+d7hUXnkf4ExLUGAI=
+
+Name: assets/sounds/hihihi.wav
+SHA-256-Digest: 37Tez3hahDlFT0v/5QYy8GDbly8iH7B7/5QUFjzEFcw=
+
+Name: assets/sounds/hohoho.wav
+SHA-256-Digest: SedAEd+ij/lEDz19S3N01Lj4pogf3jv9m6DnKDu+Boo=
+
+Name: assets/sounds/hoot.wav
+SHA-256-Digest: Dnx4eDxWy0h+/btJqBgjf46xVWZskUZ5yCTc97xYiok=
+
+Name: assets/sounds/jal.wav
+SHA-256-Digest: lmsGXRVj2Ne0N68TWlOJHhEfrb4DFvx2ecWwZ7Mst9w=
+
+Name: assets/sounds/knock.wav
+SHA-256-Digest: eMgBZXAnju+MLr+MG5hKUcTz9pUWNk5Q2em4O9kybFE=
+
+Name: assets/sounds/kuku.wav
+SHA-256-Digest: ehMKyEy+9rl2/wJIo5uX6INyaM5p7yL785fqBwv1QU8=
+
+Name: assets/sounds/lock.wav
+SHA-256-Digest: dK69kVm5LCHv/OhtpEN9p37P7t+KvqKZSKqvsNF4/oI=
+
+Name: assets/sounds/locked.wav
+SHA-256-Digest: 5Pp+qSyGQhtR3w5psu0OQXD6bWSxoDPnKhaGWaFCrNA=
+
+Name: assets/sounds/melody.wav
+SHA-256-Digest: 9O1B+IqYJFafkn6E85+cmraxWiIDpdE5xYTGYi/9t6M=
+
+Name: assets/sounds/noise.wav
+SHA-256-Digest: /EfmV88MYcXTHzoWbWLQYamH8Qcs0adEtnMwcgHYfVQ=
+
+Name: assets/sounds/paper.wav
+SHA-256-Digest: hM207db8u2nGwHLmN2juMRIK4jGgOc/uvA/h8lIBtAE=
+
+Name: assets/sounds/phone.wav
+SHA-256-Digest: jPL/mJ6LNEqSIXd11DT3YYWRKxsELMCYz+MgIs2jBlM=
+
+Name: assets/sounds/projector.wav
+SHA-256-Digest: xNOnHcOIStbaQOW+mcpo6t0+vjaShQ7uXHObC0UzdfA=
+
+Name: assets/sounds/roar.wav
+SHA-256-Digest: r80tocVkYaL/KJjpnQJSuIphAVYvq12G/O2985dHGuw=
+
+Name: assets/sounds/silence.wav
+SHA-256-Digest: VwrPhnRbWe0UBuBaD1T042bQo+JLN1OJNYUdxBAUG6E=
+
+Name: assets/sounds/skrip.wav
+SHA-256-Digest: k4Rdt+qVQlH92J7x8JGGtcEXW3WNLtH0ElPF36mwaxs=
+
+Name: assets/sounds/sneeze.wav
+SHA-256-Digest: gAUp9uVpAyt0v5O81Gzp+h1+wlpJuk9aaNo4+bb7gaA=
+
+Name: assets/sounds/steps.wav
+SHA-256-Digest: s9lQjKN2+96eotHZoR2tJp7+l9g8srC0Bx9ljqVA908=
+
+Name: assets/sounds/switch.wav
+SHA-256-Digest: 6DXuRZ/ndGyHsEMK4D3dHYH2VYlJOl9VqDj7Z8NWTXw=
+
+Name: assets/sounds/tictac.wav
+SHA-256-Digest: fvYg0xta18CZUtuYlrx7BoFsC6Cc/j97wYFP44lpSRA=
+
+Name: assets/sounds/tv.wav
+SHA-256-Digest: kqmwPaQzQHWq9r6WzTdkDzHksK6cG4POR55uhuCmbrw=
+
+Name: assets/sounds/whoosh.wav
+SHA-256-Digest: 5kQo6r/261jbqc1BT7Kk0IiOT2JVFNfOd9EcXpmdn8c=
+
+Name: assets/steam_appid.txt
+SHA-256-Digest: cIVbLVrS/d2Y8jxNsMrCnieThkgRqW5jiU8faXD7fy8=
+
+Name: assets/text/strings.properties
+SHA-256-Digest: KP6OxelTRNK+IVsiZ9OrhZ4uMvA+AtSad8HnUrnNL4A=
+
+Name: assets/text/strings_cs.properties
+SHA-256-Digest: rwjgokPKsdABy/1fVWrTDEV73dE/buNxBtsy3ckEThs=
+
+Name: assets/text/strings_ja.properties
+SHA-256-Digest: 9I6rb4W1Hhr7wOjt0C1/zYnWjvVrY/N4NzlXQW+tnz8=
+
+Name: assets/text/strings_ko.properties
+SHA-256-Digest: zGxi0HMBk9jMTA/ErGpmDt0mQlHyafu7uqTdO12N2Ks=
+
+Name: assets/text/strings_ru.properties
+SHA-256-Digest: GmQzILayAQFGvF0sd5bjsEP5mp+/sr5e/IYVvxdRG8g=
+
+Name: assets/textures/bear/bear_body.png
+SHA-256-Digest: 2swoy1krsuagzZhu64CgM+x3TvjeErO6wzDjvgLTdow=
+
+Name: assets/textures/bear/bear_ears.png
+SHA-256-Digest: f4hTDTSNQFBvb9h27iAS8F1HEr1fsUaUWD/82uELEDc=
+
+Name: assets/textures/bear/bear_face.png
+SHA-256-Digest: ra2wgujXXGhn6VhQT924EvnHO90HzsPoOIFQCd8aSJA=
+
+Name: assets/textures/bear/bear_head.png
+SHA-256-Digest: seIRrEdJfuwvtfluZ1JrWDCvaZnzA3+0rML4pYCt40Y=
+
+Name: assets/textures/bear/bear_left_eye.png
+SHA-256-Digest: spcu2M6TnkvOrw8qr4SbMkukHPuRrWRrM6e1WN38STI=
+
+Name: assets/textures/bear/bear_left_hand.png
+SHA-256-Digest: 64xglSLhHwYhaWN20l+0ro1gnEozLnwKSfaGnhAroLo=
+
+Name: assets/textures/bear/bear_legs.png
+SHA-256-Digest: QjT2ryzjIuDfmB3fnAjbxCqErgwg8/7XeRVBDIrGdQM=
+
+Name: assets/textures/bear/bear_nose.png
+SHA-256-Digest: hMVk8vqJcqA1Fyv4HXss8+2xIb1OJiamtYFKb3ROjGE=
+
+Name: assets/textures/bear/bear_patch.png
+SHA-256-Digest: K2XFRFXwvzukuH5yKwHryonD1VdlHvwV5DMppPzEeEE=
+
+Name: assets/textures/bear/bear_right_eye.png
+SHA-256-Digest: aKXtVOp/qBVx3U2zbu+B4V+ep60lpW0Ni+PqnGAQeYE=
+
+Name: assets/textures/bear/bear_right_hand.png
+SHA-256-Digest: 63eG+bhk8YDRgNekT8AYwA1l1+sFfrru2aMsS02m+GI=
+
+Name: assets/textures/beardad/bear_body.png
+SHA-256-Digest: y8FO2G5gpZbECA0I2Pfl9KCZWzz6MZWU2hNHck8n4YM=
+
+Name: assets/textures/beardad/bear_ears.png
+SHA-256-Digest: FzRfBp4NrsE8BBFsd1hDXkfMPgw4cCZMFCywdMyfepE=
+
+Name: assets/textures/beardad/bear_face.png
+SHA-256-Digest: v9Aha/osG4u+NKw7J2FrJPP1HoyhaBcxt9JJeM1RXD8=
+
+Name: assets/textures/beardad/bear_head.png
+SHA-256-Digest: /JexRuByekJU2SLZVJ0xgX/GaY1/awja/juyAsOLFkA=
+
+Name: assets/textures/beardad/bear_left_eye.png
+SHA-256-Digest: UIqNc051SSfT7OzeASOf2QJ0rmBpPmkLUfOkIufQQEM=
+
+Name: assets/textures/beardad/bear_left_hand.png
+SHA-256-Digest: sn2nhwmxET3jTRW/jGwK5S+cv6vHxcHs1UMkiXN2+k0=
+
+Name: assets/textures/beardad/bear_legs.png
+SHA-256-Digest: bf5btJ/bYge8ZuabZT28yTlQgqx514geG6pBpZ2Gq5g=
+
+Name: assets/textures/beardad/bear_mask.png
+SHA-256-Digest: oWZzXoogE6coKwt8rGnS9J7y7EEZxyIvMhiqATfrYiU=
+
+Name: assets/textures/beardad/bear_nose.png
+SHA-256-Digest: hkCQahTGW/N/v3ygaUoKFyF/sjdUOv4yao0FBlk1kZk=
+
+Name: assets/textures/beardad/bear_right_eye.png
+SHA-256-Digest: 4JMbGt05VeRvQhWuh0PRpF2gFTJ9gIGZk8ZIbZITHEQ=
+
+Name: assets/textures/beardad/bear_right_hand.png
+SHA-256-Digest: PGAB1Z6KpirZfbmyEFQylblDRHJ3cdiZLQznwQsIT3M=
+
+Name: assets/textures/bearmom/bear_body.png
+SHA-256-Digest: CHbBcxgryfN7vQ/KDQuTDeFCI6/f+eeXOrNHcDEgCwo=
+
+Name: assets/textures/bearmom/bear_ears.png
+SHA-256-Digest: GQ7bmhIpeXo9jsIeW1Dx766eyg74S6dUJ+h++Np9PNk=
+
+Name: assets/textures/bearmom/bear_face.png
+SHA-256-Digest: +AJVjelKFApUpKuaax6pHtu71v88lOpmjPS6khBENf4=
+
+Name: assets/textures/bearmom/bear_head.png
+SHA-256-Digest: x+bCO5if+v8t4d7vhBEANLbZPPdL/6bYbp40tnPWCdI=
+
+Name: assets/textures/bearmom/bear_left_eye.png
+SHA-256-Digest: PT2cVLTodcz0z5gATRTRo3RSCOLq5sC8VJP16ep6zSM=
+
+Name: assets/textures/bearmom/bear_left_hand.png
+SHA-256-Digest: qIBTG8JKbTQkyiRcvw+3yuLE7bX0U6wMrilVBfpbM6w=
+
+Name: assets/textures/bearmom/bear_legs.png
+SHA-256-Digest: aOLPmeA+eQsIyL8vBFHFamq5WGGqqlwdPAnLBmcbD10=
+
+Name: assets/textures/bearmom/bear_nose.png
+SHA-256-Digest: JQHYzYRI8UmCSVyNN9/TfyZ+/acSMpB/ZEYBVwZy1do=
+
+Name: assets/textures/bearmom/bear_patch.png
+SHA-256-Digest: U8CP2I45FVEPfbJiX/YDfTKF9X/MLkpYE1CzllrpPIM=
+
+Name: assets/textures/bearmom/bear_right_eye.png
+SHA-256-Digest: 3z6+NuKgBaZdxJ9B4gv1VJGXQkR+UB8x83f7HaN6HZA=
+
+Name: assets/textures/bearmom/bear_right_hand.png
+SHA-256-Digest: 70U994UXK62NA3IpRnjw3UAPhEcQgxv9IQsxkqGrLU8=
+
+Name: assets/textures/bearsanta/bear_body.png
+SHA-256-Digest: vF37sle7oz1sxU7zaKEEaEbW/tqMbAsmvZqP8tn6aAY=
+
+Name: assets/textures/bearsanta/bear_ears.png
+SHA-256-Digest: bc6oNavtVvvnn/VD/BSbgv5tOqwbc1ntWs0Cdnhk5Z4=
+
+Name: assets/textures/bearsanta/bear_face.png
+SHA-256-Digest: bc/jkgy1YQDc5NIWsw9QveCLf2yABkAXdQuD4tiZQy4=
+
+Name: assets/textures/bearsanta/bear_head.png
+SHA-256-Digest: y/Khni23Hk+MML69mPiB3kueBhTFzfmBVGRd97lbh5k=
+
+Name: assets/textures/bearsanta/bear_left_eye.png
+SHA-256-Digest: rlNbxkQjtMCB289IKTweyyK9W3/vpiE72cUA20aCllk=
+
+Name: assets/textures/bearsanta/bear_left_hand.png
+SHA-256-Digest: Z4EInqv96mYpbaGB1nPMU07pqVZtagQy5Ru1xH/k/68=
+
+Name: assets/textures/bearsanta/bear_legs.png
+SHA-256-Digest: rOEIk2J8X+hvJb7uLYYCdtLbxz+gnWVH4xLIBBHDmrs=
+
+Name: assets/textures/bearsanta/bear_nose.png
+SHA-256-Digest: VJl5B3q+kpTvLKkC8rWojyl3Br5bqVXJ4Lqq2Do06KE=
+
+Name: assets/textures/bearsanta/bear_patch.png
+SHA-256-Digest: LeqeoFMKx0XpgMgGFGSpIsisoIhydLtdT8RReuG+K+g=
+
+Name: assets/textures/bearsanta/bear_right_eye.png
+SHA-256-Digest: FSg1q/oTIDAw+Tf6f9xl/KS8c91Be4q9NOv2+zp7NzY=
+
+Name: assets/textures/bearsanta/bear_right_hand.png
+SHA-256-Digest: JSK1E/m+TxYZP2SmtXsRr9CgXYTt2jh/4AtsL3ewNRE=
+
+Name: assets/textures/bearsister/bear_body.png
+SHA-256-Digest: bTI5jtEv0JoaIfPsZXhvCr1WKnDfQXNNp67TqgOOOWM=
+
+Name: assets/textures/bearsister/bear_ears.png
+SHA-256-Digest: 7FzaQrGQtZnEmm3E/94skOfszaKYgZv5U4+H86RxokI=
+
+Name: assets/textures/bearsister/bear_face.png
+SHA-256-Digest: tAYyy6v1FLOTvSvR+fqo0aygPHlhPw28UYzeLfNrL20=
+
+Name: assets/textures/bearsister/bear_head.png
+SHA-256-Digest: 7hwVtxioyVxK4rzMIpEI7pEaHWJfHtaPVEYtkoQ5MwE=
+
+Name: assets/textures/bearsister/bear_left_eye.png
+SHA-256-Digest: DEGD0M1LInLrmPanz1wgsgmiLJbxIOj8iASWIGTu3R4=
+
+Name: assets/textures/bearsister/bear_left_hand.png
+SHA-256-Digest: eV537YXTXQ/Iw/ug1c7Rn45JUOku5fT2yMuqINuCb04=
+
+Name: assets/textures/bearsister/bear_legs.png
+SHA-256-Digest: 6ZZP5O2aH401zWYsvGxwXa8SrWGm5DPyiAvFuErx0Ok=
+
+Name: assets/textures/bearsister/bear_nose.png
+SHA-256-Digest: EJ9Skk6YASFayJBagFsLsZ8XTnPuzx0fJnbXwl0a4aU=
+
+Name: assets/textures/bearsister/bear_patch.png
+SHA-256-Digest: PwfWUgDboFcIE447MBPVNVaEdVTaVxwYiN8HqygahvE=
+
+Name: assets/textures/bearsister/bear_right_eye.png
+SHA-256-Digest: ueQm2QrgGl4pH4vVvezg53aHaibbvpF09Rr71tsb1ng=
+
+Name: assets/textures/bearsister/bear_right_hand.png
+SHA-256-Digest: /LXYq6ldja4JxU4sB5qTm27YUxAG9TW95VS9/Y3amu4=
+
+Name: assets/textures/bearuncle/bear_body.png
+SHA-256-Digest: QkeEgqBySW3AnkW9OHRDbSxiuPE58Ajy0yZtEf1VbFM=
+
+Name: assets/textures/bearuncle/bear_ears.png
+SHA-256-Digest: SbM1jTf+DvkgIDIfugQaRlNW2tiMA0K6XTn53A4JmFw=
+
+Name: assets/textures/bearuncle/bear_face.png
+SHA-256-Digest: 9SBPmLjunb5PJelmxEqGWRFvM5E2fjH9Ya1yhg2dy5g=
+
+Name: assets/textures/bearuncle/bear_head.png
+SHA-256-Digest: QsmVKyNSbpDKe504zGQWHvK6G0hksPcHT1YJOvIc/h4=
+
+Name: assets/textures/bearuncle/bear_left_eye.png
+SHA-256-Digest: 8QSA/0w54rUe3qaS170eikvpmzou1ljskUwX1cGQa5Y=
+
+Name: assets/textures/bearuncle/bear_left_hand.png
+SHA-256-Digest: iNzX24i35MZbfT+O8QMa7qkO4kM5065HUmbI1Ie/LBc=
+
+Name: assets/textures/bearuncle/bear_legs.png
+SHA-256-Digest: OhszlmCe59PLCea3NtYMtu7NabrUvV/+NjtKODP4G8o=
+
+Name: assets/textures/bearuncle/bear_nose.png
+SHA-256-Digest: qfKpodizWFaSjLgnf17hA16WC0haovh3UPCwGodHAVE=
+
+Name: assets/textures/bearuncle/bear_right_eye.png
+SHA-256-Digest: RZP/SEBrHJ/8vXBs6Whu+3MA7KiDxLQ8aU3REsc6Fck=
+
+Name: assets/textures/bearuncle/bear_right_hand.png
+SHA-256-Digest: UBCDcuG2D2MB4p6/nTFWJmXA9K+4eWx4Ia6tVrxC56Y=
+
+Name: assets/textures/cell/cell_battery.png
+SHA-256-Digest: J3KURWWfmdFIU+Ea+uMVId6GUh5W8XVNSRafZBUUQ24=
+
+Name: assets/textures/cell/cell_bell.png
+SHA-256-Digest: RtpIATqlmugXoiTw+9Hed1LNZBpltVdzFTPUrFuxNbE=
+
+Name: assets/textures/cell/cell_body.png
+SHA-256-Digest: SS6ydQ7nQctn5MjX8towFM+yKNTbk6pHT54V5cwVIRU=
+
+Name: assets/textures/cell/cell_confirm.png
+SHA-256-Digest: pC9ked2e0QxOJWlurIFqOIj1DPcwx0/fn5/G4nKTVVE=
+
+Name: assets/textures/cell/cell_confirm_no.png
+SHA-256-Digest: S1F1DAN6258/OXQSb4gbAjXflGS2BmG6Sq75uIOZSJk=
+
+Name: assets/textures/cell/cell_confirm_text.png
+SHA-256-Digest: ktoTrIjGTozVZpFprDLs1rJ4MUW5ieTYD40T18uJOok=
+
+Name: assets/textures/cell/cell_confirm_title.png
+SHA-256-Digest: I3SiV2xIrIyrrV7nv9H1q9MToJSGzgo2hon4FwFXBIo=
+
+Name: assets/textures/cell/cell_confirm_yes.png
+SHA-256-Digest: iOle0UwWG58Yhk8mSnohxwDWqNI2XuevdjZWTEmXaPc=
+
+Name: assets/textures/cell/cell_down.png
+SHA-256-Digest: xJKsAiWUQCqp57iysnXYNq0kjcJANQzx5ExKfJCS4rg=
+
+Name: assets/textures/cell/cell_grid.png
+SHA-256-Digest: fezW0UJovzYOLKrfuJRHG9FIKv/TiwrcsjlBsoCDfGE=
+
+Name: assets/textures/cell/cell_icon.png
+SHA-256-Digest: b8vE3yMCNJdPPBezRyAIwc5qcBy/PWyuMJzdTi8vKeQ=
+
+Name: assets/textures/cell/cell_ind.png
+SHA-256-Digest: MgmXuSAStumfbI0aWQc52SGzqv2NawrLrmm5mUAFN8Q=
+
+Name: assets/textures/cell/cell_label_message.png
+SHA-256-Digest: 6fYuIeWQKbgnMM6zxHkWMqfdxrMYf5P7zIoJ6VGODic=
+
+Name: assets/textures/cell/cell_label_sender.png
+SHA-256-Digest: Bquph+AKJcuufQT5gi5ikm8zrGdXYbX/41uR4zgN2EQ=
+
+Name: assets/textures/cell/cell_label_time.png
+SHA-256-Digest: WL/CRqmrj4MKQS2GjYAa6y0JcZEq/P7k36WA9qWkhY0=
+
+Name: assets/textures/cell/cell_light_ind.png
+SHA-256-Digest: ywl+/7icKYo/JnxAAInGjnoek8BfgK2sr+N9K8taStA=
+
+Name: assets/textures/cell/cell_light_screen.png
+SHA-256-Digest: aBrTofzSk6aGc3sFrF6vcGPRzy9aRE+9FPQo5uUaKDo=
+
+Name: assets/textures/cell/cell_msg.png
+SHA-256-Digest: uunW4xp9ACg9yikPNTkaCV407b1PQgHco26Ksw1fPGY=
+
+Name: assets/textures/cell/cell_signal.png
+SHA-256-Digest: wjwP2eeQvIn4Gy+uygNKI7iHgo0FBDoyZK8G7t9uI2o=
+
+Name: assets/textures/common/black.png
+SHA-256-Digest: ntBjwxx6SPfHrg3UZQOYbOzhOdDTPC/BT5N3BnOjRlk=
+
+Name: assets/textures/common/border.png
+SHA-256-Digest: Er0u1ifC7WfnZsFijSgFZqRueq+Ba1WtEOYqzn/0UNM=
+
+Name: assets/textures/common/borderh.png
+SHA-256-Digest: LwxusyAVfpDG6YM88Ki8kHwODqqePlAsADe86USL2v8=
+
+Name: assets/textures/common/flashlight.png
+SHA-256-Digest: k2V3DDYNQ+L6vrca2OkUSPpvqiWe1i36LlAkOH+1hu0=
+
+Name: assets/textures/common/flashlight2.png
+SHA-256-Digest: ZHVcFvyNck9F00UkCYEzlszDnwUs1c1qaavfkUU4MPM=
+
+Name: assets/textures/common/iwin.png
+SHA-256-Digest: bRVLXfuowhDKJGhuWMsG3WcEWK5UlwsGVmOCLJWbuak=
+
+Name: assets/textures/common/noise.png
+SHA-256-Digest: r5rFGj+6kItzlXSG7zjzcRlVTZOnQHAv51PuJfS0SHk=
+
+Name: assets/textures/common/time1.png
+SHA-256-Digest: 90OD7ysZcrh6QIpQwBN8sio52FQOuyq9nrPLa3UfJmI=
+
+Name: assets/textures/common/time2.png
+SHA-256-Digest: Ton2j5AqDnONaCOVe/v4mVf9WNeP3VReHHinIaKUpUY=
+
+Name: assets/textures/lwp_bg1/ambience.png
+SHA-256-Digest: Jt02GmNzeJVqLaet/TS43FD4kYgVIZ6yFGWvDHiVQcw=
+
+Name: assets/textures/lwp_bg1/light_lamp1.png
+SHA-256-Digest: i3h6Wwc0clm+myWC+SGIg6Pd60wxZ1WDJZFDwfAkYjA=
+
+Name: assets/textures/lwp_bg2/ambience.png
+SHA-256-Digest: huXwGcxBPXL/sbn06ybjI7Ah81uoVenNaqPPWuuIvio=
+
+Name: assets/textures/lwp_bg2/elka.png
+SHA-256-Digest: IVI0k5C7SRPVobblJxetNxssB1z505HOgLcDrcdYAh4=
+
+Name: assets/textures/lwp_bg2/gift.png
+SHA-256-Digest: aT/GLBoIUKivRqGCxUF2yLtEu+otmD/C2xh7NjzptrY=
+
+Name: assets/textures/lwp_bg2/gift2.png
+SHA-256-Digest: PemXC5dVvSf4/7rMu1kRCqOeR31peznN/Q6qr0jf/Y8=
+
+Name: assets/textures/lwp_bg2/lamp3.png
+SHA-256-Digest: rbcumQZzdY7tBfDIFuEVG6A/reQCJY+CBISUvbD22+0=
+
+Name: assets/textures/lwp_bg2/light_lamp0.png
+SHA-256-Digest: QtfQ630p8RmolnBCPEgy3YQZsAahLJ00f4GrMPnLKhc=
+
+Name: assets/textures/lwp_bg2/light_lamp1.png
+SHA-256-Digest: Skbp2gJNN0clGHyh2A5OHpVgYq/iM95DOQImWEW/8x4=
+
+Name: assets/textures/lwp_bg2/light_lamp2.png
+SHA-256-Digest: PnEkOSW+djx8ND3YhnhB/o/UGIDMbRcORgTXb5ek7Uw=
+
+Name: assets/textures/lwp_bg2/nightstand2.png
+SHA-256-Digest: ax1uI/pvX0B2cA3Qi8Ift2DCnB14pfkEXZl20SvGJHU=
+
+Name: assets/textures/lwp_bg2/shadow_gift.png
+SHA-256-Digest: 2IiLbYsGUg1/vXWO5zfNk7+psjq5ywf8d8wwXII+Df0=
+
+Name: assets/textures/lwp_bg2/shadow_gift2.png
+SHA-256-Digest: nkn5OpjwZwj8EdXwS25t0/U30M7g3QzxO437KPxt4jo=
+
+Name: assets/textures/lwp_bg2/shadow_nightstand2.png
+SHA-256-Digest: RGMJxCPIJ+fye72xmnUTdia58+E0wK+uKvp1y4oWT+A=
+
+Name: assets/textures/lwp_bg3/ambience.png
+SHA-256-Digest: yJ260t78p6BwgTtP4+CUcDPWGpRuzasKgmcQ4ATiJjk=
+
+Name: assets/textures/lwp_bg3/light_lamp1.png
+SHA-256-Digest: 22JYBZFmnJThq0Ce65Y+tpbwVd0gcPHOYXWAKmiUzgM=
+
+Name: assets/textures/lwp_controls/arrow_back.png
+SHA-256-Digest: c0zUEG4n5cQRI1/H6Vx5CRB8rxiV8OX6ZVqqgU69x8o=
+
+Name: assets/textures/lwp_controls/arrow_left.png
+SHA-256-Digest: CLYKrnvS0ylYRuFdB2RZhcBKk1fefYPMl2W/DFKy1ig=
+
+Name: assets/textures/lwp_controls/arrow_ok.png
+SHA-256-Digest: mPZFLJjYSOf0pL6wiVXOdZs7p0V8FIBSiPIpII+7ol8=
+
+Name: assets/textures/lwp_controls/arrow_right.png
+SHA-256-Digest: BpSS2s/cf+GHxlZf4VLrxsaCLSicd0aTVZOT8VS8W9M=
+
+Name: assets/textures/motel/alarm1.png
+SHA-256-Digest: D3gJOYT1bnWs1KjQ5W/Z2Q1rc2S/aUHrORnbAE0OHC4=
+
+Name: assets/textures/motel/alarm4.png
+SHA-256-Digest: SvQRvMZOqYB4jzzQEzXpsVeYd7XSX8aR7CSvuQ/WgOY=
+
+Name: assets/textures/motel/ambience.png
+SHA-256-Digest: f2LZZY891nloobxzEVTUqvueSAbG7aClw4pmWWgN0io=
+
+Name: assets/textures/motel/arc.png
+SHA-256-Digest: BER3neBlWryHuQo5xyWnI12Hr7zhNNUpTY5oHYfwRPc=
+
+Name: assets/textures/motel/back_alarm2.png
+SHA-256-Digest: eJrISaXBcNs3g8UTTcuw8CyCa4jEzQWcgpsDvxJJ1MQ=
+
+Name: assets/textures/motel/back_alarm3.png
+SHA-256-Digest: DVCZlks3RF93x6r+8ul1Dv5kOwRtweoStppB4eja1cw=
+
+Name: assets/textures/motel/back_door_motel_east.png
+SHA-256-Digest: fT4EdkVyGpgylBzLc3drlSM0MeozgdoS1fRJmCjvd24=
+
+Name: assets/textures/motel/back_door_motel_west.png
+SHA-256-Digest: KeGQ1Jk9pl68e0A7p/AIThFIA+DBangAAOBKEC0gQIg=
+
+Name: assets/textures/motel/back_door_room_106.png
+SHA-256-Digest: tdEiKsRHLLEg1NqFzv8fTwcJx8clLUNywBCIo/hjh8Y=
+
+Name: assets/textures/motel/back_door_room_107.png
+SHA-256-Digest: z5EIFbHXEzIqXWI02i76rSiRsUQNuQLrhLLaVK6AVmk=
+
+Name: assets/textures/motel/back_light1.png
+SHA-256-Digest: aZWMnYGn5lI7XFQCDnuPkPMNr/NOYZoahhYQBaIntG8=
+
+Name: assets/textures/motel/back_light2.png
+SHA-256-Digest: o0jR/U4E6guu/FISnUtfQr2SxJlQ9kOyiLyqyb8gMgk=
+
+Name: assets/textures/motel/back_light3.png
+SHA-256-Digest: CUNIRBOPwa9vkX06ea25aUirtnfTL9Uouf/1XANgzQA=
+
+Name: assets/textures/motel/back_light4.png
+SHA-256-Digest: nqMDeLWpWibjMdRuYJHDA+opBWpM6oIzInf9tdDt+5U=
+
+Name: assets/textures/motel/back_light_lock_room_106.png
+SHA-256-Digest: Trn1eH9SFpB0BN5DrZytHMO7Z77dXf72O134ykrxXfc=
+
+Name: assets/textures/motel/back_light_lock_room_107.png
+SHA-256-Digest: 6b7lDxdtbXzQ2cY3ecTZG/nD9zi/15HWRVra0zQU0FY=
+
+Name: assets/textures/motel/back_light_motel.png
+SHA-256-Digest: xIZY8qPR7VzYLCKTNsdlj7JgJp42idVzDMYIAuozfZU=
+
+Name: assets/textures/motel/back_shadow_wall.png
+SHA-256-Digest: yw0JpaV+po39fsU6Hu3AyW+N/8vSCTfkPpZHK7MX7ac=
+
+Name: assets/textures/motel/back_window1.png
+SHA-256-Digest: 8VU3tgpg4KjCd81ma+e4Qom1f3d/8etsfzgDe73Wh4g=
+
+Name: assets/textures/motel/back_window2.png
+SHA-256-Digest: 7zBzCpQlglnC3vDK9GOStoWhZiTTXDkA5Ja4MJzq2e8=
+
+Name: assets/textures/motel/door_motel_east.png
+SHA-256-Digest: GGY7SlSIHasF+ZYz4XxYAO0PdoxxVvg4hjZUS2HCU2w=
+
+Name: assets/textures/motel/door_motel_west.png
+SHA-256-Digest: QeljzZ2p5DhUmxJ2iGKN+Rmn5+uBzzoBOLJAIZ8ev1U=
+
+Name: assets/textures/motel/door_room_103.png
+SHA-256-Digest: OfYkMODwBqn+gukQHqTRukRHUt7392n+Iy+46+dY4/o=
+
+Name: assets/textures/motel/door_room_reception.png
+SHA-256-Digest: L+Ku/xl0ZfoLDz2pCZrGhcLCkvZurhYJEYSAIQTO7yY=
+
+Name: assets/textures/motel/elka.png
+SHA-256-Digest: isHt8eleHmxDWHFTwjj0Wn7t+ySuDeMGOW0uNPMDSp8=
+
+Name: assets/textures/motel/light1.png
+SHA-256-Digest: tI9HJAAwt6cyxRCOb6JWSU27XvREthfju9pqQrXv9gE=
+
+Name: assets/textures/motel/light2.png
+SHA-256-Digest: k6a+gsTyIJcAIqmsAQ7JsDbl+/i/KQm3kLXhjVAXwwc=
+
+Name: assets/textures/motel/light3.png
+SHA-256-Digest: tdlkngAvNFsfgcE0UUA/CxDvDyyha5TLr4bTTpEIkmI=
+
+Name: assets/textures/motel/light_extra1.png
+SHA-256-Digest: ZR2xdr5JWP6JhAtVOCCL87+QVDIwEYvR9fHf2Ybr1/M=
+
+Name: assets/textures/motel/light_hname.png
+SHA-256-Digest: klw/C1mfxXkGw0kwUB2efBXGwfRysw9ggXk8KMmfCQs=
+
+Name: assets/textures/motel/light_lamp9.png
+SHA-256-Digest: 6Tj8gXldDZuy4lKhdi/UwS6yljSYvR117lI8SL83TV0=
+
+Name: assets/textures/motel/light_lock_room_103.png
+SHA-256-Digest: Goxuk6gRf3ylgm7Fn0YdnGTEAIog0SwJuCp7BpZOxfQ=
+
+Name: assets/textures/motel/light_lock_room_reception.png
+SHA-256-Digest: dyYCynMRep4wQB1Fbr/48sZgowV+3/Toe5TyEEJ3xrw=
+
+Name: assets/textures/motel/light_motel.png
+SHA-256-Digest: OQ/7+sExR79hpMZU60mDGmcyYkc9f3pMdoyVvijiYJM=
+
+Name: assets/textures/motel/rect.png
+SHA-256-Digest: 2+X6lI2BajIxb0/zfszJGhHUa610K8yfqVn8qmH0dVs=
+
+Name: assets/textures/motel/shadow_wall.png
+SHA-256-Digest: V/zeeGmRa4Gk0EWuw86I8HIaywlTZG2s5rGxbpFq4ew=
+
+Name: assets/textures/motel/venok.png
+SHA-256-Digest: VZmI6Pf61S0Co4/hv8z65EUW1y79QZJF59z347wprOA=
+
+Name: assets/textures/motel/window1.png
+SHA-256-Digest: ns4rIigQRaC5f6rYwLLAuPXhNcCGqEl3ynuJ3+xyKmQ=
+
+Name: assets/textures/motel/window2.png
+SHA-256-Digest: pFDvZFRZQeWQG2FhuaeArLU7hIrk7A38noKMcE/zfgM=
+
+Name: assets/textures/motel_cemetery/ambience.png
+SHA-256-Digest: V7EhLBjpEQFiJL2Z+1FVpfpCAVLgB4BXe9dgb4vdFlk=
+
+Name: assets/textures/motel_cemetery/back_alarm4.png
+SHA-256-Digest: vmHoyenzKzq1p7KB3y28C8fg6ryiFp+4J2ut4WV/HT4=
+
+Name: assets/textures/motel_cemetery/back_dark.png
+SHA-256-Digest: KzahlnR83v/fGbeZEWeExah9f2LaEVyuufBb5zlStwU=
+
+Name: assets/textures/motel_cemetery/back_door_motel_east.png
+SHA-256-Digest: 370BV+bQCrHl1OPwNxTIzthzBLxDWR34S7OUUCOzS+k=
+
+Name: assets/textures/motel_cemetery/back_door_room_crypt.png
+SHA-256-Digest: 44uyR1xfpFXl4QkWUST9BDxxfsSMXdwDnFnSvEfsBTw=
+
+Name: assets/textures/motel_cemetery/back_light_lock_room_crypt.png
+SHA-256-Digest: 5O5Nj9ym+WA+dUOVx3tyekSk7cV5csCgvuDj613C/C4=
+
+Name: assets/textures/motel_cemetery/back_tomb.png
+SHA-256-Digest: uaNzArTYH22AdsHUI4UeLzfuljDS4OEYf/7HNcncXn4=
+
+Name: assets/textures/motel_cemetery/back_zabor.png
+SHA-256-Digest: eD+GxzzabCdNSk1n02ovcLmuZUg74nTul+l27OishZk=
+
+Name: assets/textures/motel_cemetery/back_zabor_shadow.png
+SHA-256-Digest: puN6/ZtIRmL1pCk+Jh9XpywCwZhTgoccqsBc+lsC98M=
+
+Name: assets/textures/motel_cemetery/dark.png
+SHA-256-Digest: 8LlUiR3ceR92zlhw6VUCNxxPwcGnHZK9IZ6tVxWjeJk=
+
+Name: assets/textures/motel_cemetery/door_motel_east.png
+SHA-256-Digest: lPkU4mAwCtdC2MymefhUFo+ipc3RbZDGX6bzbhlNdBU=
+
+Name: assets/textures/motel_cemetery/tomb.png
+SHA-256-Digest: C1Skua9o4A4Pa1QbyzXuNtRd1fElbYPiBg45xL+hO/4=
+
+Name: assets/textures/motel_cemetery/zabor.png
+SHA-256-Digest: zzcFYYm7CCF5BXBLSVg3V17W6DUF1xgWdtFR3u6lwXQ=
+
+Name: assets/textures/motel_cemetery/zabor_shadow.png
+SHA-256-Digest: Y7h6dyxkcEbWqzEDp+VvdZ0lwC3sd2lZLqatKvciuSc=
+
+Name: assets/textures/motel_day/ambience.png
+SHA-256-Digest: E0fXIrrGYx6n9JlCKari8i2V3VoW2fRLSIbUAX4H6sc=
+
+Name: assets/textures/motel_day/arc.png
+SHA-256-Digest: t0gvHimQYctv944nyooFkQqruqIgPBzoftF4QP7At2E=
+
+Name: assets/textures/motel_day/back_arc.png
+SHA-256-Digest: zC7rGQqjGh/aXofCCZBtH/BWs7JpnlN88DtOPh/uhH4=
+
+Name: assets/textures/motel_day/back_closed.png
+SHA-256-Digest: BdOkRB7Tj8/L8yS9mnUmnKzzLGF9mUUVDRVbsWFXRX4=
+
+Name: assets/textures/motel_day/back_gir1.png
+SHA-256-Digest: mQMCFagDdTGE0J1GjWaLqL1mUoXs9SuMO78uh3Ocmvg=
+
+Name: assets/textures/motel_day/back_gir2.png
+SHA-256-Digest: XvYDhPLmFt99hmirV8LpGqyRuPrclyKEzFb86RMJqyA=
+
+Name: assets/textures/motel_day/back_gray.png
+SHA-256-Digest: RXlO0LgQ4kdxM3cocwKjfRQ4H2f/A1QrYAyIKlOkTPI=
+
+Name: assets/textures/motel_day/back_light_gir1.png
+SHA-256-Digest: Ltirengo+SKK1Z/pXQaLdVJ/yI2UG3mqQtRjJ2OEgSM=
+
+Name: assets/textures/motel_day/back_light_gir2.png
+SHA-256-Digest: lxYrSw43trVTCXOZTXV3AMO7svWY2xVN8Fb+fYS6RBU=
+
+Name: assets/textures/motel_day/back_light_seff.png
+SHA-256-Digest: SvOv30GNwAqHc45q6TSbspxaXMhnpWOkIljrSYhSfZY=
+
+Name: assets/textures/motel_day/back_livew1.png
+SHA-256-Digest: 5aRWi5iseW6cF1W4KvT2Gegn5yvROfiH8kEhP80FZ3I=
+
+Name: assets/textures/motel_day/back_lshop.png
+SHA-256-Digest: 6w3oNdl+trBQkEYYO+MVcgjdCtjQcxuqp5SVq+0L7JU=
+
+Name: assets/textures/motel_day/back_portal.png
+SHA-256-Digest: uYf1aNOtiqxF4qcg3C+Y1NZ8/dfYnaGnyRaytheknYg=
+
+Name: assets/textures/motel_day/back_sbox.png
+SHA-256-Digest: 44j15Euhvs3FWQUefyOLC8TYb7IPqMV0GslOtP1s4Qc=
+
+Name: assets/textures/motel_day/back_sign.png
+SHA-256-Digest: k+q317jdW4mHML9450FVE96AQz5rHxuEmMUbksjtzHI=
+
+Name: assets/textures/motel_day/back_sign_shadow.png
+SHA-256-Digest: ojQIYEfZa96nWv/WgFdNGjzip3Scsh5I5r6Mv7IKAdw=
+
+Name: assets/textures/motel_day/back_swipe.png
+SHA-256-Digest: +0IW8D6CQFNPXZeE7Dlv+hJrDcyOFQ9msWm4Ql07LKM=
+
+Name: assets/textures/motel_day/back_wallp.png
+SHA-256-Digest: oVaH/wPhbu2XMnzAU0X6uwb1X5BdP5aZXtrbimOUci0=
+
+Name: assets/textures/motel_day/back_window1.png
+SHA-256-Digest: qGsuE2zsI4svotJdCYfRrf8oEj6X9Sl4diJqOxY5XBI=
+
+Name: assets/textures/motel_day/back_window2.png
+SHA-256-Digest: 78zlJaCZO6wv60PWRlVBNM/WiCR/jlhA6tQ0xods0/0=
+
+Name: assets/textures/motel_day/closed.png
+SHA-256-Digest: K5yPRpb+DQU+sQ4ty68eYv8Et4zyzmiZlSwAiAVUppY=
+
+Name: assets/textures/motel_day/gir1.png
+SHA-256-Digest: J22cuD5/enh/oECVOktV1pT/0CLPvnacMomPaZpG7YM=
+
+Name: assets/textures/motel_day/gir2.png
+SHA-256-Digest: FULocXKVBqi0Utv2B6XtAqm8oe3dR/5ddCdoxYOGDaU=
+
+Name: assets/textures/motel_day/gray.png
+SHA-256-Digest: zej8gs2w3ZajnKfSYxOegzrr9BMY9oCgA5O8UZ25Suw=
+
+Name: assets/textures/motel_day/light_gir1.png
+SHA-256-Digest: VLWSxTiWcOK9mljio95YxiSUKyhFBdKn78Y5rNsD5xM=
+
+Name: assets/textures/motel_day/light_gir2.png
+SHA-256-Digest: 0tlVE1SqmwRMxWTkcEQtSS4zSBUoByV6t5wIJR4ZfDE=
+
+Name: assets/textures/motel_day/light_seff.png
+SHA-256-Digest: wTegdLc9jv5/vOuXuwUbRHyIf5iVJ7taFRFjud1S28s=
+
+Name: assets/textures/motel_day/livew1.png
+SHA-256-Digest: RoeMXqZ2PHCZeTOBwdLFdgeoQ3TfEqP2w7pjoP9A4b8=
+
+Name: assets/textures/motel_day/lshop.png
+SHA-256-Digest: LwDg1JUGIpOQhfiDLcB/pNIDAKIITaCdpP39TP8ibko=
+
+Name: assets/textures/motel_day/portal.png
+SHA-256-Digest: PjpvnHT1rnqusYFww58zbV+QL/BRDkFBgV94jr4/3Hs=
+
+Name: assets/textures/motel_day/prodo.png
+SHA-256-Digest: QGgTtmW3Y5IV61i+ZeuHM9CMBvaWPNuFJMfBoSnk42s=
+
+Name: assets/textures/motel_day/prolo.png
+SHA-256-Digest: EJRz+BwaaD4BTgUcPOF9S8OdWj56SGfGjXe0c36xgLk=
+
+Name: assets/textures/motel_day/promo_bh.png
+SHA-256-Digest: j/jG/u4QKZa6dGfvNqsddvZEKwOD80A3TatlqoVvaCI=
+
+Name: assets/textures/motel_day/promo_bh2.png
+SHA-256-Digest: Mx84HVOEfmiN/jo/VyGZbBR41XelEGXEWG/UNFvaXtA=
+
+Name: assets/textures/motel_day/promo_me.png
+SHA-256-Digest: HbyL0hPsyepO34Fb+nahMN5gHpO5GKeiaS/5PJGxjO4=
+
+Name: assets/textures/motel_day/promo_me2.png
+SHA-256-Digest: qPd/Kvk8fP9X5FyVB68N27EZsa+L1TlLFwLsC2tjYRs=
+
+Name: assets/textures/motel_day/proso.png
+SHA-256-Digest: UGO+B2UMc3KIKuXtP0fT6we2O8Za+lFc2k+VxK44Mo8=
+
+Name: assets/textures/motel_day/sbox.png
+SHA-256-Digest: 9LJSxm6H6LuZu1/iYmJkgJMtuLoj/NzGKLPX3X9fFOw=
+
+Name: assets/textures/motel_day/sign.png
+SHA-256-Digest: Yw7ZbMVMaZCstRElND3Pcc5FpcJdXLIMNSBj8YPFwoI=
+
+Name: assets/textures/motel_day/sign_shadow.png
+SHA-256-Digest: Ud0RNvCLa15MrOAiBqhwa+2UXFTUiGNyXQDaU3GrkCk=
+
+Name: assets/textures/motel_day/swipe.png
+SHA-256-Digest: BODmv+GWBjNLek4LocqV6YnJ5XoKwPMgLy9pxSScVrw=
+
+Name: assets/textures/motel_day/wallp.png
+SHA-256-Digest: uh9kB3UFZOujiAp5LmXrlOs4YpzW35QuYQRZ/qHljrM=
+
+Name: assets/textures/motel_day/window1.png
+SHA-256-Digest: UYlZruTC/hcUTBX5Nx2xgGySk9G2suuvNZxL4z5DvxU=
+
+Name: assets/textures/motel_day/window2.png
+SHA-256-Digest: L5nrVxFzt1G2B9d7M2lJ9hAHprO4YB5Am96IlExMx90=
+
+Name: assets/textures/motel_east/alarm1.png
+SHA-256-Digest: h9UC9uSnydn13LgvhaQjrFlOTxxCha4ESl8m/ciYoFw=
+
+Name: assets/textures/motel_east/alarm2.png
+SHA-256-Digest: yh47G1Fc6Oqr3z58jT3WjT/nzAikfM8EnrjdysCd6Cw=
+
+Name: assets/textures/motel_east/ambience.png
+SHA-256-Digest: 29JItbULJ9fwKwZ6DQ35rbqz6KGHWhy98eWnIJzaCCk=
+
+Name: assets/textures/motel_east/back_alarm3.png
+SHA-256-Digest: jSyVseul2nwaeYSXyFHJuUWYURI4xDlY2pS+kec5V9s=
+
+Name: assets/textures/motel_east/back_alarm4.png
+SHA-256-Digest: BAdim9f++tNkrEz6pfsJMP3OvfiCVqT8TAWCth8Icz0=
+
+Name: assets/textures/motel_east/back_door_motel.png
+SHA-256-Digest: VYUGfXEgRHMOr+DIuJsX0DRGYGE0hxiJVpEmMZmDkB4=
+
+Name: assets/textures/motel_east/back_door_motel_cemetery.png
+SHA-256-Digest: Phr02jUkogMUUC/FK2tHRWa9BObGrtW21aFtgPXRb70=
+
+Name: assets/textures/motel_east/back_door_room_laundry.png
+SHA-256-Digest: A5fKQ/1v7WOiHkSxvPm/RzdDgSqdfLECl3YGGj1E9OQ=
+
+Name: assets/textures/motel_east/back_door_room_repair.png
+SHA-256-Digest: 3KsQuinPiksuNR+axXPOip3MUr5sC8riUOxXBEmTceU=
+
+Name: assets/textures/motel_east/back_light1.png
+SHA-256-Digest: 7RGXBUPuThTJSST3nsWg5DB5SmzBKXUlPkEiZeRGgws=
+
+Name: assets/textures/motel_east/back_light2.png
+SHA-256-Digest: qJ4V7o/sZcicGFV0EVcoqr+hFcQjzUzyKSd5g+v4Hww=
+
+Name: assets/textures/motel_east/back_light3.png
+SHA-256-Digest: K+hkP8Wj6RkDICKA4ajyuA8iJgEWScocBNdEl8XK6yY=
+
+Name: assets/textures/motel_east/back_light4.png
+SHA-256-Digest: Pc8q1scYKP4cxJwrrNl8il2icPsuAfbuCzeV0wkjvXE=
+
+Name: assets/textures/motel_east/back_light_arrow1.png
+SHA-256-Digest: SnEB3LF9b4InHYIPeU5uWlwdDIqSqMipGVheij5NKxI=
+
+Name: assets/textures/motel_east/back_light_arrow2.png
+SHA-256-Digest: xnHtval6HJxu01yX/edHN6QwLN606Da+OKBfCvp/q40=
+
+Name: assets/textures/motel_east/back_light_arrow3.png
+SHA-256-Digest: d4AwgcDqNcqXL8bWBsNP+W8Is9I35I3DZuD3UeJmsIM=
+
+Name: assets/textures/motel_east/back_light_arrow4.png
+SHA-256-Digest: meumUeSogMVAaQd4ZRUDYQrU6tTa+uu+KG718RA/y+g=
+
+Name: assets/textures/motel_east/back_light_arrow5.png
+SHA-256-Digest: WHmo6TYh9KLcNLtdeQK0a+Fy5umyFz5zZr0U9o8pnDE=
+
+Name: assets/textures/motel_east/back_light_lock_room_laundry.png
+SHA-256-Digest: nZuR+pIwUqUYybdDw1PEa7dsTI9CQoTOsqHowEImUbg=
+
+Name: assets/textures/motel_east/back_light_lock_room_repair.png
+SHA-256-Digest: cYjwZd96hYpgvwjUS+iSGUtaZtEUSLeiLZCof/XJNXA=
+
+Name: assets/textures/motel_east/back_shadow_wall.png
+SHA-256-Digest: 0l4Q6vWHLFqxU6kBrPHz7u/G/BvttelYLQFBVhfeSmg=
+
+Name: assets/textures/motel_east/back_window2.png
+SHA-256-Digest: RC8ta8ulqsSN1arAvK7r5tq3KLhfk89YvgKU9Oi9Acg=
+
+Name: assets/textures/motel_east/door_motel.png
+SHA-256-Digest: 8BP5FQrN7zn5+BEhAUzx6A6nSi5II9WgEIIfqPAKeqY=
+
+Name: assets/textures/motel_east/door_motel_cemetery.png
+SHA-256-Digest: ebtTS8wsrJ4FVhqlMlItS5RMYkypSuHzdUkxXg6atkU=
+
+Name: assets/textures/motel_east/door_room_101.png
+SHA-256-Digest: a+Mi8h753bgZnZEiseb5XHBtPXP9x3T7gNx1SOY9ARI=
+
+Name: assets/textures/motel_east/door_room_102.png
+SHA-256-Digest: LF1f+21l4VkYD6ba/SW6MjS8qhK4eRjQ5RqKDpELR30=
+
+Name: assets/textures/motel_east/light1.png
+SHA-256-Digest: KfpQYxqCZjS8BBUeNdAFCgL8aMkDKMY8evFOx9UKqnQ=
+
+Name: assets/textures/motel_east/light2.png
+SHA-256-Digest: eIO1a5PLv94dPivnH7Z4lOvl0FIWKQzr5NhB+XYmyz0=
+
+Name: assets/textures/motel_east/light3.png
+SHA-256-Digest: ZaNon1E5nZc5XOyJh3nSFkYmoMHaaVzEPVSfV9JpsUQ=
+
+Name: assets/textures/motel_east/light4.png
+SHA-256-Digest: C62ydfYLNLAwx8BQm4w9kaVBzE6+FuoXvLY1FL+9M68=
+
+Name: assets/textures/motel_east/light_arrow1.png
+SHA-256-Digest: zKGJ+ugcrX4k6KGazey55RX00zyKopycgR2odFMbRJQ=
+
+Name: assets/textures/motel_east/light_arrow2.png
+SHA-256-Digest: 5uRr5MF8kv/VFf1GL16vqsM6Zl798+aSMuICJiAPpio=
+
+Name: assets/textures/motel_east/light_arrow3.png
+SHA-256-Digest: +Re5rPyaCRQoafOv6RVrJjZ+CcPxwPzishQGPuoIinM=
+
+Name: assets/textures/motel_east/light_arrow4.png
+SHA-256-Digest: Yne1yHnQhR1I+dd7JK1KsOoZkKaPrZX2ctQGFAE23jo=
+
+Name: assets/textures/motel_east/light_arrow5.png
+SHA-256-Digest: /58zU3ybmAa1eIh07MJH9i3oW/t9MmRmkgysS9yywt4=
+
+Name: assets/textures/motel_east/light_lock_room_101.png
+SHA-256-Digest: kzq8WQCrOFqntN9R6OTPCef7xwSspXkbfKkJi/jKXvI=
+
+Name: assets/textures/motel_east/light_lock_room_102.png
+SHA-256-Digest: Kkc9Wpxhc2J2xDlkEfC9Yml5Jein+VPgw5pFAZSsUIA=
+
+Name: assets/textures/motel_east/shadow_wall.png
+SHA-256-Digest: RnFmx6NfZ6iPfCqEHAJHnZmh2f+68iU1PjSxbQyNV98=
+
+Name: assets/textures/motel_east/window1.png
+SHA-256-Digest: cnowF7LzjVhkCAz3Jf2OUPTVL9igki6f779KdG5WuAU=
+
+Name: assets/textures/motel_east/window2.png
+SHA-256-Digest: nV8FP8jbqTCYga5rs2P/mAg5UgsjuVbH072WOfGJXCs=
+
+Name: assets/textures/motel_west/alarm1.png
+SHA-256-Digest: JDpIg8arJa3+1DLbXSdnyybtNN3r4e2cOWLsq09Fimc=
+
+Name: assets/textures/motel_west/ambience.png
+SHA-256-Digest: l7ET1BeVLv4/p09NJUdIHsHNoemBVgukXAz0gmWpSxg=
+
+Name: assets/textures/motel_west/back_alarm2.png
+SHA-256-Digest: Y/3qYTM9rklCZDOFFJb3ESAMDPpcVPXGqzE2v+YL0to=
+
+Name: assets/textures/motel_west/back_alarm3.png
+SHA-256-Digest: 7QNTBXiOvA27Opem2059KhT8UH+OoKzYEFBoyV35SWE=
+
+Name: assets/textures/motel_west/back_door_motel.png
+SHA-256-Digest: +tznfy8bsJ29+CSIAb8GsU5HZvqJbJMCQnhKUEqF6U0=
+
+Name: assets/textures/motel_west/back_door_room_104.png
+SHA-256-Digest: 0k9mXP0gI6a7YvKcORlnc16MH9id+OsSyvHIi4gh6DA=
+
+Name: assets/textures/motel_west/back_door_room_105.png
+SHA-256-Digest: jUabnmfScam6Y5288fRPgnQroUeTzmSoha++6asCeic=
+
+Name: assets/textures/motel_west/back_light1.png
+SHA-256-Digest: NyXj9YdbTgazCQQQchTOpdweRyKt2p+c/WLjr1DopqA=
+
+Name: assets/textures/motel_west/back_light2.png
+SHA-256-Digest: yN3nZ0gyWe+qkoldzwDa5h+vIfnZkL1vjd2sMnNYQP8=
+
+Name: assets/textures/motel_west/back_light3.png
+SHA-256-Digest: 4Q/2++mLMBR/WD8veNQhU/Li/gRsRYOCrE2upV3aG/4=
+
+Name: assets/textures/motel_west/back_light4.png
+SHA-256-Digest: mPYVu4dMTDXmfWkj8NQ7xrPELnhFS79ZMeHbxvxBqwY=
+
+Name: assets/textures/motel_west/back_light_arrow1.png
+SHA-256-Digest: se6TsmP1FEMXEnYyU5tBp8B5ZalKDHFjNvgWZMNcPoQ=
+
+Name: assets/textures/motel_west/back_light_arrow2.png
+SHA-256-Digest: nG44WoTAxPXtahjtZlZr+1D7xZcNh3V9O/itONq2J6w=
+
+Name: assets/textures/motel_west/back_light_arrow3.png
+SHA-256-Digest: IFslH6qCJ2C3fO1/hyv4i9YzP996avKZPeNhT6dAVfY=
+
+Name: assets/textures/motel_west/back_light_arrow4.png
+SHA-256-Digest: Ukd7VLzRZ2kisQYhgqkH0eZcivxKOi7oIt2vtdNUbEI=
+
+Name: assets/textures/motel_west/back_light_arrow5.png
+SHA-256-Digest: aJi+FJWvaSJIed+wYn+jvrWcenls3AH37PcwENuDoOw=
+
+Name: assets/textures/motel_west/back_light_lock_room_104.png
+SHA-256-Digest: vNLXEAs9iL+xPVsNh1JR7EUJlul5BTiKYjMCXvTPHyo=
+
+Name: assets/textures/motel_west/back_light_lock_room_105.png
+SHA-256-Digest: LOkbCnECtnfBKK2JAOIqd1cGdLxPfG1MxS0OjVoWmuE=
+
+Name: assets/textures/motel_west/back_shadow_wall.png
+SHA-256-Digest: xAabJ5dViD53nSK880tWOz2LyDOz+8YIx4ttqTBuxHo=
+
+Name: assets/textures/motel_west/back_window1.png
+SHA-256-Digest: RYHmU8OdBD6yf/Pl03MfqBfKuts0x757vxmNzP6vhLo=
+
+Name: assets/textures/motel_west/back_window2.png
+SHA-256-Digest: NeYtL3k+RXA6+JGPh0n1y/cdTHBpfl+Gv2lhBAvNVj0=
+
+Name: assets/textures/motel_west/door_motel.png
+SHA-256-Digest: gJr7+TmkVXwXNlYiTGfzaESC3b1vQ8JUSqYWzXxASBw=
+
+Name: assets/textures/motel_west/door_room_shop.png
+SHA-256-Digest: t5mGsAx7OJYVsdF+In3M4DWZRdb50w1s2O6t0giIf5w=
+
+Name: assets/textures/motel_west/light1.png
+SHA-256-Digest: y6wp2e4OHyuY8u2X3yWAk6UpdEdAnZUwn80hyvr53Qw=
+
+Name: assets/textures/motel_west/light2.png
+SHA-256-Digest: /3DLpc4WVwdikqYfTAgvG+kYBTs3KlaBPePtTlYL5Uk=
+
+Name: assets/textures/motel_west/light4.png
+SHA-256-Digest: zB3PZ66i3CUFGZ1JvOB3naZa4VsraZOl8E9L/J+AAQ0=
+
+Name: assets/textures/motel_west/light_arrow1.png
+SHA-256-Digest: O3LUWa4jgDUNVwXN35JacertvdIviqlgI2PnWBWEvjU=
+
+Name: assets/textures/motel_west/light_arrow2.png
+SHA-256-Digest: dAg0YAftmCWJ1NOmqbuEiTXmfHevfsSV2sZ9OwhLv58=
+
+Name: assets/textures/motel_west/light_arrow3.png
+SHA-256-Digest: tg7NucaXtRlipVf4k9pXTkmPSrkgD+8zg4IVHzwyWDg=
+
+Name: assets/textures/motel_west/light_arrow4.png
+SHA-256-Digest: wYFsjDx1XY0TPOPaLIS3DRLORMV4fCWZuEgyM3W1188=
+
+Name: assets/textures/motel_west/light_arrow5.png
+SHA-256-Digest: Dy8scmzAjToSTqEu2biRJvAWlqldYoJEzOvUGA7w16E=
+
+Name: assets/textures/motel_west/light_lock_room_shop.png
+SHA-256-Digest: w5+PIM9ubIOppXUkSGZ+MKQ7/hlyZ19DqTpfp90E9To=
+
+Name: assets/textures/motel_west/shadow_wall.png
+SHA-256-Digest: QoOPu0MWPkRGAoYs0ejOso7fxOprjLfVY8Xf5AmofE8=
+
+Name: assets/textures/motel_west/window1.png
+SHA-256-Digest: kmxgByQbrnBP3lXzilj2BTPHXfE83cDp34hJawXPRoA=
+
+Name: assets/textures/room_101/ambience.png
+SHA-256-Digest: G8mbpyGWlkll6ZwjViak40uduSKOcs4J58+C7cj3LYA=
+
+Name: assets/textures/room_101/back_bed.png
+SHA-256-Digest: ZWwdOgneaqvJVSgjYMLQmmws1qu3upC/WZ+ydbGkmfg=
+
+Name: assets/textures/room_101/back_door_motel_east.png
+SHA-256-Digest: qqeGnPPfeRsWqwxyw/6cLj2KcI6YDnIZAooIDD1mvEQ=
+
+Name: assets/textures/room_101/back_lamp.png
+SHA-256-Digest: 6LPEyvZTyitxnKykUtB9YQ69QJVP9dqb6LI2YsG09pk=
+
+Name: assets/textures/room_101/back_light_lamp.png
+SHA-256-Digest: IsJYwvGsGcwueeKWYD8QbgdkpeXAE8ah3gLRReHcmjU=
+
+Name: assets/textures/room_101/back_light_lamp2.png
+SHA-256-Digest: 8wUYNclYeFYk4S3B4e7YenNz3y87WtW1bZMvfZB4Nbs=
+
+Name: assets/textures/room_101/back_light_window.png
+SHA-256-Digest: 9YqZC1kfs5JSY/M05DqHrlnFoG5xKvkWbdSFKxb0Uao=
+
+Name: assets/textures/room_101/back_louvers.png
+SHA-256-Digest: JRlXYdt2kNEkTeXLmW9w7t9uUKMABAAy6fDdk0/z9ts=
+
+Name: assets/textures/room_101/back_luk.png
+SHA-256-Digest: xcVd0gqiVOT5R5pKcWGlybIQXPd6ZDrJOBGrng1v2oQ=
+
+Name: assets/textures/room_101/back_shadow_bed.png
+SHA-256-Digest: jkyF/DAaDedu9xUIQEhgDfHnOHhXrXPgtTsuJ5jiWIQ=
+
+Name: assets/textures/room_101/back_shadow_lamp.png
+SHA-256-Digest: uMNXq+40mDP6F+pqD3AORaxe6SwLNa9jp71BPHqMN/Q=
+
+Name: assets/textures/room_101/back_shadow_shelf.png
+SHA-256-Digest: N9mMyI549XaHWOZ79vjA2MMzwSG8khN6tCJYlnr0zDs=
+
+Name: assets/textures/room_101/back_shelf.png
+SHA-256-Digest: qHlArmekEhWbfOnckf0loqm4+HMZh2tNH6ECua6RfVI=
+
+Name: assets/textures/room_101/back_sky.png
+SHA-256-Digest: cyf9VGz+GfrLtOV4D3xdpCXFuWsD7mRRvKaXGVwTc8k=
+
+Name: assets/textures/room_101/back_window.png
+SHA-256-Digest: neY2QtXu9hR2wOP2NTBZ80O07cvujzOnwFmc3OAzPXo=
+
+Name: assets/textures/room_101/back_wire.png
+SHA-256-Digest: 3zEFfYdbicPbc1wOG3RZrQEHAYYk5lyQpG6Iu9cZwOk=
+
+Name: assets/textures/room_101/bed.png
+SHA-256-Digest: S88Rc83LqswB/Dh60QPUDZwiaao8bMUrw/OUOSfhqHg=
+
+Name: assets/textures/room_101/lamp.png
+SHA-256-Digest: n99i/4na2HJ57GMhr57Grh/unN409nhfK9PI9G/mZq4=
+
+Name: assets/textures/room_101/light_lamp.png
+SHA-256-Digest: 8/IpyNHOkBpU2czZMzQnxiZ2ZNFQnbqh23+eg0/pFJ8=
+
+Name: assets/textures/room_101/light_lamp2.png
+SHA-256-Digest: d4Ew3VMzM9zrWG/IXPbz93TkRxFP48+4fRBJ1A3FVpA=
+
+Name: assets/textures/room_101/mirror.png
+SHA-256-Digest: BoC8+wm7+uzERDXjzRj41N6Dnkkoz9YsxjWGQqPpPfc=
+
+Name: assets/textures/room_101/nightstand.png
+SHA-256-Digest: +2R6/P2VBQVU/r3Rmecx3IfbIkZT5u2bbkWLGSwAzIM=
+
+Name: assets/textures/room_101/shadow_bed.png
+SHA-256-Digest: H1gbSKDuO4RB6ACM9Gg73W0WLMyIWlBJG+XXMhEwftw=
+
+Name: assets/textures/room_101/shadow_lamp.png
+SHA-256-Digest: Gj0Pul1+HEWkea5Gl5datWSOe2fQdhRPdpw2mmpLbzo=
+
+Name: assets/textures/room_101/shadow_nightstand.png
+SHA-256-Digest: NLM1zP4qU/Gq6gCB8cAoFkBGF0muRdejR75NAx6xCyc=
+
+Name: assets/textures/room_101/shadow_shelf.png
+SHA-256-Digest: 1LQKSNV/ZkVolosPqsCV9R+vFG1UOTQMSQKp7RTypq4=
+
+Name: assets/textures/room_101/shelf.png
+SHA-256-Digest: ytFxJ3acXUZKr8oGfNMLdT3TV4Pa7fm78DfqKcZuGCM=
+
+Name: assets/textures/room_102/ambience.png
+SHA-256-Digest: cFgWSltBNnpUKeLtT4dWOt126bufcK0Ct97QafyQuKg=
+
+Name: assets/textures/room_102/back_bed1.png
+SHA-256-Digest: FrfvtMFEo0o3HlxH7Iaf4kcpEsw5aXi8dAzZXrperDE=
+
+Name: assets/textures/room_102/back_bed2.png
+SHA-256-Digest: /7yY7MljAmVqI4Ct3qojX5HSCYcucadY1ZZiXmDXCok=
+
+Name: assets/textures/room_102/back_door_motel_east.png
+SHA-256-Digest: IR8Q32etlZlcLjkbVqAqXA7vSRGam9cnk1bk8KvaSE8=
+
+Name: assets/textures/room_102/back_lamp.png
+SHA-256-Digest: Mf2ZL8oI/1z97i5xB9N4UbOkF1gJgzmGP9RfFpoQ310=
+
+Name: assets/textures/room_102/back_light_lamp1.png
+SHA-256-Digest: XIn2o2cf6z707yrWMG1HMgqt7eZ1XRcC2tVPy62aR+g=
+
+Name: assets/textures/room_102/back_light_lamp1a.png
+SHA-256-Digest: hWzHp+i0Cy2xTDlJgP1RGFlkH55hVyhGu9wNZiB35qk=
+
+Name: assets/textures/room_102/back_light_window.png
+SHA-256-Digest: oEunmWCjrJGqAz4gck+VUASp3RAZHk3psnYwe80BsYM=
+
+Name: assets/textures/room_102/back_louvers.png
+SHA-256-Digest: mybwq1Dgt6jYBYhdTV1VnrEFuZFBxtXIWda84dvcdo4=
+
+Name: assets/textures/room_102/back_luk.png
+SHA-256-Digest: Y1V78RFBmDQYkPbrd4bYdbkiAufKuN+hmSfBDk93gro=
+
+Name: assets/textures/room_102/back_shadow_bed1.png
+SHA-256-Digest: 5XKrugeVSbXX6MfiSeXw9JLo/wwKmp4oNtPQ1AKdNSk=
+
+Name: assets/textures/room_102/back_shadow_bed2.png
+SHA-256-Digest: mv8vJfQWGtfaXlZywRmX9l8gyq9t2e9IsBJmuRY4rCI=
+
+Name: assets/textures/room_102/back_shadow_lamp.png
+SHA-256-Digest: Wj4wWqQgKRtR2tV9dzvzKbzFBdlaG723WYBWRNxT6HY=
+
+Name: assets/textures/room_102/back_sky.png
+SHA-256-Digest: N3NPPwmjQ69jcTq69WCSzmp37t47GXq1hVp71dbIacE=
+
+Name: assets/textures/room_102/back_switch_lamp1.png
+SHA-256-Digest: SzX35IR5yCDmx3+YGZdcmPE0n/QmSI/XiJd1hUwseHE=
+
+Name: assets/textures/room_102/back_switch_off_lamp1.png
+SHA-256-Digest: Rfestt/VarbgmDxrTvaT7Fx0jWsNtCwu1CdT7Pi7rV0=
+
+Name: assets/textures/room_102/back_window.png
+SHA-256-Digest: IUyztXfwk9L1fAjU3bZkOEIHdlk9HHpTKDfsrwQTk2Q=
+
+Name: assets/textures/room_102/back_wire.png
+SHA-256-Digest: F3z7RQ7fEkHLtaL6t7Touwv2Bxn0MR3rHjtVb6EGCsk=
+
+Name: assets/textures/room_102/bed1.png
+SHA-256-Digest: aaj7GVK46gnVWMFHu01CVqv4/YgtpWNmRPMK9oktTB0=
+
+Name: assets/textures/room_102/bed2.png
+SHA-256-Digest: 2FZLDNyU69qI9WkfxZvuTg75k5lpj9Y65dGra/D6N5s=
+
+Name: assets/textures/room_102/ceyes.png
+SHA-256-Digest: efCa+cOkGGKmVyrtO/oebcGBcocck3DIqpq3C/GbZJM=
+
+Name: assets/textures/room_102/clock.png
+SHA-256-Digest: OBbWjAW+6PJx3PjRrUBKUVjJ1wxUaIrd9p2ivw2UsRo=
+
+Name: assets/textures/room_102/clock_hour.png
+SHA-256-Digest: /iIT7JTCzBzxKe1juX5rhdKgPlw8VWlOl3+WGwiUpJE=
+
+Name: assets/textures/room_102/clock_min.png
+SHA-256-Digest: uiZkOXmGk1d38fHfKUS40QST++HnWuK2R9J6ka6XbmI=
+
+Name: assets/textures/room_102/lamp.png
+SHA-256-Digest: s8V+jYw7axvzUWWDKsrmgVB1jbYku8KaEtWiEKUyKBg=
+
+Name: assets/textures/room_102/light_lamp1.png
+SHA-256-Digest: H41tefXMmve1d2l2ebHeD4Yl4hC1XxxlYSd8iD30wOU=
+
+Name: assets/textures/room_102/light_lamp1a.png
+SHA-256-Digest: Q6euTmxXPNbWG3yRKB3yF80+i53jUQpeaO1yQHaj6Eg=
+
+Name: assets/textures/room_102/mayatnik.png
+SHA-256-Digest: 0ZNxHE2luxNkxeP8uRDh24OmMrQxjGzu8p+ge9fsSLs=
+
+Name: assets/textures/room_102/mirror.png
+SHA-256-Digest: N/cf3gNDAqpjCBTqBaZ+PCg5vjPtv9kBKGE9isV8ZSs=
+
+Name: assets/textures/room_102/nightstand1.png
+SHA-256-Digest: qXDONd1H2C1cA+LNvNWnO6IBBDCiR/qxog1MdeI7NUs=
+
+Name: assets/textures/room_102/nightstand2.png
+SHA-256-Digest: 4o1Uwlzx9kXNIvaamKmK/2UBjWt1BOGC9p8pu26bqPg=
+
+Name: assets/textures/room_102/painting.png
+SHA-256-Digest: e8wox46ABYC6P1FhjReG4kDyxY06QD0oNmKbU7fXG0s=
+
+Name: assets/textures/room_102/shadow_bed1.png
+SHA-256-Digest: B9VtSdyBOh8L8zlqMnWAXQhgYYqInTkcy/ddT94Fa68=
+
+Name: assets/textures/room_102/shadow_bed2.png
+SHA-256-Digest: a3WrhdN5irlUVVC6iw06jPDfZMAS+SUBt2CviE0ZkN4=
+
+Name: assets/textures/room_102/shadow_lamp.png
+SHA-256-Digest: P+0hGw3wggxQLW/eDw1r5wG/1HrZnaGlPkwJaJDkA3A=
+
+Name: assets/textures/room_102/shadow_nightstand1.png
+SHA-256-Digest: w3bNWxRF6A1sSlNbOOopOz7FFlGcFoGhe9HYJak9CRI=
+
+Name: assets/textures/room_102/shadow_nightstand2.png
+SHA-256-Digest: sfHNXge/lb0U8qtz376JPQC73uJsIulAKbNg2WLS6a0=
+
+Name: assets/textures/room_102/switch_lamp1.png
+SHA-256-Digest: erKjBKHo/1ta91NmyyeeHKEb29zhAseWtU8bYEiq9Lc=
+
+Name: assets/textures/room_102/switch_off_lamp1.png
+SHA-256-Digest: d+w7W0T94Os+3qN2KPjdQHrqB4biOmbGgufveaByiqE=
+
+Name: assets/textures/room_103/ambience.png
+SHA-256-Digest: oBlxgTIs+vI/J1UU0BOd9aWa2v/Hrw2ptFcmb3DmewA=
+
+Name: assets/textures/room_103/back_bed2.png
+SHA-256-Digest: TFmEzBBY3lp5mtJmMiwVUh/KXFUn7wEtOYhN/YcRNow=
+
+Name: assets/textures/room_103/back_bed2_shadow.png
+SHA-256-Digest: Tw184Y7oWy+vFT1TQxpyM6pdWwECaD76dsjPJ6cEifo=
+
+Name: assets/textures/room_103/back_chair.png
+SHA-256-Digest: 1KC43tqGqofqsCYi6h/9yShmWqWoP3SU7WHMvbW0++4=
+
+Name: assets/textures/room_103/back_chair_shadow.png
+SHA-256-Digest: AaYW2nipTKvpN/EC0FDjuWqFeiVP0UaWnIHkyR4YalQ=
+
+Name: assets/textures/room_103/back_cooler1.png
+SHA-256-Digest: Owr7JVGZV8XsAJWjmTTQQGEJf0H5s60znfX5hPqV4XM=
+
+Name: assets/textures/room_103/back_cooler2.png
+SHA-256-Digest: dLnS9IAgHNFF/vJlwDebKDTstywHKymYJjlOeaqvY1k=
+
+Name: assets/textures/room_103/back_door_motel.png
+SHA-256-Digest: 5h+4f4Fq6PvM0AA8lRTajT2VB9VEFr0cqfkumskVJZg=
+
+Name: assets/textures/room_103/back_fbox.png
+SHA-256-Digest: IuSUP3qtK7vNVxuVim3ywp8R/YB8gzBKYCAuD+wuJ7g=
+
+Name: assets/textures/room_103/back_fbox_open.png
+SHA-256-Digest: kSjOzbxh8Q8+5hjZi1/AIVFOHHl64PQAtq8s5K8PwTg=
+
+Name: assets/textures/room_103/back_fbox_open_doll.png
+SHA-256-Digest: d6IiMllWRZ2psncsskE5W1eQPJf3yEa9s7fP+naSDZY=
+
+Name: assets/textures/room_103/back_fbox_open_wire.png
+SHA-256-Digest: akGB6hFu2rcJulTpSRdw8ha94teHlldm1rBcx/EXs/A=
+
+Name: assets/textures/room_103/back_lamp.png
+SHA-256-Digest: v/Y2FwrykxCfKGfeMMV0rI3c77kbwJo2vdIfCgmOaA4=
+
+Name: assets/textures/room_103/back_lamp3.png
+SHA-256-Digest: LjVr1L/Ny7d8JiJwugKYjd1DbbkAc56rESH4hUcTTjk=
+
+Name: assets/textures/room_103/back_light_lamp1.png
+SHA-256-Digest: qivIHrEDewEJaLXzL+Obni1F8z7LwOus9GweTvpf6lk=
+
+Name: assets/textures/room_103/back_light_lamp2.png
+SHA-256-Digest: bXVS3NpX7QcC7Jf5IoB23ZcK3ZbSRKGBnucty61/NJU=
+
+Name: assets/textures/room_103/back_light_lamp2a.png
+SHA-256-Digest: 66aCNSEw4LTwgj7JyMJbqYoRlXGjRNXczx7aBIzhx6M=
+
+Name: assets/textures/room_103/back_light_window.png
+SHA-256-Digest: Fmy0WFYcNoGW+39uqhUTka07eU2Ansf7HnW02H6CMJM=
+
+Name: assets/textures/room_103/back_louvers.png
+SHA-256-Digest: FA+eIERU38KxV0ORNaNyTWa3QArYWN7dh+MzLkl4Jfc=
+
+Name: assets/textures/room_103/back_luk.png
+SHA-256-Digest: Vi0tQcyr9Y9PLvY7i0rawwNS2RW3oiLPrE1MllJkJUw=
+
+Name: assets/textures/room_103/back_shadow_lamp.png
+SHA-256-Digest: Tpr0rGyeiwWWRUtE0mjmQUIPtPeQ0eIRhRgmsCChbro=
+
+Name: assets/textures/room_103/back_sky.png
+SHA-256-Digest: X3r0/fLrtAboKcRjpBb8Qaf3vPrOazb+Uo6Z3HEuqDs=
+
+Name: assets/textures/room_103/back_switch_lamp1.png
+SHA-256-Digest: BoP9cBsj+vNLWe/DUfzTbphiJbPWhGI3jhZZCn0Ts4U=
+
+Name: assets/textures/room_103/back_switch_lamp2.png
+SHA-256-Digest: 9TjGU5xTFerMH7p/INv5XngzTd6bQ80tuzxR0+1dQr0=
+
+Name: assets/textures/room_103/back_switch_off_lamp1.png
+SHA-256-Digest: BjJ94u2uUQ02BzAkkxyTqhvyk8gjMoYBkgUZcC+dBpA=
+
+Name: assets/textures/room_103/back_switch_off_lamp2.png
+SHA-256-Digest: DFc0ZBGQ+yxU9i5zV+5SBdsPVDjhQCvqH7TMJ52NSdg=
+
+Name: assets/textures/room_103/back_table.png
+SHA-256-Digest: IhzhD/lxOpp4B+8/W5IXwIN6y5sWBd1stYbprsVUbgI=
+
+Name: assets/textures/room_103/back_table_shadow.png
+SHA-256-Digest: s9j4yK+H9ugmV5lMpuAqZGpFVSAn43kaE3eelNYK+2M=
+
+Name: assets/textures/room_103/back_window.png
+SHA-256-Digest: in4XbxryZOHC1EsFlnU+EdaDZwHiphDzTWVylssw9iE=
+
+Name: assets/textures/room_103/back_wire.png
+SHA-256-Digest: xkC4EmpdibBk3G15oTPFa2FHRqPffQn4YHAg7nv3YuQ=
+
+Name: assets/textures/room_103/bed2.png
+SHA-256-Digest: L+AWnLUdYjD+a/fPrSLpIBTD+ii8l8APYOKkKLgwp4o=
+
+Name: assets/textures/room_103/bed2_shadow.png
+SHA-256-Digest: 27YIzOwW8EVZTGZPXDVtChbLLVTc/GY8M6bKdQi5wDw=
+
+Name: assets/textures/room_103/chair.png
+SHA-256-Digest: 4n259Hzsjy6Q7jnMX3RMwM5rs46cx6xH1DXmxUjchCE=
+
+Name: assets/textures/room_103/chair_shadow.png
+SHA-256-Digest: M6w1nFBgzw/iZrFTyBZptoiB/mPV1q3/bFyLGfhMJsk=
+
+Name: assets/textures/room_103/cooler1.png
+SHA-256-Digest: rU9zioSkoql+ESG5smE3GuWM2StVXkKrOzPwE2sdJz8=
+
+Name: assets/textures/room_103/cooler2.png
+SHA-256-Digest: W9Fz4uNqeG1e0ybGQzDy9si9vhMsEWSZtOkEJO9Q1WA=
+
+Name: assets/textures/room_103/lamp.png
+SHA-256-Digest: A1GqqwpdnI7kYiNdSOYUBiOv7puIawb3plJWMuh99mI=
+
+Name: assets/textures/room_103/lamp3.png
+SHA-256-Digest: p5KtGAApwKYpGlN53j5SUM5x6ZKrXKTZA7ixvyIZPj0=
+
+Name: assets/textures/room_103/light_lamp1.png
+SHA-256-Digest: xV6tYh/tbMd0P/gcfhZ42DtCZokFF240+w6Y05u5AM0=
+
+Name: assets/textures/room_103/light_lamp2.png
+SHA-256-Digest: 8hg+lae2aaJdx62VrER1b0kbUY4CrZYKYVG24d7BKc0=
+
+Name: assets/textures/room_103/light_lamp2a.png
+SHA-256-Digest: qEIXc23xQU2BoRGcU1kPXG4qqGX8Mrh2Cx+zfLTDxjk=
+
+Name: assets/textures/room_103/nightstand1.png
+SHA-256-Digest: p4in01TAo0Df6vph33ewwqbbxZeB1QMsHNzOwMRX1Zw=
+
+Name: assets/textures/room_103/nightstand2.png
+SHA-256-Digest: GdS2VhUMV1zOXFBAgdHb9gTGuwk5qbq3L2p2doFW8cg=
+
+Name: assets/textures/room_103/phone.png
+SHA-256-Digest: a0Kxnd/eved+zWUVC3lLE752xLBJRmXdPiFPn7hjPJs=
+
+Name: assets/textures/room_103/plant.png
+SHA-256-Digest: RFiuKK0I4NVIrWHzyKTBbG97VhcXTVWuwpXugSV1O3s=
+
+Name: assets/textures/room_103/shadow_lamp.png
+SHA-256-Digest: Jplj0xna/TeXEzEhet7Y2NKBBBOjbTrRNZoUcFYFN4I=
+
+Name: assets/textures/room_103/shadow_nightstand1.png
+SHA-256-Digest: pvSgmwQGycN7Q24aSXGWDcpaWVD1WbfGeiKrrOxR6s8=
+
+Name: assets/textures/room_103/shadow_nightstand2.png
+SHA-256-Digest: KAtSUbwnoTUGbHHUHB1ykWupCoHaa+sLcMbZ/fOaNXU=
+
+Name: assets/textures/room_103/shkaf.png
+SHA-256-Digest: OKey4BmKKL6PqqA30Z4txt5wNx7D0TEpr/96utBfIGo=
+
+Name: assets/textures/room_103/switch_lamp2.png
+SHA-256-Digest: PFjS7jPpQBNB4Ud7OxwkmmOptt8DR5ROb7/mYANaaW0=
+
+Name: assets/textures/room_103/switch_off_lamp2.png
+SHA-256-Digest: jsH68WDv6RafJ6/zyHpg+AoOBAyHvdXHd7SDhlEFF84=
+
+Name: assets/textures/room_103/table.png
+SHA-256-Digest: GSsJgTaiWiu0BO+EwG0f/xKx5E8FF8IrC+YvhnDPSzE=
+
+Name: assets/textures/room_103/table_shadow.png
+SHA-256-Digest: whLTYgZUx8f258/HjQLlHK+9UXwur65bpCRZ6Ywhg2c=
+
+Name: assets/textures/room_103/trubka.png
+SHA-256-Digest: 1rhGDmI8uLHD25T0R8gLLcONh6qp5VfLY4Qz9RZAoeE=
+
+Name: assets/textures/room_104/ambience.png
+SHA-256-Digest: FjK8OrrruQIsUJhycl5wal8z0AEYqIwcbUZsYxtOTeM=
+
+Name: assets/textures/room_104/back_bed2.png
+SHA-256-Digest: 0teFuy9r4+2uILbSdesXZ78ZTHvd2dLbDzUFfjdlmKA=
+
+Name: assets/textures/room_104/back_door_motel_west.png
+SHA-256-Digest: uSW0gwcTGnyJdMRDGILAY7lYeD7Zovuh8HxV+LPcx4M=
+
+Name: assets/textures/room_104/back_lamp1.png
+SHA-256-Digest: Vu4g5O/UeUlBd0LRDT2g5RgIJ80SGly+yFexQYgiZFg=
+
+Name: assets/textures/room_104/back_lamp2.png
+SHA-256-Digest: Jf5hyyQShOg42ZpvUHF9kfUypvYfyeYTpjXwkFUsGpg=
+
+Name: assets/textures/room_104/back_light_lamp1.png
+SHA-256-Digest: Oz0cO0lsYl1+kigP7DUR9Y7oOQRmrGkYsmcLsd0syYY=
+
+Name: assets/textures/room_104/back_light_lamp1a.png
+SHA-256-Digest: RFPvbrrdskG4wVRhXTAMFRii2S0/jV98kcGv8BhHdKg=
+
+Name: assets/textures/room_104/back_light_lamp2.png
+SHA-256-Digest: J0bFrcLXpJBM4l1Gq4Zu4jm8lxOLpXbCef5Idq+uxoc=
+
+Name: assets/textures/room_104/back_light_lamp2a.png
+SHA-256-Digest: 57XKHwQZLNaZwfquvVLgoITMeKvzr7kmU8DW4PrbOrg=
+
+Name: assets/textures/room_104/back_light_window.png
+SHA-256-Digest: oiiMt20+8owuSL1KpChRDmS8Jrebinyy+ZLzEslJ2Zs=
+
+Name: assets/textures/room_104/back_louvers.png
+SHA-256-Digest: 7+DDrf6MBLSRyNYe6ijFtbmEY7Ks0kh4c48pTYb4Los=
+
+Name: assets/textures/room_104/back_luk.png
+SHA-256-Digest: BH2nyYdftPVUW77beZum/GQ9cTHttIovywSHdFHpTZo=
+
+Name: assets/textures/room_104/back_shadow_bed2.png
+SHA-256-Digest: QLdQPfPPi5dQ2yuQ1QlQvXdEt7FwkvhGuCWDx8IsiVg=
+
+Name: assets/textures/room_104/back_shadow_lamp1.png
+SHA-256-Digest: uMRc0VIO6xaDcMFpK2xvr/09MFevV1wcEWNMYWrLtT4=
+
+Name: assets/textures/room_104/back_shadow_lamp2.png
+SHA-256-Digest: fGOUX1Ox6IrtjM/z7/AO3VntbfOL6wHbo1nUegclW6U=
+
+Name: assets/textures/room_104/back_shadow_table.png
+SHA-256-Digest: NGtU+TymMZOnQ1cTZ28W3+LubKoW4VH9CtueDQvXy/Q=
+
+Name: assets/textures/room_104/back_sky.png
+SHA-256-Digest: c+aVgPBX2JESRSXre5wLWBVViSn0O3+l6heVPxS/wXU=
+
+Name: assets/textures/room_104/back_switch_lamp1.png
+SHA-256-Digest: s6TSZDVT7aP1PrJ02HnlKSLLiWE11tEweSgNONGXPZw=
+
+Name: assets/textures/room_104/back_switch_lamp2.png
+SHA-256-Digest: Lz2xyqTiGzQA1Y3WHe2+FLUDxISOgAeSylM3COtI/Tg=
+
+Name: assets/textures/room_104/back_switch_off_lamp1.png
+SHA-256-Digest: HR9KRY+L51B435JlKR0kPuJAMZAbUuIaD1roMyeH6oE=
+
+Name: assets/textures/room_104/back_switch_off_lamp2.png
+SHA-256-Digest: wMyazSqdbnRSvNHxN7WwtMhohWBEDGINmHsPzOJyfOs=
+
+Name: assets/textures/room_104/back_table.png
+SHA-256-Digest: Tt2dHD+E3UIjQ3WEa1GkpE1zbPXaPCtcN+Zlnq3tb6A=
+
+Name: assets/textures/room_104/back_window.png
+SHA-256-Digest: nuucx9lTL4+dOeTVrNyJ0YVWKDxDq3EeFcTs4U0TQhg=
+
+Name: assets/textures/room_104/back_wire.png
+SHA-256-Digest: kq90Jad8kDr5594fesRrLcMERLc/3M9xcUP8hO3Br+o=
+
+Name: assets/textures/room_104/bed2.png
+SHA-256-Digest: XlNif5qwEEpJ5fj0Ih5upMb0Etf2qb0Sr7dpiX3ueaw=
+
+Name: assets/textures/room_104/lamp1.png
+SHA-256-Digest: jlDDOssEZjIyHps41897aselfN0EQbx5PvSI51oVbdI=
+
+Name: assets/textures/room_104/lamp2.png
+SHA-256-Digest: pfkNSlG0VyBN3O1u80k7znc5cNkAQUbCQ74FPIP21BA=
+
+Name: assets/textures/room_104/lamp3.png
+SHA-256-Digest: xZT+YYC5TiuaEgeFi9f2xx2qL2qMIFvkV+3rY7FU6n4=
+
+Name: assets/textures/room_104/light_lamp1.png
+SHA-256-Digest: V58SoFHXMJHGFlBlO8oNuK5t3Zo2WYjjOJrLf00hNLU=
+
+Name: assets/textures/room_104/light_lamp1a.png
+SHA-256-Digest: TcM/SqiqyIT0oteQfEKsivuio6ehQburzexFXb2tkUQ=
+
+Name: assets/textures/room_104/light_lamp2.png
+SHA-256-Digest: zOekCnuL+MbYyrsn7T9YeP6XwVQtC3aC6KE8mq8ux28=
+
+Name: assets/textures/room_104/light_lamp2a.png
+SHA-256-Digest: q35aAGLRW3X6w7Gzex9KDFJLE9aNQGRrWzcqf5fLzLg=
+
+Name: assets/textures/room_104/light_lamp3.png
+SHA-256-Digest: VNTQOO0i1MvkrjjPvAQiv2r1VlMeCuUPj7pG6bSv0GQ=
+
+Name: assets/textures/room_104/nightstand1.png
+SHA-256-Digest: y33S58rTMtBPeWFln5VZ3alVPZRLtSq7mvv13plNtfc=
+
+Name: assets/textures/room_104/nightstand2.png
+SHA-256-Digest: BH4BRumBlpQWuYGkh4eik1UNVDkDpUH8YvZSv8VSWRc=
+
+Name: assets/textures/room_104/nightstand3.png
+SHA-256-Digest: kIxSZ3ARgQ4aj6LV47WANRCQ2ez3gdN80UzcRnfqqp8=
+
+Name: assets/textures/room_104/paint1.png
+SHA-256-Digest: SJIKp3U1ZT7Uid5Syx8knT6ZFqQFLhd000QBBTuToBU=
+
+Name: assets/textures/room_104/paint2.png
+SHA-256-Digest: XChfjuaTJmaBpzMCY9CfVaa3Ed8oDPLX7ZBaJhzewPE=
+
+Name: assets/textures/room_104/shadow_bed2.png
+SHA-256-Digest: Zvkl5Xqk6BxAvN3g2HTkhJYOImL3t+OTxOE0gjGyM5c=
+
+Name: assets/textures/room_104/shadow_lamp1.png
+SHA-256-Digest: s90c/HmRqG6k1ZEhv8FbK1TPVtj3f5u7x6uwSG/w3yE=
+
+Name: assets/textures/room_104/shadow_lamp2.png
+SHA-256-Digest: agfn1RnFKq2DSeI/aFml8yoe6YhA6LvO9xAx1Qxh0jM=
+
+Name: assets/textures/room_104/shadow_nightstand1.png
+SHA-256-Digest: 9lMRWmmHrH9K17RmOtOWnp1yqoa/AZTilaXR+HWJvYY=
+
+Name: assets/textures/room_104/shadow_nightstand2.png
+SHA-256-Digest: 6mL/JVxPrR188xePCRjqRc+TaR/A18Ez5VQUGqOaWHk=
+
+Name: assets/textures/room_104/shadow_table.png
+SHA-256-Digest: zuptH/cdGbAJxm53qrZxycL6inqHqOyNfnxkm1W7d1g=
+
+Name: assets/textures/room_104/switch_lamp1.png
+SHA-256-Digest: IHmJHORhoCNaQYAkvcYDSEGgIoyGbjzoMm0G3fIh+wE=
+
+Name: assets/textures/room_104/switch_lamp2.png
+SHA-256-Digest: J93ZNiTdwlxyLbC3QtF7ZuS77Uf83Wizc/WgX0CkMIs=
+
+Name: assets/textures/room_104/switch_lamp3.png
+SHA-256-Digest: O5mh7bqotopuLbMWjUBOFe3da1U+MtpWs4KmTaPSBfs=
+
+Name: assets/textures/room_104/switch_off_lamp1.png
+SHA-256-Digest: Mkpkrwgd+bp4B4N7FnCx6JkpsZve3dzW59L3H0rVAt0=
+
+Name: assets/textures/room_104/switch_off_lamp2.png
+SHA-256-Digest: 4VTjWRbo2yo15oX/xopiDYqVRqlo78Gb2S4mvwcwdmM=
+
+Name: assets/textures/room_104/switch_off_lamp3.png
+SHA-256-Digest: mixBrr+PEudlSb2ju1D0g0cyxYY85Iq3Z0MjmzJvEbo=
+
+Name: assets/textures/room_104/table.png
+SHA-256-Digest: kln9OcXCAYS8e48/R37CaW1GvXbmk2+NMBGolcasdw0=
+
+Name: assets/textures/room_105/ambience.png
+SHA-256-Digest: GoKeK70nqy4psIjFrX/rlTa0TWgerJut6B/mq71+9TI=
+
+Name: assets/textures/room_105/back_bed2.png
+SHA-256-Digest: WNXZmZ5pLDKPUMnowl5NFjgp75Oxpl2c3CVZinPj7Bc=
+
+Name: assets/textures/room_105/back_chair.png
+SHA-256-Digest: ZF5+SgFlTgX29jxNDvXaBNCsBXOOC5LZdabmrd6dL+U=
+
+Name: assets/textures/room_105/back_door_motel_west.png
+SHA-256-Digest: +dPDnH5YbAuLrDDcCcSjqGM1x/gN9bSahgEn0rQl11s=
+
+Name: assets/textures/room_105/back_elka.png
+SHA-256-Digest: jG/B0IZv44OiRoGyuYDxb0JSCJcb3ZS8QtBrXHwN3BQ=
+
+Name: assets/textures/room_105/back_gift.png
+SHA-256-Digest: IQ4MEcn7k2v2ReYYedPeHhrFFgL0/tsY+oKYiKEOlPM=
+
+Name: assets/textures/room_105/back_light_lamp3a.png
+SHA-256-Digest: mFxR4jAA4Tmvj8pXMScJVGhdswQZA5NFierQ0ldtIdE=
+
+Name: assets/textures/room_105/back_light_lamp5.png
+SHA-256-Digest: BzPrbSzNj3tX56vymrTbSPqhYeGMivTJhk7Pz/eTYYk=
+
+Name: assets/textures/room_105/back_light_window.png
+SHA-256-Digest: v4XThDMu7LesRpBtNLdQdEQGo9TkNoHoIbGOhYkCss0=
+
+Name: assets/textures/room_105/back_louvers.png
+SHA-256-Digest: 41ffpDfXfcrNyVh52sknXHhnS9y0bveNMnYQa38pkwc=
+
+Name: assets/textures/room_105/back_luk.png
+SHA-256-Digest: oI9z2aw4PxxOZUtbVXjPt9E5nW+i2mKSLx/AOxFF4yw=
+
+Name: assets/textures/room_105/back_phone.png
+SHA-256-Digest: d+eGqCqwiP2oey1O54AR/n30+1Dz85/a1HBkZfJE8KI=
+
+Name: assets/textures/room_105/back_shadow_bed2.png
+SHA-256-Digest: 2Hu2SV9azGm/bMhV67/f/H/APMAaGVhF/4/OpuNgSwc=
+
+Name: assets/textures/room_105/back_shadow_chair.png
+SHA-256-Digest: jlWRMCWDjNZ8jV6cpavVZURcHdYTUuRld50ZBtefIrE=
+
+Name: assets/textures/room_105/back_shadow_elka.png
+SHA-256-Digest: c3ppw8dfUnyCRv4HzNc5NVg7vg4ROiv+d73Vsj4pcmE=
+
+Name: assets/textures/room_105/back_shadow_gift.png
+SHA-256-Digest: qVanzTRpQn0JVK0tjtz+XeTS2IfLi4QdO1Pb4Wa1tBU=
+
+Name: assets/textures/room_105/back_shadow_shkaf.png
+SHA-256-Digest: oCGE0dxQLm6J97hr3l8gZRa+Me6sUMgh+eHnqtS8OiY=
+
+Name: assets/textures/room_105/back_shkaf.png
+SHA-256-Digest: IWJzYn2t4cHWG+LILk6i0obLhzoYHOQvAFE00tBOLt8=
+
+Name: assets/textures/room_105/back_sky.png
+SHA-256-Digest: ZvDiOQ+gx94NHPawB8xwbWmu1Do/zf9lgb5WHMzbmDI=
+
+Name: assets/textures/room_105/back_stul.png
+SHA-256-Digest: BNLe5DHUiOOM1tTV5LC0ZrBvTloSlqu3O+XK1WHRt+Q=
+
+Name: assets/textures/room_105/back_switch_lamp5.png
+SHA-256-Digest: ZdumjqmmGXzLtxLpW+d+yzqyOUyK24lVtZO1GyZZrE4=
+
+Name: assets/textures/room_105/back_switch_off_lamp5.png
+SHA-256-Digest: +8xW4X5DYqUD6PAVx95bjaolZp/GdNH6z3ZVJccELsY=
+
+Name: assets/textures/room_105/back_trubka.png
+SHA-256-Digest: sTvGSSMnZsbjgXBiZiOi8m+elfKRTpwo3ZmdmVO9R7g=
+
+Name: assets/textures/room_105/back_window.png
+SHA-256-Digest: FSafIIx5U5oQ9TWcmyUzzIxyqM1pFEf5aIPWd3GXHvc=
+
+Name: assets/textures/room_105/back_wire.png
+SHA-256-Digest: BjuTbv7kdMT1p59q3xxsxxVs1VDdRRj5e/EzW2oLqgY=
+
+Name: assets/textures/room_105/bed2.png
+SHA-256-Digest: Zk8FHpoweNzRIT5z7zu4xWxTk4drvYzn0jUMYXg7SR0=
+
+Name: assets/textures/room_105/chair.png
+SHA-256-Digest: PrcFFygG5Nsrde4hyFZ8YaumZf9h53IOaph0+P8oChc=
+
+Name: assets/textures/room_105/elka.png
+SHA-256-Digest: +HzS7wB2UtOZiDoK/DGQ6mlPPpeOCK8Cdx0JOli8sVo=
+
+Name: assets/textures/room_105/gift.png
+SHA-256-Digest: V1SPLxGkAtVFmpFTwDPWUsrprdjhFuMvO7m/dQFFegw=
+
+Name: assets/textures/room_105/lamp3.png
+SHA-256-Digest: gwOnTIIzGoC521c1eM/RjtDu0parwUYXAulXZNRCpX4=
+
+Name: assets/textures/room_105/light_lamp3.png
+SHA-256-Digest: HuA2Bwd4G94x8VgYIE3MlDAVZTrZZ+fGC8ca2bJ00hU=
+
+Name: assets/textures/room_105/light_lamp3a.png
+SHA-256-Digest: p6k42bKzpECPtrptbCB3aKLEkUofn08CZ5QspqAB004=
+
+Name: assets/textures/room_105/light_lamp5.png
+SHA-256-Digest: DUMvKhZZqpiUdKSMMlgopRDdSRXJ+J7YoO2ztLU7HnE=
+
+Name: assets/textures/room_105/mirror.png
+SHA-256-Digest: 8p+xHsCHaVLHcMSClEsnqrNvFnayqB0cU2qn346fOq4=
+
+Name: assets/textures/room_105/nightstand2.png
+SHA-256-Digest: 7ce/3cZn4gXhJdT6RuJ4Pq5HdwATbXqEOoiKEGNvcIs=
+
+Name: assets/textures/room_105/plant.png
+SHA-256-Digest: Hz9zzrPRzg8/aX10My/FBeLWkeudIOD2rpGErvixb9Y=
+
+Name: assets/textures/room_105/shadow_bed2.png
+SHA-256-Digest: 03w22Qt2xPE9rZT4GyEVXQtcNdZiqRdhfXVTDB466I8=
+
+Name: assets/textures/room_105/shadow_chair.png
+SHA-256-Digest: MZ3ZRJvTI6Ofz6JSIivDSZfHK2mht/2WdxQEOWSTQxo=
+
+Name: assets/textures/room_105/shadow_elka.png
+SHA-256-Digest: ejJwoRluy5mWuQDSXXuAbNZiyO6MzpL9neXyLTX/pmA=
+
+Name: assets/textures/room_105/shadow_gift.png
+SHA-256-Digest: 7QByks+cQHyw4VtTAg8AYhOaq/FbKTDQi3BxMl4/bec=
+
+Name: assets/textures/room_105/shadow_nightstand2.png
+SHA-256-Digest: musJKAjZ70OCX6OQsxE7VTtN2mPYAk7OkmmuqOEcWqc=
+
+Name: assets/textures/room_105/shadow_shkaf.png
+SHA-256-Digest: 26HWCsYX45CwIzVUsfqvRL0EolYTB6/OVHaZuw2mNac=
+
+Name: assets/textures/room_105/shkaf.png
+SHA-256-Digest: pPeMB7fPrTxzx2XIlA0y5kfXZUCbEkK8BCe9zq7pYX8=
+
+Name: assets/textures/room_105/switch_lamp3.png
+SHA-256-Digest: 3WcxlOHVA0UCUsjHEsUwA76JdRBhENGHZvLKV1cpvtM=
+
+Name: assets/textures/room_105/switch_lamp5.png
+SHA-256-Digest: GOqc1sZ359Wg75Cw+Z54aI2vEBo74WagUrjnv/L9vO4=
+
+Name: assets/textures/room_105/switch_off_lamp3.png
+SHA-256-Digest: ZYHngBhNEBwGioXUjYtth/ichdY9Z0KOWQUNXqi9sDI=
+
+Name: assets/textures/room_105/switch_off_lamp5.png
+SHA-256-Digest: 9Zs2BU3zbdszvPP5XmJdpjZJDC9FQXCass/GnfvubGo=
+
+Name: assets/textures/room_106/ambience.png
+SHA-256-Digest: hPRvMrMiaQmJQpoSRJqGv14vcoG94ZxpB3nJFNepn/s=
+
+Name: assets/textures/room_106/back_bed2.png
+SHA-256-Digest: 37dJFDaVwdLdVNGJT0SUo1YU1BOTyIx96JktaAy+x1w=
+
+Name: assets/textures/room_106/back_chair.png
+SHA-256-Digest: wJMvchUsPOTjQ3NAY5ImnrquICWbmyI5A10etb2/tqk=
+
+Name: assets/textures/room_106/back_door_motel.png
+SHA-256-Digest: 7PTH2bCByWdnLxgaDm98l5hBeLjJmXqiQCzf0GzrGFA=
+
+Name: assets/textures/room_106/back_lamp.png
+SHA-256-Digest: dX0Tg4Obp4cHIi2Alf9o60aDWzsvi7FB3M/aYUkqey8=
+
+Name: assets/textures/room_106/back_light_lamp2.png
+SHA-256-Digest: WjrzA7OBIhrrnwTtCRQxAazIpm3gZdK4IXGPR9i5w9k=
+
+Name: assets/textures/room_106/back_light_lamp2a.png
+SHA-256-Digest: s5ph8OquIlr+//jKMOo7Z4kTNhYbFxQUvtRWQIU1+K4=
+
+Name: assets/textures/room_106/back_light_noise.png
+SHA-256-Digest: dIV8TvQ0b6Pt9EN/XJhfdBep6CKMDEpIz4UMCRI33C0=
+
+Name: assets/textures/room_106/back_light_window.png
+SHA-256-Digest: bGMo+4IqXmRuBJ9vfVr6nmOBV+Mh6M/4sf9s4ibANl8=
+
+Name: assets/textures/room_106/back_louvers.png
+SHA-256-Digest: qX7sJ54zY6fRupPRp9r5NoUkksthVY1EAZtXxLX7mQc=
+
+Name: assets/textures/room_106/back_luk.png
+SHA-256-Digest: 9RTkl51Mynj1dLn7gaeripTFp1wtI1Uznx5l8i+x4RE=
+
+Name: assets/textures/room_106/back_shadow_bed2.png
+SHA-256-Digest: dIKcjiCFrtjWhwuRHBdREgbAzYLXFKl7dhDLRxfXoUo=
+
+Name: assets/textures/room_106/back_shadow_chair.png
+SHA-256-Digest: cU9j6q8NUFsG1or7i6znxIeZL73fOQ/vwZlx4YyaAQ0=
+
+Name: assets/textures/room_106/back_shadow_chair2.png
+SHA-256-Digest: MTqOHPhV2wiCeYfEMP/TzApIsOP8esJo3QlvnwinZHg=
+
+Name: assets/textures/room_106/back_shadow_lamp.png
+SHA-256-Digest: 349/ny6mo/sh4GQZsBzGqe6mze4ey3EaFxjtOWw0JE4=
+
+Name: assets/textures/room_106/back_shadow_table.png
+SHA-256-Digest: J6ZwLXYqO3+enWp6j+cWaMeF4O+/aAJZL/q/0ymeH8E=
+
+Name: assets/textures/room_106/back_sky.png
+SHA-256-Digest: hSMrzZDDe5nXAJ0sYsCCanFlyrv8EU41VtxFFZ8Uljw=
+
+Name: assets/textures/room_106/back_switch_lamp2.png
+SHA-256-Digest: ZReliRwxtmJM2u2Ad5bLDZqJBbtw3fSN87XnlSmKWU4=
+
+Name: assets/textures/room_106/back_switch_off_lamp2.png
+SHA-256-Digest: u4ePsD8I/F3qPXp8GPP4V3dYgdYb96AewOTz8HrI0dY=
+
+Name: assets/textures/room_106/back_table.png
+SHA-256-Digest: OTFbue9b9KxjOmXzjH3yg8cDFG5Nye8WrjVpneroEYI=
+
+Name: assets/textures/room_106/back_tv.png
+SHA-256-Digest: gMkAv0A5Vz7wR7nHqhqwq7R2cGVUje3iAsyP4HfC6nU=
+
+Name: assets/textures/room_106/back_window.png
+SHA-256-Digest: ihiLbWS6Rrf2545b9ZCY4G7adQhoha3oncE8GEpiYb8=
+
+Name: assets/textures/room_106/back_wire.png
+SHA-256-Digest: HGvDQ179Vj6LAODnSNzwsxLHfBhhayiVGV1CS7KgRuE=
+
+Name: assets/textures/room_106/bed2.png
+SHA-256-Digest: +nFCkyfb0XPP+Zog/+/YnSeQvA72X5TKXPYU9XltuH4=
+
+Name: assets/textures/room_106/bed2_shadow.png
+SHA-256-Digest: Gsjblz0mYbzp4IdgqCpNUlnal2OJ4GPm7uiJHGXrDYY=
+
+Name: assets/textures/room_106/chair.png
+SHA-256-Digest: /7LnUuR5wwrcaqsIZrZ1r5JtsiiiUButaYgiUVndChA=
+
+Name: assets/textures/room_106/lamp.png
+SHA-256-Digest: kClUFcE8cpsrQLFthdaj8IMhFZsctUypUDH0cy8Ezkg=
+
+Name: assets/textures/room_106/lamp3.png
+SHA-256-Digest: DWy/2b7QXSfFpMNf+QVVlIwuN7DmzMqyApF5MZgFaBg=
+
+Name: assets/textures/room_106/light_lamp2.png
+SHA-256-Digest: 4dic297KqgABY0Gi9I1nulTJTU/691L44SY4Eke37t0=
+
+Name: assets/textures/room_106/light_lamp2a.png
+SHA-256-Digest: 5CgHlZzEv+lvUv11ezzxJ5gvyYMZknHxID59W+qCPTs=
+
+Name: assets/textures/room_106/light_lamp3.png
+SHA-256-Digest: zGHl2j3KeIl8KBlKOEr3/bf1i09Me7GK6MYsJprqtY0=
+
+Name: assets/textures/room_106/light_lamp3a.png
+SHA-256-Digest: 8T7PpPlLqXqP2COzzUQwQhUqySd9mcghkPspQqZSAoQ=
+
+Name: assets/textures/room_106/mirror.png
+SHA-256-Digest: GzfaOKRLyf0TzMgyHAPD3Vd25+DAfHUAHLuloKj1IEI=
+
+Name: assets/textures/room_106/shadow_chair.png
+SHA-256-Digest: AwxL4ApJS5Q2xrb00jBLHIgzN5d/ZQavm7exxTL4vKk=
+
+Name: assets/textures/room_106/shadow_chair2.png
+SHA-256-Digest: aGmwfJHFA3Jull6PeW4x1k7P1gHdyJccswrM93++hB4=
+
+Name: assets/textures/room_106/shadow_lamp.png
+SHA-256-Digest: MQh5exjoLUSZs3v7gnI4T3cuq04kjuaYan+b9Ub9Ja0=
+
+Name: assets/textures/room_106/shadow_table.png
+SHA-256-Digest: qXBzn+UL0n8X0dQCQ4VbYgnmJQwTgbPB/13RsR6XjQ0=
+
+Name: assets/textures/room_106/shkaf.png
+SHA-256-Digest: nSU7nGQk8P4/AWSUdOa6zuUAs+e5RsypqbM9rSR2Kpo=
+
+Name: assets/textures/room_106/switch_lamp2.png
+SHA-256-Digest: 4q/pSRTG2w0y+siBU6Mjd9uX8rKdqQYgza+tzpWKIaU=
+
+Name: assets/textures/room_106/switch_lamp3.png
+SHA-256-Digest: atvA+R5jN51qKkeuXbS5imcb7m55WZVDGpitKJ9GGwQ=
+
+Name: assets/textures/room_106/switch_off_lamp2.png
+SHA-256-Digest: M+Y9uC3yKH/64s83WhkaYE9RhjIOperVSlWsy0TKeHc=
+
+Name: assets/textures/room_106/switch_off_lamp3.png
+SHA-256-Digest: mWx9t5Nj1hCpNOxr1ib9Otmi4PzT5OIfSSupo/vAfH8=
+
+Name: assets/textures/room_106/table.png
+SHA-256-Digest: JwT3Db/lXwvcShyvpmColG0vgLsH9N8Uts3A6BpURIE=
+
+Name: assets/textures/room_106/tv.png
+SHA-256-Digest: o3haEKnp+tCsHav9i0lVVZDOqMtUTSj9thp7L+11xy0=
+
+Name: assets/textures/room_107/ambience.png
+SHA-256-Digest: yjSnDQyUkxxbJvljoS49SVfcYUrABuN6EW81Gj1NB00=
+
+Name: assets/textures/room_107/back_chair.png
+SHA-256-Digest: XIXu8n4coSXKZ4M977qheQ+M8ijgaAuVfGoGAzz+pXc=
+
+Name: assets/textures/room_107/back_door_motel.png
+SHA-256-Digest: 1XIqwuuE5D+VBnD0CwUXeg7K4B6bUkORP/ehNHJg3h4=
+
+Name: assets/textures/room_107/back_lamp.png
+SHA-256-Digest: nY5VSEbaBCCSBntzpUywSGdHYy8OvrmvRP3mb637PW0=
+
+Name: assets/textures/room_107/back_lamp3.png
+SHA-256-Digest: StWU6QAaeGhPBYYeZ+A7A/yLA9zjf/8fQUugXv+r8mA=
+
+Name: assets/textures/room_107/back_lamp4.png
+SHA-256-Digest: ZZdbGY7yUhO2YoebQaujUMf2XUBoOAdt+B625JFSQ/k=
+
+Name: assets/textures/room_107/back_lamp5.png
+SHA-256-Digest: rSuEHq6NhK6FIGAp8G0xnoEYq1ieK9QsAwtVfM/40lU=
+
+Name: assets/textures/room_107/back_light_lamp2.png
+SHA-256-Digest: 4eMRsSBCUfwijk1zdqaaSsMByp+FfWNdvWCeCgG/t6o=
+
+Name: assets/textures/room_107/back_light_lamp2a.png
+SHA-256-Digest: Tt0phxjbSqjLksy76EGlRZAMPzCTmJPHMy6/7DlzNvg=
+
+Name: assets/textures/room_107/back_light_lamp3.png
+SHA-256-Digest: mIxn4Nf485wq+g8FlVvyvyG8C9lfDh1wusJxvSzxZrk=
+
+Name: assets/textures/room_107/back_light_lamp3a.png
+SHA-256-Digest: YXp89DOIjimIgf0VjS9Uk8sSEyDjx7V4C4dMULEf0cU=
+
+Name: assets/textures/room_107/back_light_lamp4a.png
+SHA-256-Digest: Qd0GUWW/34vCtf0yosYwbKa9qy98wZFxSNgnDnoCEKU=
+
+Name: assets/textures/room_107/back_light_lamp5.png
+SHA-256-Digest: BatBWum0v5/6E70RZ9m2dwtNLnw2tC26GT260GpJDig=
+
+Name: assets/textures/room_107/back_light_lamp5a.png
+SHA-256-Digest: Qyw+kankkOtkt/UlnoNiDDIEIiIyv1/RRMon05IJ6jE=
+
+Name: assets/textures/room_107/back_light_window.png
+SHA-256-Digest: 8ycgvpttXtRbbXCuiZ54EnUg8pd0ZGSQU/Lb9l8jbqA=
+
+Name: assets/textures/room_107/back_louvers.png
+SHA-256-Digest: LgTTy5xarXrPl/COhjUKT0iFP1rpnBrRB9leeYRj8h8=
+
+Name: assets/textures/room_107/back_luk.png
+SHA-256-Digest: mE0pQwnhkap9x8QysSeeQ+/krsXHV3/UnMzSli59yjU=
+
+Name: assets/textures/room_107/back_shadow_chair.png
+SHA-256-Digest: +mh/vFknwq07aN9v5oMzlVGwheUjvUCVqsZB3OdDdAc=
+
+Name: assets/textures/room_107/back_shadow_lamp.png
+SHA-256-Digest: Bv0HMlTqVA81aOnXFloiBdKE2YorE45cFuRr5cWT65U=
+
+Name: assets/textures/room_107/back_shadow_lamp3.png
+SHA-256-Digest: ZUSENWtoERF4r26EB58hZEe7tRvF1Y1BfwEdZrGDmuo=
+
+Name: assets/textures/room_107/back_shadow_lamp4.png
+SHA-256-Digest: BlM90zktzbs5JtOWG3A7xiA6BhqtBfCXHXSIh9zkjQg=
+
+Name: assets/textures/room_107/back_shadow_table.png
+SHA-256-Digest: rK3ZWEtOR5VI7zZSVcZUo8UttWtcVCcBYMGzfRpyPnk=
+
+Name: assets/textures/room_107/back_sky.png
+SHA-256-Digest: AqwNpFb7Zy6hjpdSJzgnE4pGD9KmpHv0t3SMascmcGE=
+
+Name: assets/textures/room_107/back_stol.png
+SHA-256-Digest: 66xFCbxNwJFr4QAOm62CmceI2aX0RgFJFKhV4S5BEoQ=
+
+Name: assets/textures/room_107/back_switch_lamp2.png
+SHA-256-Digest: IuwptaOgzotfqleFUmPtLx+5wnBarqqvUnPy6nrY+ng=
+
+Name: assets/textures/room_107/back_switch_lamp3.png
+SHA-256-Digest: 7ykpn6XuNnEGv/YprA3yCJsAHbPSPvL5gp6TdXD+2Tc=
+
+Name: assets/textures/room_107/back_switch_lamp4.png
+SHA-256-Digest: Eb/MSxtW5G7dwedBlap5eyCB8TTd7RUc7WXlW3TLdHA=
+
+Name: assets/textures/room_107/back_switch_lamp5.png
+SHA-256-Digest: uUWvLXa2shLxghfjk7LqPigz3wzttVCBfXTpdr+gI/8=
+
+Name: assets/textures/room_107/back_switch_off_lamp2.png
+SHA-256-Digest: KDc/N0gBZp6fRJAHtyHat21abnD6idPoCR2p4yFO6QU=
+
+Name: assets/textures/room_107/back_switch_off_lamp3.png
+SHA-256-Digest: l1ZbUzZcwVKcdr5nIk/12ogsycmMleiE12rxHAw/TWw=
+
+Name: assets/textures/room_107/back_switch_off_lamp4.png
+SHA-256-Digest: KKhIibYwDExc9FAZXUlVpD18s7HwpleeiWHHr1OWldo=
+
+Name: assets/textures/room_107/back_switch_off_lamp5.png
+SHA-256-Digest: VR0FXgek4iHKp0yITOsKrdox0rDTCn4F3Rp7WG7LUJk=
+
+Name: assets/textures/room_107/back_window.png
+SHA-256-Digest: LjPgXiin3yg8BQmzXC6VT6JuOoeL4BYnWm81QtaahQo=
+
+Name: assets/textures/room_107/back_wire.png
+SHA-256-Digest: QjQ5ENsXZyaU4YXXmkCbWQCfvWSWp+U53NBOD5s/JPg=
+
+Name: assets/textures/room_107/chair.png
+SHA-256-Digest: 5Ncg1+Tfq5eMjHt6b4ZtQYcUpr4BqMTaco20z6KQuoA=
+
+Name: assets/textures/room_107/lamp.png
+SHA-256-Digest: Q8HtiC4XU0xUCOhQQOrm6IRVab5UoVt8Gjlnbf5X/iM=
+
+Name: assets/textures/room_107/lamp3.png
+SHA-256-Digest: 3wdMoLwy3TBIINQFNAZ72MAhYBRCWqKRH1t9BzGAH5k=
+
+Name: assets/textures/room_107/lamp4.png
+SHA-256-Digest: RaGEtrdSl93AEc4EYOU++4AeVL6JLOnr2RpkRVuT2wo=
+
+Name: assets/textures/room_107/lamp5.png
+SHA-256-Digest: 3vuPzvr4JjhS0g1cstVTj6Fk4R6WhQTjY0XgEcVT3yA=
+
+Name: assets/textures/room_107/light_lamp2.png
+SHA-256-Digest: 5itk4GbJK0Ygf7OwROiVHaqImt1UlR8Pr02ehAkx8jc=
+
+Name: assets/textures/room_107/light_lamp2a.png
+SHA-256-Digest: X5C6CXIOZlKp0xkdjKvLcLixWvQDPCPQ9P5IATsILkY=
+
+Name: assets/textures/room_107/light_lamp3.png
+SHA-256-Digest: axpAIOoosmmTMIWB/6TdxQtezxldrpF56Qeil5KU4jE=
+
+Name: assets/textures/room_107/light_lamp3a.png
+SHA-256-Digest: bN0f1f1r6yaQDXPbneBmio5BUrKTdifVAlLuDOA7qVQ=
+
+Name: assets/textures/room_107/light_lamp4a.png
+SHA-256-Digest: 9IN2UDAlz51Mv3rMNmKa3rH8uP25lMmnzzAyfuVtrLE=
+
+Name: assets/textures/room_107/light_lamp5.png
+SHA-256-Digest: TU+Vpy9h6dMLwmu2Yt64ylluIxoIEehGSx3uxNXFV9k=
+
+Name: assets/textures/room_107/light_lamp5a.png
+SHA-256-Digest: f7iYszsvH/k011FygAPaClJmguUuyBUTxoSsjV1aFEc=
+
+Name: assets/textures/room_107/mirror.png
+SHA-256-Digest: ZREjJClTxVvOhWxpkA8ryrsblgnR+kNs70nkRMIznzs=
+
+Name: assets/textures/room_107/shadow_chair.png
+SHA-256-Digest: 9jaEuISj2PbbX0cMz1EKbmUhyF6BmDPZ49X+oDyjEFM=
+
+Name: assets/textures/room_107/shadow_lamp.png
+SHA-256-Digest: KhjJ1/SwV4uoiaBCJBEBIp9OEkk1Kt+SKq5/vQLkbno=
+
+Name: assets/textures/room_107/shadow_lamp3.png
+SHA-256-Digest: 8h+HUyfW/6cT2Lmodj6NosZ8tph+7+AE8t01nsl7Jbw=
+
+Name: assets/textures/room_107/shadow_lamp4.png
+SHA-256-Digest: TOzI0O88FSKntJkJAVB30xgHuD9UwYJO1PlKpNNhs6U=
+
+Name: assets/textures/room_107/shadow_table.png
+SHA-256-Digest: I0Exd8n20funEFkAdKuvSwV0VyWr4el37gQRhDh1IBw=
+
+Name: assets/textures/room_107/shkaf.png
+SHA-256-Digest: av59ieifbbV6lqVzsIpUXA4pQJESVbPZFdwSGBynqmY=
+
+Name: assets/textures/room_107/stol.png
+SHA-256-Digest: o6cxf4A+umOD7ZS76gFPMl8kArJuBue7ZXbURHm7UQ8=
+
+Name: assets/textures/room_107/switch_lamp2.png
+SHA-256-Digest: p+5bKxruXtJbvWA00yIvUSfiI0IC1p8Lf8BY3AK8EoU=
+
+Name: assets/textures/room_107/switch_lamp3.png
+SHA-256-Digest: TeeAnoJMm5PaFR+Af/4jO94m1v+LdAVXCGFaFOqvHRU=
+
+Name: assets/textures/room_107/switch_lamp5.png
+SHA-256-Digest: 0GTjyAmpzgz6mZC4HEJdfKv/NDTJdgM6FwK0k7rjN60=
+
+Name: assets/textures/room_107/switch_off_lamp2.png
+SHA-256-Digest: vdEjj+sMrW+u72smxqmNIp6ammc/uHW5ThCOx5VWFkk=
+
+Name: assets/textures/room_107/switch_off_lamp3.png
+SHA-256-Digest: ZOxA4869sIGkndoO14znGenuNc8oDF5JMskjao2w8Y0=
+
+Name: assets/textures/room_107/switch_off_lamp5.png
+SHA-256-Digest: HBUoqvqi7BVKGNE7OWZdE0tkspLKVrFsc/vib44SpmA=
+
+Name: assets/textures/room_crypt/ambience.png
+SHA-256-Digest: JsQ6X5/w/WGH32S0Wj6WnxgGz2jL+nrFem5z1FVtPVI=
+
+Name: assets/textures/room_crypt/back_bshadow.png
+SHA-256-Digest: UyRjX4fNNsuhegK1DdYTsHUEFTZhfjhtYno6AjFmf+M=
+
+Name: assets/textures/room_crypt/back_cooler1.png
+SHA-256-Digest: TYgoAAwmhct0tcYXVIubO1P1GXGHFO4HVjqsRr1dvkM=
+
+Name: assets/textures/room_crypt/back_cooler2.png
+SHA-256-Digest: cuKIfrA+VBFx5XLHC3Q59BpADBh9Ds4ck0n6AY+ad84=
+
+Name: assets/textures/room_crypt/back_door_motel_cemetery.png
+SHA-256-Digest: 2rP1jASBDtbDZ0Nb3c2E8lI18McyKVByL41uc6u/dLM=
+
+Name: assets/textures/room_crypt/back_lamp3.png
+SHA-256-Digest: h6iE2htJSWoMDU8WXkBhJMiCjcT14El8vZki92+jxUI=
+
+Name: assets/textures/room_crypt/back_light_lamp1.png
+SHA-256-Digest: SM7gMw3O9ftbT/kfqENKFCkbyBftz8tlzDDYZldf+C8=
+
+Name: assets/textures/room_crypt/back_luk.png
+SHA-256-Digest: X23vXlrfVa44En3qB9pnmxotIwF5djh3cqoXvxaWJA4=
+
+Name: assets/textures/room_crypt/back_switch_lamp1.png
+SHA-256-Digest: WqN5Nl9nZUpqWboYp3fzgoQ6EQOWMlTWWS6TV9/ysW4=
+
+Name: assets/textures/room_crypt/back_switch_off_lamp1.png
+SHA-256-Digest: /GWM+hq9SdAQdLQuNjlPYcSCkSxZE21E7UledRUGMcI=
+
+Name: assets/textures/room_crypt/back_tomb1.png
+SHA-256-Digest: jDQjsmW3aIRG3QdhKiGvEL2I7LUqWZQewnf19VHdKnc=
+
+Name: assets/textures/room_crypt/back_tomb1_shadow.png
+SHA-256-Digest: odLQEDfWli0p4jwM4vxRvho/9qPgarWz8oM8ZfcFwqY=
+
+Name: assets/textures/room_crypt/back_tomb2.png
+SHA-256-Digest: wJk565EF8/vzemC6FvaoaP6O0MSRZxRiatXZIHEjBGE=
+
+Name: assets/textures/room_crypt/back_tomb2_shadow.png
+SHA-256-Digest: DakesiCSSEMMU+lkptoyhJVVkQtMHu3IoLZ6vKyOjRM=
+
+Name: assets/textures/room_crypt/back_tomb3.png
+SHA-256-Digest: aOZ5WoweJvP5/3jnDY6yGbni3UTXx0fNZHdyc4ENBQY=
+
+Name: assets/textures/room_crypt/back_tomb3_shadow.png
+SHA-256-Digest: PlCXrINORC+hin9JzGo09mgxwSpPIlP7nPJmbx2Ksqc=
+
+Name: assets/textures/room_crypt/back_web.png
+SHA-256-Digest: NFR6vnf18h0/crZPRMnkW327UEfmhA/dIUN/VP5aE74=
+
+Name: assets/textures/room_crypt/back_wire.png
+SHA-256-Digest: K3iofY9+9tOrEVIyDOTj+masDb4vo3X4l3lCZo6YIBw=
+
+Name: assets/textures/room_crypt/bshadow.png
+SHA-256-Digest: QUMqNlZbL63+vXFN1V2iipmm7qGv8FH3P8kCmgodvxU=
+
+Name: assets/textures/room_crypt/cooler1.png
+SHA-256-Digest: grgCStr5wWntPBUM74S8AjooiJD4BAtfqXDOZ057MgM=
+
+Name: assets/textures/room_crypt/cooler2.png
+SHA-256-Digest: sUAw+5NOlyBB7UTTh6/E/MS4/lSIenHlhESH18Bh+OM=
+
+Name: assets/textures/room_crypt/lamp3.png
+SHA-256-Digest: O6xf7dGNljK8IWzy3RZ+fDxnbcMn4ebecZ0uo9ZwTng=
+
+Name: assets/textures/room_crypt/light_lamp1.png
+SHA-256-Digest: Vsf6zEse3sex9PzxO01eFrj70odZ9RD4GDwW6M3lvGo=
+
+Name: assets/textures/room_crypt/spider.png
+SHA-256-Digest: NC8RN/Nsx7g3A6uaOlYiyByNpDfnbLxlrbYyKDp708c=
+
+Name: assets/textures/room_crypt/tomb1.png
+SHA-256-Digest: kGZIsGIupJM/pauYj89ew8XekQXBsOKa5xC3aavwasU=
+
+Name: assets/textures/room_crypt/tomb1_shadow.png
+SHA-256-Digest: 2qSn+2LBQYfP17xKXQVsxiXzFw3ovRIArOIvWSX7/NY=
+
+Name: assets/textures/room_crypt/tomb2.png
+SHA-256-Digest: ekg48zX6jBdFCfIf3MeuN1reTURX2kiFqcJAOVP05VU=
+
+Name: assets/textures/room_crypt/tomb2_shadow.png
+SHA-256-Digest: m4WELWO3x7aIcyHyUpjNVC/0KR/i3VE00AWerhWrE40=
+
+Name: assets/textures/room_crypt/tomb3.png
+SHA-256-Digest: QXEeQpY7a31LS3zQfSHPSPJp5t8iKazJ/Zq4nASys1Q=
+
+Name: assets/textures/room_crypt/tomb3_shadow.png
+SHA-256-Digest: LrFIbzd7yqVJyY7QrOdzbbb2N8ugcyQ/wvjkCjcYSGA=
+
+Name: assets/textures/room_crypt/web.png
+SHA-256-Digest: KMMVEAsBB3dLVD3sPhAMbs8yAz2kwjS37IBk77OemZ4=
+
+Name: assets/textures/room_laundry/ambience.png
+SHA-256-Digest: aadbkY4gzkk8wKqnehq0RO+N5rEsb5goCDzqeLdDBqY=
+
+Name: assets/textures/room_laundry/back_cooler1.png
+SHA-256-Digest: 5ERdYyQb5XpsoWhgt8uE/u9o4NHDyuUXW4LMlX+0+as=
+
+Name: assets/textures/room_laundry/back_cooler2.png
+SHA-256-Digest: 0mlpfIB8OQcvkqN/06tJUkk4/AqX9FWAm87RI4bXTC4=
+
+Name: assets/textures/room_laundry/back_door_motel_east.png
+SHA-256-Digest: GeR7vT+Ch1tmPTfSl/4Qfockiia78nxOwfVpdGyJPvY=
+
+Name: assets/textures/room_laundry/back_lamp3.png
+SHA-256-Digest: YwdAdnb/G+pO+On3CAUd4G3ibzhiKGsS74mk7nQMOuk=
+
+Name: assets/textures/room_laundry/back_light_lamp1.png
+SHA-256-Digest: v7ft2F0BmsXY+x4j93RabYNhHkNVTQKhbY/I+OKtkEI=
+
+Name: assets/textures/room_laundry/back_luk.png
+SHA-256-Digest: PelwmiDUcAMKW/1qd7WM5PULhDfbH9awlb2Goh0QB4w=
+
+Name: assets/textures/room_laundry/back_machine1.png
+SHA-256-Digest: 0gj72D/KNrfCxOcHiTIBCYNhF0VlsmAWDF6WGSEBXIE=
+
+Name: assets/textures/room_laundry/back_machine2.png
+SHA-256-Digest: uJ7ONKm/9+WIkFBKLvLve7MroUfYXIVd4wUEUCNY9uY=
+
+Name: assets/textures/room_laundry/back_machine3.png
+SHA-256-Digest: pKKnRgbm7oaRpqpNJqM8MzXiIzz4Wkh+3beBJ9L/a1A=
+
+Name: assets/textures/room_laundry/back_shadow_machine1.png
+SHA-256-Digest: 2PODFltF5ZEyLD3qpxPrOaVc6KM8SVMnHIacbUpH+iE=
+
+Name: assets/textures/room_laundry/back_shadow_machine2.png
+SHA-256-Digest: eZ8jGKoeU9IqsHpWHEWPoes9wpOmd0ZHtGEOcUNls+k=
+
+Name: assets/textures/room_laundry/back_shadow_machine3.png
+SHA-256-Digest: /9qOI7R9zgRAFfw9OGxfYeR/I3Vb8QZgqAH3h6xy3ZE=
+
+Name: assets/textures/room_laundry/back_switch_lamp1.png
+SHA-256-Digest: msA5tL4IlbTtd1nhEy36NE1MF/kKn0sKkYVsdbsYHH4=
+
+Name: assets/textures/room_laundry/back_switch_off_lamp1.png
+SHA-256-Digest: CSxo/yanEngCK4+lql/pKrXlljQGz3OIWRiuDDl2YdM=
+
+Name: assets/textures/room_laundry/back_wire.png
+SHA-256-Digest: VxFCIxWjiadqDTlx7+H6bxEnkmbsM0YJNRJH6rrsJgg=
+
+Name: assets/textures/room_laundry/cooler1.png
+SHA-256-Digest: oU0O8+HKBukT5bZ/WkcudX8bfL++r88tx4uSCyAyly8=
+
+Name: assets/textures/room_laundry/cooler2.png
+SHA-256-Digest: 4xAzvLLquHPkkBlteUHbrLewO+KffqT+FGV9t8ptzyA=
+
+Name: assets/textures/room_laundry/lamp3.png
+SHA-256-Digest: 0+l3djnWdJf56VcGejp/VHAgPeMz1jIArh/ocRR5JNQ=
+
+Name: assets/textures/room_laundry/light_lamp1.png
+SHA-256-Digest: BEJpWiPDqtqUA5V4MnFA4n2YIjapcln6AIN3Zo0Xk8A=
+
+Name: assets/textures/room_laundry/machine1.png
+SHA-256-Digest: s4TdcMikoY/4Fccu3O9qf9JOz/d9U56KGz/GT+4qsb8=
+
+Name: assets/textures/room_laundry/machine2.png
+SHA-256-Digest: QWVAiX9sMPyW0gJ7mQt89xWw+2g6onGEiCK0nE/82Is=
+
+Name: assets/textures/room_laundry/machine3.png
+SHA-256-Digest: qgS085gYFl7Zni/4M4KO96twteqmdtGW2JXsmk1540k=
+
+Name: assets/textures/room_laundry/phone.png
+SHA-256-Digest: kG6zBWybmH3pB7Up64ruj1HOFZd7RsWFBFYBY/obO08=
+
+Name: assets/textures/room_laundry/shadow_machine1.png
+SHA-256-Digest: 92kpbjkGYXKvAXRO1fIEzwvR/M9S1wtuSCMcVaO3KuY=
+
+Name: assets/textures/room_laundry/shadow_machine2.png
+SHA-256-Digest: 9rk9WduBtbXf4NIbSgZ2FBeNO1ynla2rUD/iKqkU+LU=
+
+Name: assets/textures/room_laundry/shadow_machine3.png
+SHA-256-Digest: jkgzZ2SPd0CbJvQNn0rzeZO5LSzOcu2TbghItKAO9ZE=
+
+Name: assets/textures/room_laundry/stand.png
+SHA-256-Digest: lok220yHgB4UnOJKFwspnTPRyvBL4r5/JHScPoJdbI4=
+
+Name: assets/textures/room_laundry/trubka.png
+SHA-256-Digest: z10wsp+Rht+ybQ1scXM+JIXK5eYzf4mPCGLmig5R0GI=
+
+Name: assets/textures/room_reception/ambience.png
+SHA-256-Digest: nHohgpqyIMc6Am4koUsT4whryAd8JwvXcpiwS6Xdu08=
+
+Name: assets/textures/room_reception/back_cooler1.png
+SHA-256-Digest: NoLU5sAfuXxda6hgRhW6Xc0UjjyxE9m7R6/Gfnp5KnU=
+
+Name: assets/textures/room_reception/back_cooler2.png
+SHA-256-Digest: cfCXls9jQ9GOOk4WngTqMnGDif4ZTdDfLRFb1Xb3Rh4=
+
+Name: assets/textures/room_reception/back_door_motel.png
+SHA-256-Digest: /QUeB0r1sLtslKrjC1K3uSWVvb78I2M1HqiEv9dxm2M=
+
+Name: assets/textures/room_reception/back_lamp.png
+SHA-256-Digest: H+JbkMG6fDt51ut9QmVSZBqtlNrU1FYIqZcyc93nBUQ=
+
+Name: assets/textures/room_reception/back_light_lamp1.png
+SHA-256-Digest: NxuM/p6w2aQvWbIgeFY2RcnA6jWDEyGsqNJNJNvRFmA=
+
+Name: assets/textures/room_reception/back_light_noise.png
+SHA-256-Digest: HMjMZh8vET5deDTkXDmEQ2x5TIQ2dGya3h2pJWRz3OQ=
+
+Name: assets/textures/room_reception/back_light_window.png
+SHA-256-Digest: 2QbRzjGlvBq1MYvFZLu37wyGfFWkJz82BVEfK+m5iZ8=
+
+Name: assets/textures/room_reception/back_luk.png
+SHA-256-Digest: Cj9VDtdZTnfX6LyfG4Au+kQJXHl0hr0Aj+4sNezQEnc=
+
+Name: assets/textures/room_reception/back_monitor.png
+SHA-256-Digest: fYqDcSAI5JMepJFwPGFGqJRsoScUnsH48acs3+UiEbA=
+
+Name: assets/textures/room_reception/back_phone.png
+SHA-256-Digest: F7zcjMVt35XPRM0pf62+ubtmWhZ7n0noD5XurOL0EZY=
+
+Name: assets/textures/room_reception/back_projector.png
+SHA-256-Digest: YRfrmdKaNWaVIvwCtCTk7M+6wd9f6tZhoWBaxWVXIg4=
+
+Name: assets/textures/room_reception/back_projector_light.png
+SHA-256-Digest: fjMKBR7xg9tRhN4fF54qNjMXy1GFeMrhFCvXR0L6ubk=
+
+Name: assets/textures/room_reception/back_satir.png
+SHA-256-Digest: 4HkViTqbXKg2gL2sShMMrrnvIxztuZFW5J1OF/rJ9ec=
+
+Name: assets/textures/room_reception/back_shadow_stand.png
+SHA-256-Digest: WF2JxOz1Rj5G5a6GxKpOOfZ/UaFUR7654tUoE90Z13M=
+
+Name: assets/textures/room_reception/back_sky.png
+SHA-256-Digest: G3vOiBwA6cOOKdGXcw+n5bdkAnL8d3ThEPmBEPiQBGI=
+
+Name: assets/textures/room_reception/back_stand.png
+SHA-256-Digest: 7iS+ACPCAtxg15WDaVcI5WsSlWPM9/yOLMZQFOYaEtE=
+
+Name: assets/textures/room_reception/back_stool.png
+SHA-256-Digest: xbhqp5nauJBpuhmDjPdZf01XvbHQJ73sm9Uq8rqli0E=
+
+Name: assets/textures/room_reception/back_switch_lamp1.png
+SHA-256-Digest: KEbjvWUO98vB8XGhGzNmYXyM9q3LqsDGqmI2THsh/ng=
+
+Name: assets/textures/room_reception/back_switch_off_lamp1.png
+SHA-256-Digest: tDQqqJlU1py93BbrrNp31dO49BTdnnB9VqXaDyhD8H8=
+
+Name: assets/textures/room_reception/back_trubka.png
+SHA-256-Digest: AZxoF5fpAMkblWA5oSTNLnXuMFCs2+ddL7AM3lWVVvs=
+
+Name: assets/textures/room_reception/back_tv.png
+SHA-256-Digest: QlHTijXBfWm0W1oRWuwL1qT2sVSqGhEN1x8OLd1dQmQ=
+
+Name: assets/textures/room_reception/back_window.png
+SHA-256-Digest: BQsXEFZH1Gy56Ugx7ztnHVe2i+dUAFlEdfqA1qrdz1A=
+
+Name: assets/textures/room_reception/back_wire.png
+SHA-256-Digest: tZ3anhwcK8F37tpNFEy+W5pVd+zwqZTgq7jbNo8b6KE=
+
+Name: assets/textures/room_reception/bhead1.png
+SHA-256-Digest: 8aRO+tVQLZXlGiEll4Ujhszcv00+AaYv7sj9YUKeogY=
+
+Name: assets/textures/room_reception/bhead2.png
+SHA-256-Digest: ggG//xFy/fS7xGEsAwCgtdqXOXO+ijtvnhG43NiG4Ng=
+
+Name: assets/textures/room_reception/bhead3.png
+SHA-256-Digest: ofOK6wE0/CL84TBKKvOsuBNi3vcxPbfHG3A7xc0Ryuo=
+
+Name: assets/textures/room_reception/bhead4.png
+SHA-256-Digest: gdaI6+27rJSgbH2UekwIBE5D1E/ve0jx4wCqYe0CRe4=
+
+Name: assets/textures/room_reception/board.png
+SHA-256-Digest: vHsN22SPxPtKozqJV/mzW0FYfw3de8be5Y2kVKZXRr8=
+
+Name: assets/textures/room_reception/board_handle.png
+SHA-256-Digest: jB/QKVRK+VHjQk5ABN3ORJkURYniezcSyVRZs0KcHeE=
+
+Name: assets/textures/room_reception/board_jal.png
+SHA-256-Digest: AK97vbZt9d3Qb2OBACFF2Rxy+yA8MABd+HB68FQk8ME=
+
+Name: assets/textures/room_reception/cable.png
+SHA-256-Digest: c6QpF9FQdgiO/Iux45C/aZMaBlWeoKPJ5p1qqGSj5gk=
+
+Name: assets/textures/room_reception/cline.png
+SHA-256-Digest: ZT+BtmincB1zSdVaBQ1Wu/gYrxSGlSr7UvKUwIWGy3Q=
+
+Name: assets/textures/room_reception/clock.png
+SHA-256-Digest: x1NkphvqZ2PGBxo5MBojidOMru8q5zGrjL/zbLywXsE=
+
+Name: assets/textures/room_reception/clock_hour.png
+SHA-256-Digest: 9I47U7Gd4aeNx86tsJSX/MLqBRonSQt5z9YFix0tZRA=
+
+Name: assets/textures/room_reception/clock_min.png
+SHA-256-Digest: it+PUHekRHnxH1uWtPlYX/PJNPTJOi2PGno99VI1iH4=
+
+Name: assets/textures/room_reception/clock_top.png
+SHA-256-Digest: V0s1Oo4zeOEmE5XauPcr8yMw47B55m6qheD50XvliPw=
+
+Name: assets/textures/room_reception/cooler1.png
+SHA-256-Digest: XNPv1lfjRJhr9kq/DuQhAADFseEu23KtfCcmPVsMvAQ=
+
+Name: assets/textures/room_reception/cooler2.png
+SHA-256-Digest: eqK0xE/DmPcZgWRepiK7LgJuWR5XqwcKpBFvLDu2RNs=
+
+Name: assets/textures/room_reception/gir1.png
+SHA-256-Digest: vlP+w5C2QdSLXwNLCN1c1MrQJqvq5ybo4w5EDgcLZo0=
+
+Name: assets/textures/room_reception/keys.png
+SHA-256-Digest: gd4E/ylQnEh8VZ97iOC6oW/Ac28rZmDXce2+aG9Ok7M=
+
+Name: assets/textures/room_reception/label_here.png
+SHA-256-Digest: tQrv/bwoxmijDh2OFdtViQULD1eqU6q50jQaoiddqEg=
+
+Name: assets/textures/room_reception/label_map.png
+SHA-256-Digest: 7wzRvnIHT0x6ZeKZAJDeqcMgycPwuzDl/9VJcHPIjq0=
+
+Name: assets/textures/room_reception/lamp.png
+SHA-256-Digest: ragqBukG/kpKroLRxcl6k8yZ4iqaRSqzB7m46S4jgEo=
+
+Name: assets/textures/room_reception/light_gir1.png
+SHA-256-Digest: GsxPDcBlD/WFeQqkz0v0tMIDFZgtTkorAvt87KKmD/A=
+
+Name: assets/textures/room_reception/light_idnd_room_101.png
+SHA-256-Digest: cc/A+e/Kbztin5gEDC6+kGWNm5gZdYAo3epVcEpc5tY=
+
+Name: assets/textures/room_reception/light_idnd_room_102.png
+SHA-256-Digest: CUYPTGIq8VA1+h8MM7Kro8F3LygBifzQjOO6PzW8MvE=
+
+Name: assets/textures/room_reception/light_idnd_room_103.png
+SHA-256-Digest: 2G7l2WCpTRAsYno6tqcW/LX/05hQBcRFVy0upv2o4S8=
+
+Name: assets/textures/room_reception/light_idnd_room_104.png
+SHA-256-Digest: f3NpV8MpjXAdedv1e7rExGjU4qaJAQUYSngyDy5nyCA=
+
+Name: assets/textures/room_reception/light_idnd_room_105.png
+SHA-256-Digest: cuqeG9hl3JpqJCHhtuLEGDLTjlyCqOi1PygRHs+X8T4=
+
+Name: assets/textures/room_reception/light_idnd_room_106.png
+SHA-256-Digest: lER9mvqzZzwuM5i1uZLYIIVmccQGBHe6U6G7RpsMF1w=
+
+Name: assets/textures/room_reception/light_idnd_room_107.png
+SHA-256-Digest: nRkHfKduKj/aRTykTDt2nAF2mqRVKY2aRXenWxbBqgE=
+
+Name: assets/textures/room_reception/light_idnd_room_laundry.png
+SHA-256-Digest: 0W51IClms9huLtTtR/XY8FJQvBtk0PzL7fbnLybXAUs=
+
+Name: assets/textures/room_reception/light_idnd_room_reception.png
+SHA-256-Digest: 9hqE8tWq2NmS4TMMrnu3bCQg+Wd0UqNGW1s5QHiRWfM=
+
+Name: assets/textures/room_reception/light_idnd_room_repair.png
+SHA-256-Digest: DDMYhkDPY4crt6ubz4cEUAs+qJ9wn+KcUSY3/Vdn59U=
+
+Name: assets/textures/room_reception/light_idnd_room_shop.png
+SHA-256-Digest: lLpa/W7/4J5/XiKccC6a37koEtICjn9pDZvruwsknv8=
+
+Name: assets/textures/room_reception/light_ind_room_101.png
+SHA-256-Digest: P2r30UNd9DjljFnI/2Uy3rEqm8exU/TSmXKQEO2mtXA=
+
+Name: assets/textures/room_reception/light_ind_room_102.png
+SHA-256-Digest: FJpXwqTPT3g/apSx3lMaNxVu5X2p52W3HehcEmmxdV4=
+
+Name: assets/textures/room_reception/light_ind_room_103.png
+SHA-256-Digest: Gw0PEzqPdgS9UILi9kKCTsDF/RyeRdJVMxLKSr1eWw4=
+
+Name: assets/textures/room_reception/light_ind_room_104.png
+SHA-256-Digest: jG/7L1ST7NKRZbFVRgo06gHc3ysD14EQ4eGksXCDOwk=
+
+Name: assets/textures/room_reception/light_ind_room_105.png
+SHA-256-Digest: eYSm+rW5U3WVhH/PqCzN1B47xq6oFjsx2AI4+NFwNZI=
+
+Name: assets/textures/room_reception/light_ind_room_106.png
+SHA-256-Digest: CMD5CvhGT5p3DC93aJLLD121tppw6TsoghpkL2us5KY=
+
+Name: assets/textures/room_reception/light_ind_room_107.png
+SHA-256-Digest: M8MgtfUNCFyffSJGOFJq/hiK8TzfHu4nakeiAHDTilM=
+
+Name: assets/textures/room_reception/light_ind_room_crypt.png
+SHA-256-Digest: stiQywUKdfoxC96nmCMvSLc9K5AOiNNBfozDLNWawBg=
+
+Name: assets/textures/room_reception/light_ind_room_laundry.png
+SHA-256-Digest: qP4+2TVHePoqu2FKfNC212tvDt63VPShTy5mMZHkT0A=
+
+Name: assets/textures/room_reception/light_ind_room_reception.png
+SHA-256-Digest: H4vb9bQzuF7/2vVfTpuuUDRhKYXc/KHd0a90kTIsK6g=
+
+Name: assets/textures/room_reception/light_ind_room_repair.png
+SHA-256-Digest: Q7bQr8bHkJ6IeMTcCCJotm/dauZL0Wz0dsmtr/YEHr4=
+
+Name: assets/textures/room_reception/light_ind_room_shop.png
+SHA-256-Digest: kMzQQQuPF1FwSNI7K9FGwots5z2A0afTK1U2FD4E9yA=
+
+Name: assets/textures/room_reception/light_lamp1.png
+SHA-256-Digest: CLT6ExIkCzHJa52dYZV37AXfUPe5EfXA7Q953rElRwI=
+
+Name: assets/textures/room_reception/map.png
+SHA-256-Digest: CL21Ol5mGj7kA4I3wtwcHbwtY01zMGJ92Iqf6J/VVgU=
+
+Name: assets/textures/room_reception/monitor.png
+SHA-256-Digest: M/CyqcQ3onw4NuuuA6oytuQ0Ca2tAPqP200d+6bpXCc=
+
+Name: assets/textures/room_reception/monshit1.png
+SHA-256-Digest: /qdvEcGgU8VfUMEOjdmNJ8Sl9t6menFYkCk+kAmuH7w=
+
+Name: assets/textures/room_reception/monshit2.png
+SHA-256-Digest: sjeK5r+uln+Xjznt+x3vpv4PwSH/3ERn1DdqHHpyujY=
+
+Name: assets/textures/room_reception/plant.png
+SHA-256-Digest: mfEVs6DuZVCodXKir/glQlj1Z4sw4O9mHAjoxFpjYro=
+
+Name: assets/textures/room_reception/projector.png
+SHA-256-Digest: fkBfnUz9UMMyoKyNgeTMPatT9pL9o3dhSFO7EELBXjU=
+
+Name: assets/textures/room_reception/projector_light.png
+SHA-256-Digest: k5bJjIMUkm7TDOPaQbaAz97X/g6dQUr7hGNaqfjd2LM=
+
+Name: assets/textures/room_reception/shadow_stand.png
+SHA-256-Digest: hGn9/GQtCRRDe0tBLQROA5gozQJtkLiOJYuDOUU3nMY=
+
+Name: assets/textures/room_reception/shkaf.png
+SHA-256-Digest: Dh3VZRYZjIt6KDGNKnncrCWS59x/Q1Eqli+egfaOEPM=
+
+Name: assets/textures/room_reception/slide0.png
+SHA-256-Digest: 08WZK9yO33bJQjBxh3rb9T7qFHkzo0pwLmtfX9Gx5q0=
+
+Name: assets/textures/room_reception/slide1.png
+SHA-256-Digest: OHaeRProQUjBXLIl7Am2gzH65fW0T/tw3cRKEwLJpEU=
+
+Name: assets/textures/room_reception/slide10.png
+SHA-256-Digest: eh118NTzetMEA33MWYCh2xgPNiMwzboALdI3gY0wB9M=
+
+Name: assets/textures/room_reception/slide2.png
+SHA-256-Digest: gjVrnvxL60iNnvIIfQfn/Cm1oUrKuYUuWW4lZlMkgn0=
+
+Name: assets/textures/room_reception/slide3.png
+SHA-256-Digest: l9MF6+bejJd2t36b6aBXbSMc1jS7C4MFFxSNrp2XkPg=
+
+Name: assets/textures/room_reception/slide4.png
+SHA-256-Digest: NponRuBS2mS7alTiwGkEb9zpl92OJWgZdmyHSLqn6kA=
+
+Name: assets/textures/room_reception/slide5.png
+SHA-256-Digest: onfxdzGK9QrxRTsYP9auyuGT6INFGCpe77jey9MKQSc=
+
+Name: assets/textures/room_reception/slide5a.png
+SHA-256-Digest: U9mnJjplEmd+BzkAwxjxfpW6zQfe20wccUz8BellO8s=
+
+Name: assets/textures/room_reception/slide6.png
+SHA-256-Digest: ZG67xLIxfmavN4RopiT/E5aF6/ALNxBKE2dk2uFTO/Q=
+
+Name: assets/textures/room_reception/slide7.png
+SHA-256-Digest: MWCsm6NyhBF+pmAuYKy6UApVpp6Uy/fnzAC37/hfLV4=
+
+Name: assets/textures/room_reception/slide7a.png
+SHA-256-Digest: h4b97CT+Gdu/boWz8KN8kjZ7mMiEOyz/CO3Px3jcki4=
+
+Name: assets/textures/room_reception/slide8.png
+SHA-256-Digest: 7VWfPc7YUqOvNhmgXzvHCov0GlOBb+r+apV9pHPpt+Y=
+
+Name: assets/textures/room_reception/slide9.png
+SHA-256-Digest: vjr5/HVw4a7cJoiA4hF4ZWfwIRsceGjh2QgcbHe7J6Q=
+
+Name: assets/textures/room_reception/slide9a.png
+SHA-256-Digest: 17fqM0WlURAVFAltCwIkk6SFhKxVAyoQOayG/ISqiQM=
+
+Name: assets/textures/room_reception/slide9b.png
+SHA-256-Digest: V2D+wblB+Is0XpLs6hPmSWRiZW4chzdKhm7RtUw1ruo=
+
+Name: assets/textures/room_reception/stand.png
+SHA-256-Digest: jtCZRC9iKr5Vi7uQov8OR2Nc+kf5X8CasaeIB/8pKes=
+
+Name: assets/textures/room_reception/tv.png
+SHA-256-Digest: 32BP5vLIjARx2X2nrM0UopaYshuk8BdD9KWYTnqOICc=
+
+Name: assets/textures/room_repair/ambience.png
+SHA-256-Digest: RW65KH0e+rcxd75J2yHtARNUq53KGgFrCX1yeuVc+Ds=
+
+Name: assets/textures/room_repair/back_chair.png
+SHA-256-Digest: cwO2kgY/vhzyFtXyjYAEXW/QjFJe5qSfEIPZuYJkTi0=
+
+Name: assets/textures/room_repair/back_cooler1.png
+SHA-256-Digest: 7QkpZaMo0JHdLhkkUvxPDfsYhC6o148uuoGm0e7VpAk=
+
+Name: assets/textures/room_repair/back_cooler2.png
+SHA-256-Digest: 1LPzvFLXFVeF+0PxUa3VxN3GBAjqwWgBr/5meXTDAOQ=
+
+Name: assets/textures/room_repair/back_door_motel_east.png
+SHA-256-Digest: b8Mv1G5/1CzCCt0Ogfl5GigfZ9ssa734Mrv2YmpEr7Y=
+
+Name: assets/textures/room_repair/back_lamp.png
+SHA-256-Digest: 4MaFl1OpQ4cnpws5tECipxm1nOFTFxMSn2rCPMgca4w=
+
+Name: assets/textures/room_repair/back_light_lamp1.png
+SHA-256-Digest: pFDcmAaLSU+loynNfc7JIn7mi/p6mkfLP9nOYwQ5ax0=
+
+Name: assets/textures/room_repair/back_light_window.png
+SHA-256-Digest: aTa1VcQVon40V7ZRH6fAPcQtusGDJ7GATiXrdF5YKPo=
+
+Name: assets/textures/room_repair/back_luk.png
+SHA-256-Digest: SuAI48S7LKoP61xA059tQbuIT0omiNoY/csgZYnh0n0=
+
+Name: assets/textures/room_repair/back_shadow_chair.png
+SHA-256-Digest: 81Oco6cLKtrIgoTzztK8oyZ/MCRWxBpCmh3jFGnGA/Q=
+
+Name: assets/textures/room_repair/back_sky.png
+SHA-256-Digest: fBlvKK7gzScxIF2v31kfueHKZWuPEDiSuaogI5lUfYg=
+
+Name: assets/textures/room_repair/back_window.png
+SHA-256-Digest: +FbV7cbXC15andeZjOHUcSaPxhQxszQUt4pu7rL9bP4=
+
+Name: assets/textures/room_repair/back_wire.png
+SHA-256-Digest: m28gi8UpFt2J30C2ZHl5QTMNTm9RoiecMMGMn8JPYDo=
+
+Name: assets/textures/room_repair/bshadow.png
+SHA-256-Digest: GsaPSCxxjkA/5WDLjxj+I+3+cyy9Hv7ZzbpgdvKfgjc=
+
+Name: assets/textures/room_repair/chair.png
+SHA-256-Digest: Fi1xQ/RQ03p2Jz9g4+vuXp5kxipHMhFeHkfvhEuuylY=
+
+Name: assets/textures/room_repair/cooler1.png
+SHA-256-Digest: SoX4IM6+xVo3gXVCXUwQ/P+0FUn4BMDi1+4CMXFNQGI=
+
+Name: assets/textures/room_repair/cooler2.png
+SHA-256-Digest: +8pF6EGFGtdfLxM6hx/AYHDFxG7agZWYUVwdFNjCyls=
+
+Name: assets/textures/room_repair/doll_1.png
+SHA-256-Digest: Y8YWIkKM0AHQ+JsRILXs5ZWZGCcK5rgK2g6Nkuj93aM=
+
+Name: assets/textures/room_repair/doll_2.png
+SHA-256-Digest: iTCQOr6ojOjL412TxUOPbW7HpVQInUAa5gBNkOUoLEg=
+
+Name: assets/textures/room_repair/doll_3.png
+SHA-256-Digest: DdjylrNI3LF9lrDYNpCBr/IhW5sLpMZH9tkw2Df8jnc=
+
+Name: assets/textures/room_repair/doll_4.png
+SHA-256-Digest: Pq637NfIhTQ9hUY26ndtzOLNjc01DnCE6p9p3GMLOYw=
+
+Name: assets/textures/room_repair/lamp.png
+SHA-256-Digest: ElfLWjrUrIk9AWtCBr+iDnrpUbqWzt9xPLL1yvdtpv8=
+
+Name: assets/textures/room_repair/light_lamp1.png
+SHA-256-Digest: VVAxTGm3IeBv9+WrzHOinKj69MjTyStGxaiBo/zlcP8=
+
+Name: assets/textures/room_repair/shadow_chair.png
+SHA-256-Digest: a9uZXAoFbWqkC9GYT1w+enA4X5l6I5XFP9D8iN1fN4Q=
+
+Name: assets/textures/room_shop/ambience.png
+SHA-256-Digest: +xShAt7arS/ROXKdd3B6L0PDlsmzuvKP1dF4lyi/GNY=
+
+Name: assets/textures/room_shop/automat.png
+SHA-256-Digest: On3MjbN9qQ6J8BnYMzv950GuhhYlumZn7/DYgT3T7cQ=
+
+Name: assets/textures/room_shop/back_automat.png
+SHA-256-Digest: 0ocwZ4BSYXqpD887PsfSTBExipQ8lHe8pRGp7IgDO0k=
+
+Name: assets/textures/room_shop/back_cashier.png
+SHA-256-Digest: +0gBaN9bmJ/JjXxdy7rJjMaDQdEI6msf8Hhp7zSFP34=
+
+Name: assets/textures/room_shop/back_cooler1.png
+SHA-256-Digest: l6bBe8YwrcHGJW5Xc9UciM8h/HOWcXg1OgXz7TCmH2I=
+
+Name: assets/textures/room_shop/back_cooler2.png
+SHA-256-Digest: 1OMhcuelk7oPTIMxirdy8sTCz6FI5hTOb40MDmlbPA0=
+
+Name: assets/textures/room_shop/back_door_motel_west.png
+SHA-256-Digest: QMs0Coull3vA/Q7NaOFxijVd+BQGjbNeIsQYJ3hIKSo=
+
+Name: assets/textures/room_shop/back_lamp3.png
+SHA-256-Digest: ktkJLYxoAWkZyM70wcBN3261+scU0Kv2w6i35ceZst4=
+
+Name: assets/textures/room_shop/back_light_lamp1.png
+SHA-256-Digest: rNlQXg+3H72/EorGScz/cRkbahFFu7zPXuc79jqXVAI=
+
+Name: assets/textures/room_shop/back_louvers.png
+SHA-256-Digest: qwPzgLVxd5Pz1xN7z0K+OU3IAHeb+I2QgEC8boKbUTY=
+
+Name: assets/textures/room_shop/back_luk.png
+SHA-256-Digest: GdSi07yBc670gHGJtR0uYEMM2GBU0PtyzxXEF8kx+wM=
+
+Name: assets/textures/room_shop/back_phone.png
+SHA-256-Digest: 6ma2UJDwVD7AFtaw7TeVIJDUi3uYJ6T00p0+37NieNc=
+
+Name: assets/textures/room_shop/back_shadow_automat.png
+SHA-256-Digest: 1JFNi/HYgqdOh8BxgGD9xdgZgc7px5MEvgjEG0k4qEw=
+
+Name: assets/textures/room_shop/back_shadow_stand.png
+SHA-256-Digest: NysCkrH9HCBB9ch/YoN1LPZgRaP0XvD7KfGhsOZHiYE=
+
+Name: assets/textures/room_shop/back_shadow_table.png
+SHA-256-Digest: 2UQ1mL4bMbQCOip7ym5gQ7rl7Yxfyhv9jHH7gGEGylw=
+
+Name: assets/textures/room_shop/back_stand.png
+SHA-256-Digest: /lJ22PR032TOu7KeqossTMW254iLDZAX6VGCECacVLQ=
+
+Name: assets/textures/room_shop/back_stul.png
+SHA-256-Digest: 3fj3CrIVHWY724Ag6iU/ufUk6z7mQuYjybMFsywVRFk=
+
+Name: assets/textures/room_shop/back_switch_lamp1.png
+SHA-256-Digest: agUzlVEzNkqR1+6iG1n5dsX/EdU2tVtL3gxnLWxK2Qk=
+
+Name: assets/textures/room_shop/back_switch_off_lamp1.png
+SHA-256-Digest: SQmil6bMIn3Pto4i6ZaHq76S5q4wwip0xpikJ1DsSKI=
+
+Name: assets/textures/room_shop/back_table.png
+SHA-256-Digest: esGI2KW7+N/ESaVJL+vOHo8/oGT9hxRHSgi5EU4bIwU=
+
+Name: assets/textures/room_shop/back_trubka.png
+SHA-256-Digest: hmOqapWV5fAcZHqGEjLLAIjixJWfwv5p2plOEuuxt2Y=
+
+Name: assets/textures/room_shop/back_wire.png
+SHA-256-Digest: RLBKnS+IiNm5bD+LD6UB5coUjBLx7hL4kR7Wku8buqw=
+
+Name: assets/textures/room_shop/cashier.png
+SHA-256-Digest: SSgXy1Ge3BfZk2JIUXPFpu1NJ00YRF1wWwFUbijPEQ4=
+
+Name: assets/textures/room_shop/cooler1.png
+SHA-256-Digest: zoMxhpKwReAcxDThzi6kuAdfMBUbIzkCsF/64LlDdi0=
+
+Name: assets/textures/room_shop/cooler2.png
+SHA-256-Digest: wrZbO81UlnvrzpQmS1SC+bWFgHyiEsPs452U5Xt1QJE=
+
+Name: assets/textures/room_shop/krpolki.png
+SHA-256-Digest: QiLvQKFytCI4YQbil3VpoayAWirbuK5RJbybzHajyiY=
+
+Name: assets/textures/room_shop/label_wanted.png
+SHA-256-Digest: o8yZdKZe3VrsuEgAEuEIqQFXFtupBoMkTZ63L/DCMr8=
+
+Name: assets/textures/room_shop/lamp3.png
+SHA-256-Digest: i/RP1xUAe584fliAR8tIg7bTpfVPE/v4qVsPNkwlWDY=
+
+Name: assets/textures/room_shop/light_lamp1.png
+SHA-256-Digest: ibQW3yTKXidhtrEVrSbTHphSgEDoEUpNJQmptPF8yxY=
+
+Name: assets/textures/room_shop/paint1.png
+SHA-256-Digest: Ap3s+Ym2XhO9Zsv8O7e3ad1KYAXdnxEMAe1B/Ped/fw=
+
+Name: assets/textures/room_shop/shadow_automat.png
+SHA-256-Digest: pt3jnr7e25UQxfLV9O9CTuqLUBoL6edcPCykEjGpmd0=
+
+Name: assets/textures/room_shop/shadow_krpolki.png
+SHA-256-Digest: B0efNQL1RFpDpBnPAK7krNVGc9N8yxdQBEvyaFclM9s=
+
+Name: assets/textures/room_shop/shadow_sinpolki.png
+SHA-256-Digest: 9l//nt13Ihc5rSAMSZO0luqFQFYPQsgowYNTSBKSOqg=
+
+Name: assets/textures/room_shop/shadow_stand.png
+SHA-256-Digest: SxFBc9qwFjEh7tuKP9iOc5B1yGMToR99BswtsXgUVJA=
+
+Name: assets/textures/room_shop/shadow_table.png
+SHA-256-Digest: CX77ZZ7XVle3nI7c4gu9Z8PyUieVNImUbqpk5169L9E=
+
+Name: assets/textures/room_shop/sinpolki.png
+SHA-256-Digest: rn8kOYnRnqtFjSdpha6ZjOnIrwQvO9jLb3+fAIhCzok=
+
+Name: assets/textures/room_shop/stand.png
+SHA-256-Digest: fH3a64l8hRgsKaS9SRSkb+XlCGEWjrDenWZ12jGS+4M=
+
+Name: assets/textures/room_shop/table.png
+SHA-256-Digest: 0/5BTLv//zr92RcOXpIWchsMg0XAo0sEKxvpSBoxsQU=
+
+Name: assets/textures/room_store/ambience.png
+SHA-256-Digest: GuyXg6xW/fMuH74sbsKp8KLJkNcmoAb/6Fv12yKY32w=
+
+Name: assets/textures/room_store/anyp.png
+SHA-256-Digest: e2AEzTWVj19vnT3dnJLzq844qbndJ5MlUzoKwR1r708=
+
+Name: assets/textures/room_store/bshadow.png
+SHA-256-Digest: FoYJpBnDFZlw0RLOmMN5wYGpl1H/X4ux78jKINutKdY=
+
+Name: assets/textures/room_store/bshadow2.png
+SHA-256-Digest: A70sAhv88I/kvbPCLk7UFLICwva4i8ECcrPbx435s2w=
+
+Name: assets/textures/room_store/cooler1.png
+SHA-256-Digest: wkD26Uaxvw4p2bZWFh9itQ3hdxhupoHPHexxbK5njXg=
+
+Name: assets/textures/room_store/cooler2.png
+SHA-256-Digest: iBMDdTp+kghaAcHm0ec5FzN17IbERxGW2Oa53393//g=
+
+Name: assets/textures/room_store/jdoll_1.png
+SHA-256-Digest: h/JnWjwnnf4qunzF6WqUXk+drLLvBiQoKVs+nsfTZ3o=
+
+Name: assets/textures/room_store/jdoll_2.png
+SHA-256-Digest: g1Sj3A07IUnbhogbfTopkLRCgtHobUbaosqBYcy4go4=
+
+Name: assets/textures/room_store/jdoll_3.png
+SHA-256-Digest: T67wXQDVcwFA2JugcjeqDFEXfsltzG5SlNEa3sk4O1w=
+
+Name: assets/textures/room_store/jdoll_4.png
+SHA-256-Digest: rxTczIROxJPuGZwPURfYPwoeJrmw0MCqVHeBUDD6IFY=
+
+Name: assets/textures/room_store/jeyes.png
+SHA-256-Digest: XY+Y14fDF0diUXxw9jxixfxb6nEpP0LfpCbZQ8ejBeU=
+
+Name: assets/textures/room_store/label_unlock.png
+SHA-256-Digest: 652wOpv6iJF2T4WX7vaJ2glYm9E1fZpEs8W7i/fT3vo=
+
+Name: assets/textures/room_store/lamp.png
+SHA-256-Digest: Awyz6Gy+Hip8Zbe/5JkdkSXIWZw1VtdyJ24NbOnqheo=
+
+Name: assets/textures/room_store/light_lamp1.png
+SHA-256-Digest: Te874YGSy+2yWujl166aP1c6Yk76/q2pyRxu335lWp0=
+
+Name: assets/textures/room_store/pok1.png
+SHA-256-Digest: DJUPSLzWbf2Ac8H32dmqSromMox/7muJ20N+np5DnrI=
+
+Name: assets/textures/room_store/pok2.png
+SHA-256-Digest: xsxSwm3/Sv8efww7n3cINp3QjRrei+ertwncbU3677w=
+
+Name: assets/textures/room_store/pok3.png
+SHA-256-Digest: W6xw+TgAubh1ZQfJ605d8L41O9KBnGDuUMBDwQv1tNQ=
+
+Name: assets/textures/room_store/prip1.png
+SHA-256-Digest: zoC8OF+geHWmi/BqBVYX/kSWM8UT89hR7V3Dz0fTfk8=
+
+Name: assets/textures/room_store/prip2.png
+SHA-256-Digest: M3m8wJmvTZe9JhFZiEBShIgW5EDCtW2hZYffQK1SDEo=
+
+Name: assets/textures/room_store/prip3.png
+SHA-256-Digest: Ijqd8jWolylqzs5sDWZFnrNCmO4L1Ufp0HX9lU1qtW8=
+
+Name: assets/textures/room_store/resp.png
+SHA-256-Digest: nHCQ5VxR+ZZv9AzPdkiGYeR4CG+y30jVA3gcJaxyKGw=
+
+Name: assets/textures/room_store/return.png
+SHA-256-Digest: oxlicfe3IyAEesZJT2AoemxYDa9qdOMABRAF5PHpb6g=
+
+Name: assets/textures/room_unlock/ambience.png
+SHA-256-Digest: esiQ+Id3YpNHDrjCqrlCHFqJlagv2XufBrT15C5Azns=
+
+Name: assets/textures/room_unlock/back_bshadow.png
+SHA-256-Digest: ZGkKYxeGBm9jnIGfHHXkayvcfoUSNPBuq2tZCQMGnh8=
+
+Name: assets/textures/room_unlock/back_bshadow2.png
+SHA-256-Digest: fXG59LgWr/NlBzkwCo6V+cpoqs6z26T2YI2OAcgyTvA=
+
+Name: assets/textures/room_unlock/back_cooler1.png
+SHA-256-Digest: 46hkGDFClBe+pJRpe9JDoEi4dZm/SDV6CsIlZp2uiZY=
+
+Name: assets/textures/room_unlock/back_cooler2.png
+SHA-256-Digest: O5uzJTMtZpmklP/G6gEcOfh3hOaIRWGtcaqeVKkvcXE=
+
+Name: assets/textures/room_unlock/back_die.png
+SHA-256-Digest: EEjyxN05SxeN2c8/vOT4pW4Qv3h+zh7diwYsikDYXgg=
+
+Name: assets/textures/room_unlock/back_label_unlock.png
+SHA-256-Digest: IhGsu0qVUP0mnatd3KakXzCovZVFITFBgT8dxY4s83I=
+
+Name: assets/textures/room_unlock/back_lamp.png
+SHA-256-Digest: tWRQuz/30dABnvfQr2KxYJOULCBO1gSJGaKpeoKQAB0=
+
+Name: assets/textures/room_unlock/back_light_lamp1.png
+SHA-256-Digest: 6Zx7leCaA+estPq8jxrVfS0pRZMHfHp1M8sn/jFwHtc=
+
+Name: assets/textures/room_unlock/back_sign.png
+SHA-256-Digest: Tnp5d7nf0dCQPPjD+2OXiLWKJUUM/rrXVNIPmDLK52M=
+
+Name: assets/textures/scene_diary/ambience.png
+SHA-256-Digest: 1gv1KYl9MXts3XhhXQzffRpOxFxQSzmRXWLbCbCe79k=
+
+Name: assets/textures/scene_diary/board.png
+SHA-256-Digest: pBHpzAGnXtE2SaF8PJ7zu66LFLXBdSyS0/jZvrtQWCo=
+
+Name: assets/textures/scene_diary/label_caption.png
+SHA-256-Digest: cE1MMg4n1cy+1v/SlGHYlLEtpO8Nmx8CFIZJPwbHELs=
+
+Name: assets/textures/scene_diary/label_sign.png
+SHA-256-Digest: sGChyU5cXfiXm7r8CCtHdlizDTucnxxdcEiXzivr3Qc=
+
+Name: assets/textures/scene_diary/label_text.png
+SHA-256-Digest: vWy5rsyruFwqTf7LVnQmhPtHlNg7XyhUX2Hdpncq0NQ=
+
+Name: assets/textures/scene_diary/light_lamp.png
+SHA-256-Digest: kKhMepz/70ayCGxl/FXN84+ytRtyhk5yAgSY0a52XrU=
+
+Name: assets/textures/scene_diary/list.png
+SHA-256-Digest: 6v6g80q2rCDOS0WGpyUIdGyllm0Ml2MWZqQ9huDwBwg=
+
+Name: assets/textures/scene_diary/pin.png
+SHA-256-Digest: UhEtyAnsZMQQ6rR+vZvhkyRcHqi9IZ5Td33OYhMpSwI=
+
+Name: assets/textures/scene_intro/ambience.png
+SHA-256-Digest: iG5uymDIgC9QcT7HOdT5xx5UFzsnhDDMCpdYmguhjcs=
+
+Name: assets/textures/scene_intro/eyes_light.png
+SHA-256-Digest: LgtDGRx2rhb4PWJSoa+N5U/XvYUKSJM0sJV9wDdyiLk=
+
+Name: assets/textures/scene_intro/label_text.png
+SHA-256-Digest: be+YaXogW+37/5eWNXATj2A3F1/CF/SfJi8koOYnF8U=
+
+Name: assets/textures/scene_intro/light_lamp1.png
+SHA-256-Digest: ZbYvLRq37PafmG221uCbgkhzYzDTRCzlkTFmFRY3qaI=
+
+Name: assets/textures/scene_intro/spine.png
+SHA-256-Digest: 4qrdTxXZmkw7itFfZMclfgnAj95XQnb3BzrNjJz6pqg=
+
+Name: billing.properties
+SHA-256-Digest: fqY4PDZEKMmALO8fwfSdps6FZj6BOnregflzLQTd4Ik=
+
+Name: byte_string_store.proto
+SHA-256-Digest: 4nCoszgUK0LwzK1LzjjNio7OVyT21zFBe67e9N2Aynw=
+
+Name: classes.dex
+SHA-256-Digest: eVkNTKiZPaBWOLiSfTwhZm3Jjkn27rm6ujTm46UBHs4=
+
+Name: classes2.dex
+SHA-256-Digest: aMSo0ySAPO1FF9rsmzUKiMDpN58DbuYiPAJK+DEZ4Js=
+
+Name: classes3.dex
+SHA-256-Digest: 3CKZkA68IlAkiMCuWaRHq4+Ar67f9UQQ/z8PThyIY74=
+
+Name: classes4.dex
+SHA-256-Digest: 0xW3EpM8yOPMiWKrqWHg3asaDuOigMmXaAosNHGaqa8=
+
+Name: classes5.dex
+SHA-256-Digest: QovMlMByxg3r8tgL/bPCFgzTH3qXsIxAm6JGPzUltps=
+
+Name: com/badlogic/gdx/graphics/g3d/particles/particles.fragment.glsl
+SHA-256-Digest: bei8EX7Pv3SjDVUdPRUmcqsF3tOBlG8AxejBQYrlUbg=
+
+Name: com/badlogic/gdx/graphics/g3d/particles/particles.vertex.glsl
+SHA-256-Digest: wXhg4EuVVgRIq+UH+s2RylzoDPRxxLfIsuHmLvhO2hs=
+
+Name: com/badlogic/gdx/graphics/g3d/shaders/default.fragment.glsl
+SHA-256-Digest: Zfi7AeOAGYSBMQqAnE342d31l3q3TeJWGqkY/P9pUu0=
+
+Name: com/badlogic/gdx/graphics/g3d/shaders/default.vertex.glsl
+SHA-256-Digest: wAH+Pq8lj3WnQ+/i2CJfVxFp2Z9br2ktsgKlkfzrHB0=
+
+Name: com/badlogic/gdx/graphics/g3d/shaders/depth.fragment.glsl
+SHA-256-Digest: 03RWRKhZWUODYRtDt/woMSQeM3CCe+GlZt/jeCe18ig=
+
+Name: com/badlogic/gdx/graphics/g3d/shaders/depth.vertex.glsl
+SHA-256-Digest: ywtXAhp1ZcKCJq48FUc0/Y5vdnvgcbdKssz7z5TTuCY=
+
+Name: com/badlogic/gdx/utils/JsonReader.rl
+SHA-256-Digest: A8OzU9EI75+dbb77IpH7+rree8iJWB+S17XsR6FUqtA=
+
+Name: com/badlogic/gdx/utils/XmlReader.rl
+SHA-256-Digest: qbA5fVR43ephIFOaGwA+hC1H+iOOcwe4lazoIh3+Ymw=
+
+Name: com/badlogic/gdx/utils/lsans-15.fnt
+SHA-256-Digest: LwojTmfO7PYeJ0LaCJVMOPkcUKJvn1Jr3s8cMrKG9+I=
+
+Name: com/badlogic/gdx/utils/lsans-15.png
+SHA-256-Digest: 0c1qNDT7mtNcqm5SCcoUNgAngLLqzzHDnXDGdmOf7Gw=
+
+Name: firebase-encoders-json.properties
+SHA-256-Digest: 7wdGW/TuhesJEVypn0Hmz90an0c0WtXHM8RT/eTtOB4=
+
+Name: firebase-encoders-proto.properties
+SHA-256-Digest: dKNRhDhPvwf43ImIiwUow1t+CxUQ/NFaN657T4NLJCA=
+
+Name: firebase-encoders.properties
+SHA-256-Digest: CjVWjqcqSx0qISlwM0nXsygTQ+bOlscG9Dm1F745xT8=
+
+Name: gatewayprotocol/v1/ad_data_refresh_request.proto
+SHA-256-Digest: GwsmLh8unz/3LDbx+XF2kuIeXfgPf/6hSiRLNGR4Xwo=
+
+Name: gatewayprotocol/v1/ad_data_refresh_response.proto
+SHA-256-Digest: 28FK3RHBCVCwDmXB88yf+ibWJr8sAkrhAjq/nWerf/A=
+
+Name: gatewayprotocol/v1/ad_player_config_request.proto
+SHA-256-Digest: 8rusenp0HzcfRoxdWJiWGSUJmjH0MOJF/25M3Ywhmp0=
+
+Name: gatewayprotocol/v1/ad_player_config_response.proto
+SHA-256-Digest: 2RKe9SYwDA8LfGqHoCNmQotjPP4FtaNmIlJAHAzFQPI=
+
+Name: gatewayprotocol/v1/ad_request.proto
+SHA-256-Digest: vKHzYVcK9zVl7CyeK69RBn8F4cc30Ky5hvw4jsY7fnc=
+
+Name: gatewayprotocol/v1/ad_response.proto
+SHA-256-Digest: jQU3OmvoMzF8oVn/XZt98w+FAvZTHsnNyu9Pw6c0NpY=
+
+Name: gatewayprotocol/v1/allowed_pii.proto
+SHA-256-Digest: BxzMSFszFuCS5xUI1qrqmrJe9VNxYIIvQ73R6iDWcXk=
+
+Name: gatewayprotocol/v1/campaign_state.proto
+SHA-256-Digest: MGidpGV6DNg4uSjeMGKqO0p/btEcQ8vUHIuLLZMWIZE=
+
+Name: gatewayprotocol/v1/client_info.proto
+SHA-256-Digest: fi8wHYmIzQuBU31zoyNwrvgznYuE1HTqwEOZCYXvrno=
+
+Name: gatewayprotocol/v1/developer_consent.proto
+SHA-256-Digest: 9BQR942Rg1/sfoi06bMgTOOvN3FjdTDcSdf5PRUCs1Y=
+
+Name: gatewayprotocol/v1/diagnostic_event_request.proto
+SHA-256-Digest: b3Rta87LqYdfd/m3zwDzJuVV7SUgzTtZDsBPCM95pgc=
+
+Name: gatewayprotocol/v1/dynamic_device_info.proto
+SHA-256-Digest: 6gkT34ne9LgAE/vsvLxlfOJoX3qRh1JKEQvHW7a8l+s=
+
+Name: gatewayprotocol/v1/error.proto
+SHA-256-Digest: GdQRijoCBOiXJQKRM5CvDV+PqssDXfrJE/UVfPIgPmM=
+
+Name: gatewayprotocol/v1/get_token_event_request.proto
+SHA-256-Digest: Ck5F6gQ9AL/86HemhULyqRSFjue97sPlVSth0qrHNk0=
+
+Name: gatewayprotocol/v1/header_bidding_ad_markup.proto
+SHA-256-Digest: Sg2VlW5Y+ORRVoajjEaK3b0QCkR7hR6AVhbmhzJWHeo=
+
+Name: gatewayprotocol/v1/header_bidding_token.proto
+SHA-256-Digest: Z/ix2I+42cZ9a/p8soInAQq2sM5EAg22xiyqrtk4Hxo=
+
+Name: gatewayprotocol/v1/initialization_completed_event_request.proto
+SHA-256-Digest: L7LX495W/iIZPxa17aeqRlCSNi7miX+cYziQGZzrIYg=
+
+Name: gatewayprotocol/v1/initialization_data.proto
+SHA-256-Digest: NZc9BAa0hNIhczOZKO/TFQ9Z/uWByWqp42VAsaVBRG8=
+
+Name: gatewayprotocol/v1/initialization_request.proto
+SHA-256-Digest: kp4mvWLd3iTHxfKw529wWMOUFAlCpNdR7qtyhxsYl8Y=
+
+Name: gatewayprotocol/v1/initialization_response.proto
+SHA-256-Digest: IDLjggWcZvlM5+p34zUlUTIGf6aG0KemINnUNnjURWg=
+
+Name: gatewayprotocol/v1/mutable_data.proto
+SHA-256-Digest: vKAuxAfb+qosvbHgEUc9Rl6/K+AVMVsbby+PCoBY/lQ=
+
+Name: gatewayprotocol/v1/native_configuration.proto
+SHA-256-Digest: wZkxqtNp6tCt5pIawPajU8t4LY6QnejpKlMMdIbJtyA=
+
+Name: gatewayprotocol/v1/network_capability_transports.proto
+SHA-256-Digest: o27p9qdYig6Qd6p4vGl69aFVY44P+PSQZotHp4rdZqk=
+
+Name: gatewayprotocol/v1/operative_event_request.proto
+SHA-256-Digest: 7XFSTt4vOxGDwcebFPxOi2EitNtUd8W7smS/7YPCVPQ=
+
+Name: gatewayprotocol/v1/pii.proto
+SHA-256-Digest: YDTuYPxA1eWEPbAz7MrmjKrfY3tWSbYxEPA+qXf+rck=
+
+Name: gatewayprotocol/v1/privacy_update_request.proto
+SHA-256-Digest: 2GUP9JwTOlfTitNdO9QQcQRf4ig+imzDLHx1T4bdxYI=
+
+Name: gatewayprotocol/v1/privacy_update_response.proto
+SHA-256-Digest: /0XM4WRoru0oSQxywZQ7MiiJk8to2NBhlt9SOCkkoM0=
+
+Name: gatewayprotocol/v1/session_counters.proto
+SHA-256-Digest: swfcBAgav1lVzByGJ92jKvNo2wSlGvFpKf+bbahW2o4=
+
+Name: gatewayprotocol/v1/static_device_info.proto
+SHA-256-Digest: Vg9dKlTJDIZW/ZpNCBEgrEeLWpplGcSeCqnNhIwR8/w=
+
+Name: gatewayprotocol/v1/test_data.proto
+SHA-256-Digest: m5B5g5ZeL6CAyFbC/0bCjaH3/JybVV5R5F+bBtXNs6w=
+
+Name: gatewayprotocol/v1/timestamps.proto
+SHA-256-Digest: uZCsvUAlw1+ftvXKQZx4XUo7af5pHW+0PubaQUY2hFc=
+
+Name: gatewayprotocol/v1/transaction_event_request.proto
+SHA-256-Digest: hg/I8szskPnWEq4puv/EiaycaO/wBYZEbjOLsHd8UuI=
+
+Name: gatewayprotocol/v1/universal_request.proto
+SHA-256-Digest: Pk6BrpnLt3dKgC4jnKzrqqnXn7E5pOM5cYXR4FO6osg=
+
+Name: gatewayprotocol/v1/universal_response.proto
+SHA-256-Digest: S5MvDuKufsEd4hV6nqZDsiUuKCh/wV2NB2py+i3y/dk=
+
+Name: gatewayprotocol/v1/webview_configuration.proto
+SHA-256-Digest: FJwFS2WqGorYvMg+CmQLbAGcVcZwV8cdqNsNjKKfjsc=
+
+Name: google/protobuf/any.proto
+SHA-256-Digest: c/aE9o4aYMgcoQ40wFIcM15NS9JfRVme46lRcuNnV74=
+
+Name: google/protobuf/api.proto
+SHA-256-Digest: hGp0wh0HEtHoG2PkKRp/NxTVGO7N0SiQRPjB/nNdVzg=
+
+Name: google/protobuf/duration.proto
+SHA-256-Digest: SlxEKzDECuSMB+UoVNBsltPrUjs7nCuHiVfBbGjioHs=
+
+Name: google/protobuf/empty.proto
+SHA-256-Digest: OP+c+MTKiX3NnQWyGoGMiB70K02ivWFOKU+qupGVaTE=
+
+Name: google/protobuf/field_mask.proto
+SHA-256-Digest: r7xdmxqreuFrtFU3p6G6s+PJnB/e7lh8fwYyNoEfAtU=
+
+Name: google/protobuf/source_context.proto
+SHA-256-Digest: 0WakSrx7ZYVTbH/sCA7Ri3oN4tXsshIWrevfW3hBNPA=
+
+Name: google/protobuf/struct.proto
+SHA-256-Digest: u0EEkfu7RsEekIT09dmLmJB/UcbU+slDZeRpv7c3uPI=
+
+Name: google/protobuf/timestamp.proto
+SHA-256-Digest: /BbhbLMwDsvNTpOPTKb/WyL3ecsIHHlI39IJTA0EMS0=
+
+Name: google/protobuf/type.proto
+SHA-256-Digest: y8EOEN64x3IBZduA4G05o0zkfF41SpXudb7+3HXURMU=
+
+Name: google/protobuf/wrappers.proto
+SHA-256-Digest: PEa7zm4/M7ntc/WxbdgIKbXEOrhGcHhvD6sufY+N/Ck=
+
+Name: kotlin/annotation/annotation.kotlin_builtins
+SHA-256-Digest: 37WDWfmYN6iX75eAXUXFlMf/SlVVztjbh/wKm8XgEWU=
+
+Name: kotlin/collections/collections.kotlin_builtins
+SHA-256-Digest: Q7jZRv9+2qLROmcpCDWJWzGOsq/s4QM2TNcA5RrXm70=
+
+Name: kotlin/coroutines/coroutines.kotlin_builtins
+SHA-256-Digest: QETf+Rc+3vjnIqvzEpc9ejAXaloigQfzV2j4bU5faEU=
+
+Name: kotlin/internal/internal.kotlin_builtins
+SHA-256-Digest: qWjFefItkz/FFM0931o0I9QAMQd6m7pJzUdFC+5vViU=
+
+Name: kotlin/kotlin.kotlin_builtins
+SHA-256-Digest: VkN63WmmMvTy5+7sWhLjfsu1S8gsbvGzd2OXMHK4TbY=
+
+Name: kotlin/ranges/ranges.kotlin_builtins
+SHA-256-Digest: 6esJbrjuBmuBEM7N5TrVnjx2L2UG1oEIWu89qSZC99U=
+
+Name: kotlin/reflect/reflect.kotlin_builtins
+SHA-256-Digest: qh6R0TdzM0XLQkA8j2eqWn/lGjwb09s60ayGgdVcP8w=
+
+Name: lib/arm64-v8a/libgdx-freetype.so
+SHA-256-Digest: UlYLD95ZsLdU3rrAziaVJfTX/LMEjilUdqP+n9UEKRc=
+
+Name: lib/arm64-v8a/libgdx.so
+SHA-256-Digest: gwxCPSW9VZgjWeCLmtIWZ1wvFWXxGZcqyyZb2HiptZQ=
+
+Name: lib/armeabi-v7a/libgdx-freetype.so
+SHA-256-Digest: HOwgEKH6evImhBdZfQfCJq9v/nliU5sOkNI1aF10J3c=
+
+Name: lib/armeabi-v7a/libgdx.so
+SHA-256-Digest: YDSc+Wt2bGeck4lBWjo5lMuWuv5FbY5Lx94GBOlZxc4=
+
+Name: lib/x86/libgdx-freetype.so
+SHA-256-Digest: YJk+p+jEv8a4Tt3VZ5SRLVKYNphdiC28Jd8lvqNNN0o=
+
+Name: lib/x86/libgdx.so
+SHA-256-Digest: s3A858qPq8MGxudHhL7oHL8/8PGHzCryfOHbVX/zkKE=
+
+Name: lib/x86_64/libgdx-freetype.so
+SHA-256-Digest: JF06vsD6N0atG7TmZ6wzuMmFcn/8eA8xDOyK1shADpM=
+
+Name: lib/x86_64/libgdx.so
+SHA-256-Digest: QVPgET+UJfjyv4xjm8XvC1qT29sX4hgJOYxCM5ABNqM=
+
+Name: okhttp3/internal/publicsuffix/NOTICE
+SHA-256-Digest: jX9JruGK5ez+/1XZmYyo2xyogqpjI2P4C6YwmN2E9Kw=
+
+Name: okhttp3/internal/publicsuffix/publicsuffixes.gz
+SHA-256-Digest: hR8ufO8/D5GcYBZhmLzVDu86F650cFNT5ZHECCmnq3o=
+
+Name: play-services-ads-identifier.properties
+SHA-256-Digest: sCjHyggzMt6F7sh5Kol50Z3Q+RWW+oMRvVdXDEavAgQ=
+
+Name: play-services-appset.properties
+SHA-256-Digest: xgFiWq4thgmo7bSe8X8iDf5X8na/WNwYS2OHmUJ2DJ0=
+
+Name: play-services-base.properties
+SHA-256-Digest: Gngbl14T5EtCqP0CLaJfEffCPs1uC/SxNi0oVeljwZQ=
+
+Name: play-services-basement.properties
+SHA-256-Digest: 8Ol1+L9Gq87cnmuTdHLM2TArJPPWjwobFkOeQk7tL90=
+
+Name: play-services-cronet.properties
+SHA-256-Digest: jEDGQ4oV5mw1m6X8OMI9OxNA12tLEJ8RyqE4gp9GxIo=
+
+Name: play-services-tasks.properties
+SHA-256-Digest: WplNw5gxaRSvLWSzYTp24lj8tHm4FDrYHM6Wabd2AEw=
+
+Name: res/-8.xml
+SHA-256-Digest: yYAWhHePzrVRsjmR+rAF2h6lFP6fwLQuT+UNgMFo0wc=
+
+Name: res/-9.xml
+SHA-256-Digest: iM6MKxpJRxaO4OxlTaAyWHTVv8sDRcYe213NGo3cDCg=
+
+Name: res/-A.xml
+SHA-256-Digest: O2rGXvvETejZX4SMXZDdfF7HSjRPtQrjNqtDXzxlJVA=
+
+Name: res/-B.png
+SHA-256-Digest: 693/TU/b5Nsd+jSbaHDZwMlIlNsuO+tg3Db99Gtnygs=
+
+Name: res/-J.xml
+SHA-256-Digest: E9JK9Kt0l6iyTJ85Xm4pSqFkec27Rnq7vJv6mvGWTCg=
+
+Name: res/-p.png
+SHA-256-Digest: Y+oDGgRxNrDPcL0EO05c/mvGzVNOcpeDsEGmrku1pBg=
+
+Name: res/01.xml
+SHA-256-Digest: nXWARAcSVZR1wlHRsBBqtcO4a0ul28kRYbKMJV7mm5Y=
+
+Name: res/07.png
+SHA-256-Digest: T2zAVc81+5NygVTjBeihmlhOUAYtAKgZZxHfART+wfQ=
+
+Name: res/0J.xml
+SHA-256-Digest: aUm7yHdtepAJKXWcG+VgI322zPF9d/ZI0RQXL92tmLs=
+
+Name: res/0M.xml
+SHA-256-Digest: 6PjSAy7SolPyG1R7nFAYCXgVPfIiePxHPO3vMQsz1L8=
+
+Name: res/0Z.png
+SHA-256-Digest: hH3GrcPrtGlRE/0WKeREb1fbGijI5l/AuhxdRpvplSY=
+
+Name: res/0c.9.png
+SHA-256-Digest: 0vfw/V8x2IBbmtvf8q+oHMZMrmLAb2dqB139Z006yp0=
+
+Name: res/0d.xml
+SHA-256-Digest: ixEoyeruOFDc6Ny+kO6QsBILV4kLIUETyiTvUo1TQS8=
+
+Name: res/0x.9.png
+SHA-256-Digest: RnerMtACGMsEKIlas6T0ES6BsB/Mt1ULseWZNJNGQgM=
+
+Name: res/10.png
+SHA-256-Digest: R5H3BS5rpUDJFtZgqH5e7OBaD7vdGWV5TpjfSTNeYoc=
+
+Name: res/15.png
+SHA-256-Digest: SldzWzfE8NRgX6zXJurmS9Lx8pYvYRl4LHveG4x11Sg=
+
+Name: res/1C.9.png
+SHA-256-Digest: S/SDr0rb6QDLSfGKX02sQ5HtRaHvvCn1zosHIH5PA8A=
+
+Name: res/1I.9.png
+SHA-256-Digest: 494xj/XiSlX92X5whx2uJGO/MQe1s4ggKkv7Wdtp9+U=
+
+Name: res/1J.9.png
+SHA-256-Digest: VC/P005thIC0uamZjRcPyXdSxbPKH5EsfzO6FeMmkZQ=
+
+Name: res/1e.9.png
+SHA-256-Digest: OARrZwTN3P80YKAcpJ9vNpPaTkVenCIAcqCTzkY2djM=
+
+Name: res/27.xml
+SHA-256-Digest: cD8vn4bPGSfpMRr6SE085wAWSaoCpkpNuIt16KHRsZE=
+
+Name: res/28.xml
+SHA-256-Digest: 6wrgn4/fX6ubSjlA+aNEK0WKqh85x4zspss3t6Ml3AM=
+
+Name: res/2H.xml
+SHA-256-Digest: 5lIEubWSxDLQNC1Wa8rC/KfsaKB04X92weyEYrxdFWY=
+
+Name: res/2K.9.png
+SHA-256-Digest: K7u4405PiqGIX9ZQhXQSUhr6pHWaZtt5rv4saMLE62I=
+
+Name: res/2a.xml
+SHA-256-Digest: yiCnfZX9KVMUhdE/yGK+/kK6BpsdOFnUURZe2TAiLrk=
+
+Name: res/2d.png
+SHA-256-Digest: 5xptaQY3PQqXlHu2/PpxIhK30Y3sCd/27Rxqr/8WpZA=
+
+Name: res/2f.xml
+SHA-256-Digest: nqE1YXl1ggbCiCutslRjq+I8eVI8J/ckz5DXp2rGuBE=
+
+Name: res/2j.xml
+SHA-256-Digest: 12qEZNbYaP8AfL4eGZhNFp13wukr8bGvuUuFTYstEJk=
+
+Name: res/2p.png
+SHA-256-Digest: rfh4quomvd+gnuP9VtZhTEfJiD5zWjshDTlX7Il/45w=
+
+Name: res/2z.png
+SHA-256-Digest: 3DWKTUbheK63j6YeDZ/aWlaKwKwPaeiORV+OZSEUb6M=
+
+Name: res/30.xml
+SHA-256-Digest: PD/e+eU/H0ihmHKWBEoCz2VK4tZ2wgdiQh3sc1Iyh/c=
+
+Name: res/33.9.png
+SHA-256-Digest: WU2BC+ZX3jyNqjJ17aMVRC0ULq6djRe/a08OnM388y4=
+
+Name: res/36.png
+SHA-256-Digest: N/mvErrdp+8Z04nxSjgZoKSxeHo6EpFTFvNYu5LAl2g=
+
+Name: res/3A.xml
+SHA-256-Digest: h9dekBXEYyWt3miJWY1bFyElo52NvqiPhm66iiU+K4s=
+
+Name: res/3C.xml
+SHA-256-Digest: 9N6gs1POlOcyxPASnBI7NZP+PF3XLjtbXM9/zaX/2bk=
+
+Name: res/3F.xml
+SHA-256-Digest: KfaPPIOsaKO3zTX/Vb0slNyqfQV4WhYnwX5m+QtGIjo=
+
+Name: res/3O.xml
+SHA-256-Digest: CZtnBGw+hMtLoJuPCaMae+pJ5HsVycGRlRiQzFVJGdY=
+
+Name: res/3u.9.png
+SHA-256-Digest: 8jbpwRZ2eNsoXr4GMeBKa3H86mMDXDtpD8elGvrvpLE=
+
+Name: res/41.xml
+SHA-256-Digest: oZPYOyKwdq+sUBB59HVXLFXZiTazA0PyjLQGSUE30p4=
+
+Name: res/42.9.png
+SHA-256-Digest: HKh/p9KAjqxRXfnpdOWOkLTDbZyUYo7c65LgWwCFfp8=
+
+Name: res/46.xml
+SHA-256-Digest: /Z9xuKRmGWWUzORrrcdMy8AnOxNEbjkFlIwrY+FbylM=
+
+Name: res/47.xml
+SHA-256-Digest: pRSITNKBE0d0NmC2C4lcOqFxEXkqlpTHBUYcyOE7c9c=
+
+Name: res/49.png
+SHA-256-Digest: FO78gkm1guhzdgL3iIs7lf96hVanGWfmSM+FsnYGcbw=
+
+Name: res/4_.xml
+SHA-256-Digest: pOC4qnnfL88MMTjUNKoQgvFdgQywo5IJqQp9/jfY3OA=
+
+Name: res/4k.png
+SHA-256-Digest: 7I1H/NJFYsO4b9xu7VYF5LluiN5Ocs04hITdSQlmXkA=
+
+Name: res/4o.png
+SHA-256-Digest: oZqVYSjzyr0A+jQf2TErfoDz6+YeKHiOW+W3kOKXIHE=
+
+Name: res/4q.png
+SHA-256-Digest: xtqw5k8j6BFYGbe1JUENP/wYuVhlLe6I1FiosrxJZjM=
+
+Name: res/4s.xml
+SHA-256-Digest: ieARwvR8eseIEiF0TK8izzrWlemotrGkNRZ4UgGnNfk=
+
+Name: res/4u.xml
+SHA-256-Digest: EhW3vFkvxtTH0Qx4NVaLH1ecwP+/fMlktSyrLdw7pQg=
+
+Name: res/4v.xml
+SHA-256-Digest: jJ+aV8BCdjgKcYqu1wC0hcXgOXTNXF+ZM5df1e082+s=
+
+Name: res/4x.xml
+SHA-256-Digest: 2DCI/2gSbqBOewLjBIWkIV8yMbE951PPUiOnD5DlilA=
+
+Name: res/4z.xml
+SHA-256-Digest: OWHFuvEX4SmvzaPFDF/tyRQ28mNle8RjqZKyr/Pe//8=
+
+Name: res/5-.xml
+SHA-256-Digest: u3pTEY5rG6HzG0ub8XnqXRfTuDQS23aejNwRGkmD2B0=
+
+Name: res/5D.9.png
+SHA-256-Digest: BNcgpRq9f+upDY19GbdNcqxgLaYIpvUaZsQs722Pqeo=
+
+Name: res/5J.9.png
+SHA-256-Digest: v82Gkhb0/dx5WBT6SSHdD3HxaGUcE4znoG1fX6w+cTk=
+
+Name: res/5K.png
+SHA-256-Digest: EK+oOcset55EUTWem8ApyUy66rqiqXL6DexLxMhvxsc=
+
+Name: res/5R.png
+SHA-256-Digest: 2Jo9zP9WQCEs9LA3hxL1GTridVYlGIbVshMOGLhqVkM=
+
+Name: res/5T.xml
+SHA-256-Digest: y65JaYYnlQLLGxTzLKVO6CV+PpCe6TA6H+wjqc5IG1E=
+
+Name: res/5c.png
+SHA-256-Digest: aLrjDp+xZuvgXXoiS+XbHI3MKtQvV0zn4UhCWp/AWgA=
+
+Name: res/5p.png
+SHA-256-Digest: 0y2zM11/9/alKUQt9sVpfNXhvbW+hHhnTpUoiJlangk=
+
+Name: res/62.9.png
+SHA-256-Digest: UDXvjsoD9O83885xFNdHvwO4RXqXxS81hElRBkVUiUM=
+
+Name: res/64.crt
+SHA-256-Digest: iXbk+I3oXKKRsm3y7mTAV2AhTsmePZWoAGvvPLI36I8=
+
+Name: res/65.9.png
+SHA-256-Digest: rc+Y0DbH862+wh8Fg25t9OCp2RFzqtFqnQdXMaMo+Uc=
+
+Name: res/69.png
+SHA-256-Digest: aTw/Pij2iqJOIIKzAJ9D3B8x2I+eVKlLrnWY1MXrCKg=
+
+Name: res/6C.xml
+SHA-256-Digest: rPlbRv3Bf0+SrOcALptNeGg+EGrXCwMvrDC+12Zooig=
+
+Name: res/6F.xml
+SHA-256-Digest: jLO28cfiULWkMYtkmzCA7T45Hux8YgnF9f/24GgiEKs=
+
+Name: res/6Q.xml
+SHA-256-Digest: GFU7+Xjeo0mYJFPaNiPhH4AXXo9zz1+E4NHkGh1fwyE=
+
+Name: res/6Q1.xml
+SHA-256-Digest: xVWH9+ZniCVtZ+tOcuk6oU/Df4yrf3/QV3pREDOJxG0=
+
+Name: res/6Y.png
+SHA-256-Digest: vBWMny9i5+vsaDJXbEYMDT39fxwVu0CBA5WWo0qAqeM=
+
+Name: res/6i.xml
+SHA-256-Digest: VJ+wf39g9Ducr2ubTgTgl46dnzt/F8BwMHeADzymCOs=
+
+Name: res/6t.png
+SHA-256-Digest: mV16iRHtjxv2iHPJw7VuluvzRDmLQJDoU95rxnRQHw0=
+
+Name: res/79.9.png
+SHA-256-Digest: BMZ0oPjUeqknZmqW1eA+lcOk5UrgEwRjLPfX+hK0bQs=
+
+Name: res/7B.xml
+SHA-256-Digest: 8dSRqkc69jHCS58aOgh9ro5G0STUYKyE7qeASk8htik=
+
+Name: res/7C.9.png
+SHA-256-Digest: XzHmQ7YodmUpYaHQE4LYhI5zLZxVKIXEPxYUe/Pl13Y=
+
+Name: res/7C.png
+SHA-256-Digest: W9vdI+VG0SV6ScjVvQkb2PDSZ0LgdJxMOorRgHwTh38=
+
+Name: res/7G.xml
+SHA-256-Digest: VJBGnLEy2qbv6n2kYTb+rc+YXduaVyOFlzdHDNgPbGI=
+
+Name: res/7H.xml
+SHA-256-Digest: w0Y80KZCRfKDyq61g4X8h+jPsaklvGc7qphMG0MbBe8=
+
+Name: res/7I.9.png
+SHA-256-Digest: +j/tS0bkraYAWzrawbvcfFFQKKOJgusvFnw6fDpKh/U=
+
+Name: res/7N.xml
+SHA-256-Digest: kaHOzKFMnDeuAC5cYA0sQs9jEXdtN12frDHCmK67qRQ=
+
+Name: res/7R.png
+SHA-256-Digest: f8smLx5dSkhe290Cq3lyBJo1iJmu8BXdZlYFdaKbheQ=
+
+Name: res/7V.xml
+SHA-256-Digest: 4LpbYpAyPSIxq6Gj4Ix5rQgbJVQwTBtvj6/vjGzfrxo=
+
+Name: res/7_.9.png
+SHA-256-Digest: 59szZKte8qyjsGqyE67O0K7npNuOz4c0uQAmCW5C9NA=
+
+Name: res/7a.crt
+SHA-256-Digest: uOw+Gwrac7lhYxWi5k0RsyynJcoPoTuryC2vWF/ukiU=
+
+Name: res/7i.png
+SHA-256-Digest: 8JfakyuZPQ1rtkoyErqGjhNrBNwGGw+nRKjMlEkRbow=
+
+Name: res/7o.9.png
+SHA-256-Digest: Qo/mfQfqJNBbVqvVdCtJ6Q82wKLXbOUqVICfc9RK5Hk=
+
+Name: res/80.xml
+SHA-256-Digest: qD5FR4RPRJPsyPNJhKL44LyOtPptmwa8BM/P1lU/nIs=
+
+Name: res/8F.png
+SHA-256-Digest: ht9vwsLV2Lt3TMbbAqbz70XkpMxKtUz0L57w5rqJUXc=
+
+Name: res/8F.xml
+SHA-256-Digest: ohrP9PUdGsxHyIEw/iZiK+MqD9mwgoQzo0m0AgMc0lU=
+
+Name: res/8J.xml
+SHA-256-Digest: N0PjKN6sANbR6cJWpzW6CYDfEMQWm/ebo4DteDF2JkM=
+
+Name: res/8U.xml
+SHA-256-Digest: k8Hgu8I77Uu0++JB+6lWqG7Hvca1ZdpX7Ole7coAauU=
+
+Name: res/8X.png
+SHA-256-Digest: EImoXVvAf2o7vjHQ1ZmIVAN4wVkeE/wp8pfDkS07sqg=
+
+Name: res/8h.9.png
+SHA-256-Digest: APAL4kC0GxjHdgKa81GDVnY4PHvCTiJidX1O14BnoU0=
+
+Name: res/8h.png
+SHA-256-Digest: S35hiskWnvniopet3Gn0hZhIY9pxJfBYtB1XtyPkFFQ=
+
+Name: res/9L.png
+SHA-256-Digest: 7xJa0DZOp4t3qZmAOht6GFgNiXKII8SHwjhBi3B9anI=
+
+Name: res/9N.9.png
+SHA-256-Digest: 4ySXcU6DBKwza3jEyo2s9P9ta0buJ/2dJKYxYLpGaWs=
+
+Name: res/9T.xml
+SHA-256-Digest: 5QR7ygRNwGLqILvgediK5PI72cIXKkNNgHP5I8NccD8=
+
+Name: res/9T1.xml
+SHA-256-Digest: Myz2mPCAGYo3SA6Fh1FfoQO9MqVcEv9YomuloirTPFc=
+
+Name: res/9T2.xml
+SHA-256-Digest: DW1z4EeJHZe0T+4zMklV0tWNzAFZXUGzacW20uzL3Bc=
+
+Name: res/9V.xml
+SHA-256-Digest: Wr444qoBLtnNzVdaGezCCHY1EuYyqeQ7tEecxuW3ZyM=
+
+Name: res/9X.9.png
+SHA-256-Digest: P4jnF4dpTGWIYlcSGtmVtWR9Cg7buwJBE/syvar1paA=
+
+Name: res/9c.xml
+SHA-256-Digest: DT1JD6iVOqpFft7s2m45YCLvZs9rgReVJSIkCqR5ZEM=
+
+Name: res/9k.png
+SHA-256-Digest: eNBfj8xy/6A5H4YJFkXcpHR147IUC87+yI18DzHoZjQ=
+
+Name: res/9m.xml
+SHA-256-Digest: kdMcHFljp385Ff8/KxReIIrCGlIsylcbQ4htvgOBCpg=
+
+Name: res/9n.9.png
+SHA-256-Digest: We203VPHqNuhPSAPfb8qop+DBW+ntVGQQX3m8KJuzeg=
+
+Name: res/9s.xml
+SHA-256-Digest: j/614Qm3635NeUY8mQgzJ+SYEOVIoNHmR2b/r3rcpdM=
+
+Name: res/9w.xml
+SHA-256-Digest: U+stCB3ncM2Mh4B/MpXNrzaBdzPeP+iEr7IbbpkLb70=
+
+Name: res/9z.png
+SHA-256-Digest: S762h9ET47g/8Z05pe6n7BYooTu+CkyHOcfhcF5zoi0=
+
+Name: res/9z.xml
+SHA-256-Digest: i9Oz+2qgerpFqkiul++QJF5rtHLAZnwN/CGR8NQLgIk=
+
+Name: res/A1.xml
+SHA-256-Digest: EE3R3CQztS1FkGliwl7VOQPNRxFplNILcERG9mudVEk=
+
+Name: res/A4.xml
+SHA-256-Digest: VICzYV2NeQzxx6CrzQBqYlpdmIHbtiX9NIClA846sTE=
+
+Name: res/AJ.png
+SHA-256-Digest: aIInHk5H4GYU1srPXkytGxKU/NAg+FPQ9itwDU/Dlps=
+
+Name: res/Af.9.png
+SHA-256-Digest: PYB1SnOtFa05ZsFCxclvhNuSbd0fIOYj8qh1CEjGlls=
+
+Name: res/B8.xml
+SHA-256-Digest: nL3Q9Cdgmf0V5o9CjE6DqPoqFJ3QiofT4My+VidKybc=
+
+Name: res/BC.png
+SHA-256-Digest: FlLIpqnNLwv60lmaC71JNvlzq7q5VIBMYVh31oQxgeg=
+
+Name: res/BG.9.png
+SHA-256-Digest: sN/+rTQ6nr2M99rwMsaOgLJ5RfOZeE9cAdEtl1RDCtA=
+
+Name: res/BJ.xml
+SHA-256-Digest: IpJ9MGG7p8EBgo9SD5ZJ8Z1f6PFgR8XXOxMlblE+Gmc=
+
+Name: res/BL.9.png
+SHA-256-Digest: hCk0TulmFqm0XS/GD9AlcRKb9zlm7OIQnPF31qOoIn4=
+
+Name: res/BM.png
+SHA-256-Digest: URCSjiKNEz4tjer8bZ07jvy2hvfR36DMrVRN9MvW0SQ=
+
+Name: res/BQ.9.png
+SHA-256-Digest: J8cioxb0R1ArVR5EuhaqUPYwFTHUL8cqizuFlaRUPn8=
+
+Name: res/BX.png
+SHA-256-Digest: fuyYHdI4kLqvGeiw7A0sXR5UneGWiZHnuwRKU7EHllw=
+
+Name: res/Bd.xml
+SHA-256-Digest: yiN0GfXo6jw6D09635/KwdKX6fUHC95W1CnUGRitGtM=
+
+Name: res/Be.xml
+SHA-256-Digest: B0Xf7R0lboUYSGoXyvKet4Z/MEzWMIl6R957rsxQfMI=
+
+Name: res/Bk.ttf
+SHA-256-Digest: K0xuO4e3sVAYeMMmHC4GpZoZGecSyC70GNdPVuRwSXo=
+
+Name: res/Bl.xml
+SHA-256-Digest: hPt6b4FSI2MovK52Ac4a0wUOXb+69v8L9fA0og+APJs=
+
+Name: res/Br.xml
+SHA-256-Digest: 9eDfvlgGU06Z/AL3UQhBEqc5OxVL7ESqSOHyTQtcqOk=
+
+Name: res/Bz.xml
+SHA-256-Digest: VvdcnGhreTimFsq0PtarudsXZPcv0888xH4YOE2py8E=
+
+Name: res/C5.png
+SHA-256-Digest: BW2eJomdgX7GTtIr2HZQz5vpzOqXgMmrz4lyEmzHE88=
+
+Name: res/C9.png
+SHA-256-Digest: Dk7cJ3CUtj2hEnPRHPb2NJwqw88vx3IdAB7ES6rS0uI=
+
+Name: res/CB.png
+SHA-256-Digest: fZc+vFSVbHI60FiD/q7evYB3DCHqU9JBe9dwtWbTY30=
+
+Name: res/CF.png
+SHA-256-Digest: 3xPTDF6XyG8YQoPs4y+tktk7s0e+wO3MP+8c4/kof4c=
+
+Name: res/CK.9.png
+SHA-256-Digest: XFlhrLNQ4ThclnBL/50N0m38+Ctwvuitx+Z9unahJCU=
+
+Name: res/CM.xml
+SHA-256-Digest: s3XEZLDGofw0S5Mo0b7gm0O8ATWx+92k1Sq7h2wxxls=
+
+Name: res/C_.9.png
+SHA-256-Digest: KqNsJYE303rLfOjfpEjO+VIOaRcrrfyPI29zjsf7H7s=
+
+Name: res/Ce.png
+SHA-256-Digest: vGEnj+OZHYklakuTrASb8BU+7xIioztcNzfe/1QPtDA=
+
+Name: res/Cg.xml
+SHA-256-Digest: ppebGQ0TjQkjYFGOU9E0ThZnhAu3jLdiSTw9O3h6IqU=
+
+Name: res/D5.xml
+SHA-256-Digest: QJCycZx1L+JL3Rh9o44UQ3sprD3wRkgIHK5Uq8O+Hcc=
+
+Name: res/DC.xml
+SHA-256-Digest: HsgXwFSQHHp+MvBOh93zTqr/j+YBmoGlJuWbV4I6hoA=
+
+Name: res/DL.9.png
+SHA-256-Digest: 4hxRaSg+dLTD6poVUkj0o1yWSFdnDwh4ZlAvYT4Ex3M=
+
+Name: res/DL.png
+SHA-256-Digest: mefE40qecNpanl0tVDxMuSP+jdeXrKo16AmnyadPTl4=
+
+Name: res/DV.xml
+SHA-256-Digest: RTtTidI4joQzNIIZqVvTN+Fb0vuP2KCBZ3dt1s/H040=
+
+Name: res/DZ.xml
+SHA-256-Digest: NjzOVg7ycOb43qV9d7CNMt0rxPw8Dx4oaGkDOaCHBiY=
+
+Name: res/D_.9.png
+SHA-256-Digest: PSCoLIgG0KxHY0NSXzL6EpkRKBtjr4APfKnVCWVPniQ=
+
+Name: res/Dd.png
+SHA-256-Digest: eO/9SNh2rl5q6RmanzhguN6QmiOejxU5Gv7ALiQygLw=
+
+Name: res/Dd.xml
+SHA-256-Digest: RV9x9tY6rK5wiOQ4Uz5Jiaoh/GKLzQhWIG67gsXhE4M=
+
+Name: res/Dt.xml
+SHA-256-Digest: lYq5Q6njp8X5ejiK+wElKkT2PHPt1nOtNOEhJ8hn6m4=
+
+Name: res/Dw.png
+SHA-256-Digest: F7Xdt070fBkLyozWkg3Ld0mg5KAM7kqZ67skBMKlIfI=
+
+Name: res/E9.png
+SHA-256-Digest: mZv70feLX4ArifjrjvMoOFUA36tbzCTBHwnIQFTe/PQ=
+
+Name: res/EA.9.png
+SHA-256-Digest: ZIQWlV2eUmKf08UUaWKp+4Xo3qVEpc3SPsOpU/I0dog=
+
+Name: res/EQ.xml
+SHA-256-Digest: 8st4m0l2atvBIid0YKvU980fXXkOVVa0//GShCaY/Z0=
+
+Name: res/EZ.xml
+SHA-256-Digest: dJXOEu457Txh7UOnAyRwAnnd6is/MkgsQ/MZLFC5wU4=
+
+Name: res/Ec.xml
+SHA-256-Digest: 9qMQ8vra7EGPcanqN2LWsf+XV9lVpQnwQZ0VjbwCyn8=
+
+Name: res/Eg.xml
+SHA-256-Digest: 2B3Uk6aKpwLhfIscNaKIz0KI/MWkvAaX31cZ6BuC68U=
+
+Name: res/Eh.png
+SHA-256-Digest: wEVELagieEHnMDp4jja+qyxkvjXdCa3I2eC4h9a6FAg=
+
+Name: res/El.png
+SHA-256-Digest: 8jP84Tubxngru1iKkT7c78kkdSqO/Dy1VhYOp2lFcfE=
+
+Name: res/Ey.xml
+SHA-256-Digest: YzK+R/3OSAGuMbfE8nBQk9FNR/5AP2i8g4mU0ThmqpE=
+
+Name: res/F8.xml
+SHA-256-Digest: ly7nMv9174Z8eCudTv9Srjwcvd50IU5I7dNDaCqgNTw=
+
+Name: res/FC.xml
+SHA-256-Digest: zNHl1EIA5gDvN/7HO9pVkP+geTi2C/KBPcP2Mibjr3U=
+
+Name: res/FD.xml
+SHA-256-Digest: nmc+4G2md7qwhsyavXdY2FQy90ELDxHN14T5/8+11WQ=
+
+Name: res/FE.png
+SHA-256-Digest: 4XK7YYyrln97OZPgILn+ycxqAK7sYtE6VB9keMTSl+w=
+
+Name: res/FG.png
+SHA-256-Digest: 2AK1QdfJEEPGvrOfhLN794Lpr9h0l6oNzNrdMBj7tWE=
+
+Name: res/FH.xml
+SHA-256-Digest: kWanWc/CLJe/rrmdscRuogdGLvMZhPpPzMntl5jn3rE=
+
+Name: res/FT.xml
+SHA-256-Digest: UIImWLI24oRf002xafY/DBwob/ljHKsKCvn4v0GDMk4=
+
+Name: res/FW.png
+SHA-256-Digest: I0mHsgcMePmrZW3sqq2tHFDILsZrdqseM2AJLKhRn4Q=
+
+Name: res/Fd.xml
+SHA-256-Digest: 6Jz97J7VQEDt7Ebx135PoXHPI/zCu9/7fgKRtOr90ZU=
+
+Name: res/Fg.png
+SHA-256-Digest: ICAQMmuHZu3VChIEFR0+7026M2a7FdzqmIsXc3QWJDY=
+
+Name: res/Fl.png
+SHA-256-Digest: Ce5CdowiSBm9YSjjiWWc5+LiQxBZM6vH/Tl0sK9dVx4=
+
+Name: res/Fu.xml
+SHA-256-Digest: XkVm/KGeuBqN1GfMgqw3dTD03Qg8Up9yk23Vl1F9A/8=
+
+Name: res/Fw.ttf
+SHA-256-Digest: 3N27Fe3/7M+aiyBO3gNoURPWFRFQYulTH8JAEsULNCU=
+
+Name: res/Fy.xml
+SHA-256-Digest: 8UMyfnOrFHZS6p7fN5kv9MmevQwmXEVbXWz/uITsJU4=
+
+Name: res/G2.9.png
+SHA-256-Digest: rhQtL7m8AFRm4wki8gnTsxD1F3rsUA/EayfakDbRhHU=
+
+Name: res/GC.xml
+SHA-256-Digest: ivBZKq0xOh3F31BsmiddaV+x3D1t2M+vxxuyFc/tHs4=
+
+Name: res/GF.png
+SHA-256-Digest: q/SU0dZJODxV6eMEEA6croOWL8yzW5emKFeEMK3zP+4=
+
+Name: res/GF.xml
+SHA-256-Digest: mHZGos4kW0hdQE5fTVhAcNkoGZ5CEssnj70Muo55++Y=
+
+Name: res/GK.xml
+SHA-256-Digest: ZGAHxdOAXXKNrpsdcgcCtvdpJ6DoEe5TKkms4sKbS1o=
+
+Name: res/GR.xml
+SHA-256-Digest: lS7PcFVgK1poxqGLlSpXXgAYTHKHxk+RZ9s1icCo6SI=
+
+Name: res/GT.png
+SHA-256-Digest: Ywi/gKTSo4KSOFyIYACA9+sVeJqqnDWSiP09TDvTtQ0=
+
+Name: res/G_.xml
+SHA-256-Digest: t+aRLzRpcVN6luhFaLbMN19KLNrLoa5hd2L3SnMFJjo=
+
+Name: res/Gd.png
+SHA-256-Digest: Np1q/xm1+BYS4rSrIzPdBsuj2KPo8Q+hvsCwpydCA3c=
+
+Name: res/Gf.png
+SHA-256-Digest: FwQKhY2gGg1Qsnz9prHwsdAgo26VOPVePPPNvrLCDjo=
+
+Name: res/Gm.png
+SHA-256-Digest: tHMCO7bdUwCmQGifWyrIyGQBPJO5lkJepzY7yNUrZa0=
+
+Name: res/Gt.9.png
+SHA-256-Digest: iPg2YqbwmnGZ254iJz9U1iORSWvBanPShRy7x05go9E=
+
+Name: res/Gt.xml
+SHA-256-Digest: KHqMfy8Rutn3QhP3IIPYBjZyTAKb5ZG6/CFWPQR1S/o=
+
+Name: res/Gw.png
+SHA-256-Digest: sxfXZVEt8n8P2zCOPxbGJ6NgBVDSa4hPowOGKpwgd0E=
+
+Name: res/HK.xml
+SHA-256-Digest: 4Vr5kYG2m5AhGoo5dOqLPxUOeB/XUZW0sL6yDw9BpVg=
+
+Name: res/HS.xml
+SHA-256-Digest: vQHFS5MUOnIIRm0H8eQEm+n2l1swA1tIu6BmuZx644M=
+
+Name: res/H_.xml
+SHA-256-Digest: kZ0S4SKfm73yXOYJvvH0nzlwfirqlvmDebN4I6HBy8A=
+
+Name: res/Hd.xml
+SHA-256-Digest: HdIb4jNupBPciVKs+0b3k6KlQdSIhX4/2pwbjmu2Ns4=
+
+Name: res/Ho.png
+SHA-256-Digest: KD6HG1tkM8vJBaoDrbkU4FVwnJTWdYWShcdEJSWwtxQ=
+
+Name: res/I3.9.png
+SHA-256-Digest: 0J6fLFC6fRqRhwP/PqLJLPfMX6VlBUjFj66SCtyM79o=
+
+Name: res/IC.xml
+SHA-256-Digest: vHZ9484/3Qq8z+UNQb0dRCyoaeZt+JsTDa5U6bv44f8=
+
+Name: res/IL.xml
+SHA-256-Digest: luDUw1AdLW3WZOoU1x/goSeuTvnnNpfKQkoK1wozh1s=
+
+Name: res/IN.xml
+SHA-256-Digest: e6PCZDmnc82SxbXdWA0yLz1syHayhAG3ST9Qfpi+9I4=
+
+Name: res/IX.9.png
+SHA-256-Digest: /y0CbypE/nbs4ByRJMO4I1TtcpTLjV5r/o4WOetYq0s=
+
+Name: res/Ib.xml
+SHA-256-Digest: gXf9nz0nohfJgboZ5+Oh5cHNAGbJXX/q48T3Qi7IVKE=
+
+Name: res/In.xml
+SHA-256-Digest: SmjDfckUtYYZaDheg+IMcsuU4urfPQgNdO2B5UmDH98=
+
+Name: res/JC.xml
+SHA-256-Digest: eTqx8bu2lSiK7zCNCbglzrBTnn5HMpEK15XT4hgLhBQ=
+
+Name: res/JJ.9.png
+SHA-256-Digest: oelVa0uUK8YR7/74AA2E9dvr6GsbggnYNbLl93XxhEo=
+
+Name: res/JR.png
+SHA-256-Digest: 0ZX2svHX5ZzbZkPjq2dYFHWWH9WuP8993dF31Uuk82M=
+
+Name: res/JU.xml
+SHA-256-Digest: A2oUDPCXrKF4H36kf7OVtjDlcuBUkoHn0UIkN8/2hHk=
+
+Name: res/Jl.xml
+SHA-256-Digest: xOG0TiY1oDAlU037ZACdoy2ypiSqvcgrz0t27AVJ1Xs=
+
+Name: res/K-.xml
+SHA-256-Digest: 7U1GpSxdpeF55KQrHieZDKLrmzLbyN6RaFURVvkkyiE=
+
+Name: res/K0.png
+SHA-256-Digest: sseA/W0RV7lP+LSO8iRngCSvV8n5B7So5xPuaZyeydk=
+
+Name: res/K5.png
+SHA-256-Digest: SJ29MSsKFmwdvuIPF0AJtJTEh9pIa34sEEHcioUrCak=
+
+Name: res/K5.xml
+SHA-256-Digest: zxc6UPyUVxk9BZ287GRenuqeYvQrGGiKJDFfbc68ELA=
+
+Name: res/K8.xml
+SHA-256-Digest: m+vNSvThEDlmT//K2wvzdU8ZI5uDGEiqmlOct7FCX/8=
+
+Name: res/KG.png
+SHA-256-Digest: 7BQe0yKXsbGmoUOalVbJS3qU5DhAvY9rkDj3NWmOkwM=
+
+Name: res/KH.9.png
+SHA-256-Digest: fTe5YR+yFRQ/zvweTI6jBnFFv1YnjdN3H/98tgWPx0U=
+
+Name: res/KH.png
+SHA-256-Digest: O/REhN7vl0B7ei1WJVILE4eRLAZy+O1Ej3m5hEWYOcc=
+
+Name: res/KH1.png
+SHA-256-Digest: CHLXyxCkby2dr11rIDxu55YHRkAvn7j58VEfMwWs2hQ=
+
+Name: res/KL.png
+SHA-256-Digest: L9SbJ72Pa96h4BatDjML6bSZCeeH51kMQtcltQfH2xc=
+
+Name: res/KM.png
+SHA-256-Digest: 2viGStT/lc092uvEHmpxHbDgffpl5GUcnuzCM/zYZxQ=
+
+Name: res/KZ.xml
+SHA-256-Digest: msGts4EK9Aq2vnE6K84SEWkevnt7W0NOC3yulGuRljg=
+
+Name: res/K_.9.png
+SHA-256-Digest: bitBpiCSQ0qFtcbnfoe6DXtZQqYfSmv02N/BmWyU9u4=
+
+Name: res/Ke.png
+SHA-256-Digest: ytf9RyAV8fEaH+RIYosj3T/E0WCnmy2WApfhyQ0U8No=
+
+Name: res/Ke.xml
+SHA-256-Digest: qonSq+qH1w+ywZ8FUj2Zok9S7qMb8jTgzhgYBsVaJtw=
+
+Name: res/Ki.png
+SHA-256-Digest: tQguToy9bIbqU3bw+9Ng5gP7uZUIbwJ7oQLXUVzYDSU=
+
+Name: res/Ki1.png
+SHA-256-Digest: mCl0nu8t9S0hRk+zV+tq8/flqQ8eEbE+TiaTl2hEWL0=
+
+Name: res/Kk.png
+SHA-256-Digest: rRz2ldrZsdxtsj8+LNxWjcTDtz3GPGfsRYh+zJehvYM=
+
+Name: res/L9.png
+SHA-256-Digest: ijrgXpaRzkLuTb9JoAU0v//p4LbogFGi9l5MJpWbswA=
+
+Name: res/LK.png
+SHA-256-Digest: czA6J3xGe11S/Raa+94hy4cEyAE9EaYNHXuuMX7Voug=
+
+Name: res/LS.png
+SHA-256-Digest: KFAQ2x2Nz7FG3H+sU8IiUHcZQINJMcyIZ5qoT+PMXq8=
+
+Name: res/LU.xml
+SHA-256-Digest: fPbE8O2tbJVgEsWjd6CEG4EyGMDvh+eRPfwiJRdWYf8=
+
+Name: res/L_.xml
+SHA-256-Digest: 8i9F5B/AUk4T27A4LdJJIaCHhHjPmFLLDGjYPnUO/pE=
+
+Name: res/Lb.png
+SHA-256-Digest: gak3R+zRJri9X8esXKJke8PtFhUQrXElfcIP3RFakAw=
+
+Name: res/Lf.xml
+SHA-256-Digest: XTn8hMGB7V40Z0aq3MmKl1Z6QU5pVrCeEHhiYNLUsJo=
+
+Name: res/Lg.png
+SHA-256-Digest: HPNlrFoU7znUxzY81XOrI5g9X6dInznM9OOaw6Ymr8E=
+
+Name: res/Li.9.png
+SHA-256-Digest: yVPDwUR7i6LkfVVNclBSctv48Zwc3suJ+8KLM7gdzD8=
+
+Name: res/Lr.xml
+SHA-256-Digest: wiZ2IPUzezwfkZaUZNbSlHMaXS0vGZReQ7XD2tkVCyk=
+
+Name: res/Lv.xml
+SHA-256-Digest: 5mNgDem2PRRKlRQJejkYSX3qxAxHiqTqZ2jQlGE+GrU=
+
+Name: res/Lz.xml
+SHA-256-Digest: 7xCgeZpQZ56wlgCnOB3sUwKKzqohoi81G9O9sOAEl/M=
+
+Name: res/M2.png
+SHA-256-Digest: 4i/6VJMDIxr/L+nCxm3scjB3/XXz9n7+ARO5WT0Toh0=
+
+Name: res/M7.xml
+SHA-256-Digest: 4QzwIaWJah73LpSOQStb/EmJGA0LFsFPWG/iy8D09qU=
+
+Name: res/MF.9.png
+SHA-256-Digest: 1a7bDchK9Bbq6D8q+roMvqE8RX3j0RywMllcRNT/wfY=
+
+Name: res/MO.xml
+SHA-256-Digest: GlQ4mvECsirsIYBxY0OCUDShL3GaTbk5QszUut/jckE=
+
+Name: res/MO1.xml
+SHA-256-Digest: onMRvoQZPsC/YkuriV8czbTrAqMsB5DHSiYA5Y7CJRM=
+
+Name: res/MX.png
+SHA-256-Digest: 8u8sACgyn3QKjFCSIfOcjtaEn+/on9AptXur/YvlSeQ=
+
+Name: res/M_.png
+SHA-256-Digest: wvZLBihjm6jN/3QkJsDdwwbBHO2egr9K6p2FnNR4yRw=
+
+Name: res/M_.xml
+SHA-256-Digest: h0OdgiL+Ugrhww54uZe15LAklI2Ml3on65ddG4WN9e8=
+
+Name: res/Ma.9.png
+SHA-256-Digest: zGtEc0eefgJ2VuL4Kx+BGs56hIIxTW1+ix/JPCdxkfI=
+
+Name: res/Mn.xml
+SHA-256-Digest: mvHiHNxS9xXzN0CNRJaQ3eMsImCdVX3+p3pBT7pLCTg=
+
+Name: res/Mp.xml
+SHA-256-Digest: xhagmv+C+khrFPvLl/iBY+SD8uJh2One3jymjsEWszM=
+
+Name: res/NA.9.png
+SHA-256-Digest: JwGgVWJaETRVZvW//fqOSTK1pCVF7USG/Y47774eMqQ=
+
+Name: res/NF.xml
+SHA-256-Digest: WByN2gA0masR+zvEeOZ7WYFMn1p3H9uRFb3VfUUSYME=
+
+Name: res/NG.png
+SHA-256-Digest: pqzAmsD3HlY0TzhBXTH+cuaCFByA8dKhBmMKaWbAGPM=
+
+Name: res/NM.xml
+SHA-256-Digest: M5WPwt37tp78LHXA0GdYB4YpFEsJ2gw69eB3v1r/j8w=
+
+Name: res/NT.png
+SHA-256-Digest: sYk2tlfSK8CcUNB6IG9qPw6HUiASxUw9FKfnhuuJERw=
+
+Name: res/NZ.9.png
+SHA-256-Digest: PZBz0tiwdoj//fpgSprK+v0hTyLVsjSzsdCVhFNteKo=
+
+Name: res/Nf.png
+SHA-256-Digest: z9VrTjwmlQql1FIvyb+PW3YRN8isQJMp8FXLl3Qd9CE=
+
+Name: res/Nk.9.png
+SHA-256-Digest: ctu2r21E+HfAqcegj5g94eTyPrKyImUItOVFHTXOxxQ=
+
+Name: res/No.9.png
+SHA-256-Digest: nG7viGVVLuxN2h5+2j38RsFA5lo8rg6A5TglKIt6X3A=
+
+Name: res/No.xml
+SHA-256-Digest: KkGOq0O5dHbYZk1AeyptWzt85gIEbWZH3GUUtW54aSo=
+
+Name: res/Nq.xml
+SHA-256-Digest: TgYXeqcJylTeClQNqPgfcEWjIpG+1TDuwRj387d1mIo=
+
+Name: res/Nu.xml
+SHA-256-Digest: KnlWGz41PRUSdzzHPFxwy3xfXlITRuVtt6gGj/4xyCE=
+
+Name: res/O3.xml
+SHA-256-Digest: wqRh3vx/0HTW29ubv6B7OHZuocoeYA30yebjoqlV1TY=
+
+Name: res/O4.png
+SHA-256-Digest: 7RJWV0du/YowN0Ej0LDBu0Zye7qKIc+ArJDOVJif57g=
+
+Name: res/OC.png
+SHA-256-Digest: kzPi/ImsTS38P0wpjG416wTf6g4lltnj7f0XV7cxeTI=
+
+Name: res/OK.png
+SHA-256-Digest: tIaoc9ZX6azOolLlEz0OKv+N91/ltk/g0JYjsa2t7Y8=
+
+Name: res/Oj.png
+SHA-256-Digest: 9DX4VWsN7vMOrVatj1I6V4+sqmO8R1CvhUmTtJoUt4I=
+
+Name: res/Ol.xml
+SHA-256-Digest: Ez88jWpFoMcBd7JAROTe5wlDERBcU7bmwFwfe0NC4A4=
+
+Name: res/Op.png
+SHA-256-Digest: AxrN57Ud/50ySiPBWddu7JqPbi7ujqCLU4GQJJ2rPKQ=
+
+Name: res/PC.png
+SHA-256-Digest: QeXgjcmCzOeLinkTJC+GkIwUdE+EylNNh/oBLQGBcME=
+
+Name: res/PE.xml
+SHA-256-Digest: ROwn/txQ3pEgoSFkYqkWOu1XUw7YZsySWK/ANJsC7FU=
+
+Name: res/PS.png
+SHA-256-Digest: 7L3IX7ucJHVydRj91AUdLLf6yvggdk5uTWiNIcNw0wQ=
+
+Name: res/PZ.xml
+SHA-256-Digest: M5X3kAoJn55s6pJsrcjTnO4N1vP/hAEGwCczcjopyjg=
+
+Name: res/Pa.9.png
+SHA-256-Digest: ZTsoHep8Pov/dJUQTX+bW+6g1nC2/pKUDZ6bpfKv4+A=
+
+Name: res/Pb.png
+SHA-256-Digest: 48EOgGYzw6UVJsZ86+m6C4Y5EHykRncya0wcrnGCzSQ=
+
+Name: res/Pb.xml
+SHA-256-Digest: 3UL/btSzzeXah+GntlsgYaSi2wfAint57wRMW81lKM4=
+
+Name: res/Pg.9.png
+SHA-256-Digest: Whj+dzVITjIe0ZI9tDQaPNIY/45Mx8GverUUZ7IuksQ=
+
+Name: res/Pm.png
+SHA-256-Digest: ZIplpuS16ODWcuv4xRktzFwmedVa4Z6uJXnlxR+gPQ0=
+
+Name: res/Pu.png
+SHA-256-Digest: 5uHXSiVK6Ne2tJFnqnapfcMO5Xc6ziTj4IbpizXaBes=
+
+Name: res/Px.xml
+SHA-256-Digest: scZke2CI/m024N60yPqijG3040PbT14UObHZLXVXUOc=
+
+Name: res/Px1.xml
+SHA-256-Digest: Iwoj6jbJhoRK9NVgxoFdysUUa7sVCfme+qHmAQb9jQc=
+
+Name: res/Pz.ttf
+SHA-256-Digest: gMXcoTCkGYpBKRl19kF31XPT/Jxk+DoHQ+uusYxl51E=
+
+Name: res/QC.xml
+SHA-256-Digest: BtmrvInOWs7N41mP+Skdmi8BOy7joapD7aFVtkF6qFE=
+
+Name: res/QG.png
+SHA-256-Digest: nHnMHPAN8cfYvQiO4zDuJVxyb2NPBG9Ijv+4O4vL0WY=
+
+Name: res/QJ.9.png
+SHA-256-Digest: TsvYx2yll+ejeqRdaK4xs+62bxvOWH7Kc8pQ5xF1FVg=
+
+Name: res/QQ.xml
+SHA-256-Digest: 1TD9gZl+4TYKKOCbz3pl+6SGUb3+g6CnhK0MdSajREU=
+
+Name: res/QZ.png
+SHA-256-Digest: TKKGNtJ0TsDdwR58jTji8X08bYcI06z8K27BFqpfdHU=
+
+Name: res/QZ.xml
+SHA-256-Digest: H2x49a4oipa7Win4DXPcypT4KNw8J7xUasqbpITAP0s=
+
+Name: res/Q_.xml
+SHA-256-Digest: t/s/A90ZnKejBsk8SwugItov/pF7atzUp6WIfho5qkU=
+
+Name: res/Qb.png
+SHA-256-Digest: sMBoixKtL/dmpuT/K5baLyz52LdtWTBkyzE/GWbdDjs=
+
+Name: res/Qd.9.png
+SHA-256-Digest: Lk3Q60OSkDCjSbJ8Y/De0RtbRFkgI8CYipeZDOI4TTs=
+
+Name: res/Qe.xml
+SHA-256-Digest: +CITs01Q6h0Ma6wOeVo+qSsH5lVL3wdongNZpUED/iQ=
+
+Name: res/Qo.xml
+SHA-256-Digest: A5ZW/e5VkcG5ZbfjPq4js19d2cZcXNY180B4WkrFFVw=
+
+Name: res/R8.png
+SHA-256-Digest: GG8WAejkNc5LlejmICNBKxQtY1x0kzvpYS7W1HV8q/A=
+
+Name: res/RD.xml
+SHA-256-Digest: /RyoWhgmD6UEeCfAPeKE93TlEHVMI8y7cxc2cvf5gcA=
+
+Name: res/RH.xml
+SHA-256-Digest: zYtwpnfr5rVwDG8bZ32e4I3aSTfsyjsWMri0EZiHCOs=
+
+Name: res/RO.xml
+SHA-256-Digest: rZRj/MprBCEYzgsW4RFTlDUrLAXX1j2iKisWW48Uhvs=
+
+Name: res/RV.png
+SHA-256-Digest: gGc2b4HdfVn0K6V7WgfgztiQCCF+aZW62gHgv/lJM60=
+
+Name: res/Ri.png
+SHA-256-Digest: uOIUJr0az7CWnktLFsMrlcfIvTM9ysXLwpOPUfohEh0=
+
+Name: res/Rt.xml
+SHA-256-Digest: yvL/ExABLAzbqB/2U3l1b5GY5tdRUYLui389EjSbLO0=
+
+Name: res/Rv.png
+SHA-256-Digest: US4Owpf06GXf9bpWCQfO6AsONfQh8738Uds3RodV2dE=
+
+Name: res/Rv1.png
+SHA-256-Digest: oO6c1H3u0u+OtxtfZ9Hgvp0xWqCxWRdXpL4fmt3mOks=
+
+Name: res/S2.xml
+SHA-256-Digest: eDfDso/0fw6/JnOOj3j+bN4zVqULV7LrGDMSzsjhUvs=
+
+Name: res/S8.xml
+SHA-256-Digest: Kz+AfmiIwyDxtfb/5c+LOXxG6nPDlMAR5LJdCyBNTyw=
+
+Name: res/SG.png
+SHA-256-Digest: vb0c59gvS3HQ6Kq8+OHoi9MUh6GCYiXoacadyH6cZXQ=
+
+Name: res/SV.9.png
+SHA-256-Digest: c4eVlTyde5ddRn6+bdpUKofmntuuR+d6aBKJQ3K+tU4=
+
+Name: res/Se.png
+SHA-256-Digest: eMQk2KgslblCpm7+ASbeu2zniGNuYyXfFUsODYFQ84I=
+
+Name: res/Sq.png
+SHA-256-Digest: pIWVE4EI/mPJqf9ZK0pFeYXGzis/MPdg/ZVhIWP/x6A=
+
+Name: res/Su.9.png
+SHA-256-Digest: FvdUzyNAca55kOereoTsspgMbpeceJtQJaOq1ToMCnI=
+
+Name: res/Sw.png
+SHA-256-Digest: 2ntKOzfILPJ3XjZqP/HMXCPCYLIw4QW95uz1UNabg+Y=
+
+Name: res/T5.xml
+SHA-256-Digest: uNI+3PB6E0nflAdE2I+1mBrrlOlPvU04134U/UKO5ss=
+
+Name: res/T6.png
+SHA-256-Digest: HXket2bV5ftZtTqIddA7UTRsVTdWcZqOn4jDDqbcxd0=
+
+Name: res/TK.png
+SHA-256-Digest: 140wHH7+uT7jWO5JqYyfd7wbKDDK5bTsguEyoXBWFak=
+
+Name: res/TK.xml
+SHA-256-Digest: frZ+BXhyoVCwv22ZVKUsnkGlj79+iIsghy5LnBEl8Uc=
+
+Name: res/Th.png
+SHA-256-Digest: Ciwr3md1nfyS54Ao1LXVTKh/sJdKj1Dx7kQiMJGFGpg=
+
+Name: res/Tj.9.png
+SHA-256-Digest: ERTxMjRH/Esqy/3uenilAc0c8jhYq1t6VsNHuMt/s5Q=
+
+Name: res/Tn.xml
+SHA-256-Digest: kx9wLYTcZODRTKoikLIC5C3kKr35/Fvo73DrIBtfXII=
+
+Name: res/U-.9.png
+SHA-256-Digest: Bbj/nfzv3sMlr+j4XrtnATxkTlu+Q/nppgYN7fquNG8=
+
+Name: res/U-.png
+SHA-256-Digest: lxvSs9Vl8pzb0fxFfzT/kcpmJUA79kapdl14Cj4HkLA=
+
+Name: res/U8.xml
+SHA-256-Digest: htXHfK2V+Hceqsv/87YgavjrKMMH7ChbSMMq5pinZxk=
+
+Name: res/UE.9.png
+SHA-256-Digest: JcrMC00jD3cqVwEMJiVaegnSwbASl6eomfI6KIO/l1c=
+
+Name: res/UI.xml
+SHA-256-Digest: raenZqzB94Q3gZMriBT54hk63gvMCV8HtppiMd6jrzU=
+
+Name: res/UJ.xml
+SHA-256-Digest: cQgqT2Tq72bDR5p+goIDJPY28Sm78cP/+SM9Uf1Ch+c=
+
+Name: res/UL.xml
+SHA-256-Digest: MiaMBK9N0TRscVS1ehKlhH/92rwmkgpnsmdME/NJNl8=
+
+Name: res/UX.xml
+SHA-256-Digest: +0svjAXK72lsWJChRXx12i6HG4Ctz7hTVHZVHmlfXaI=
+
+Name: res/V0.xml
+SHA-256-Digest: GNxhKTmrYchIkwmz3CtxWKka6RBwPypc3F065RTCqWY=
+
+Name: res/V1.xml
+SHA-256-Digest: 7907id15u7m2WrvWpiGYZVCgQm3GvLWULp0IY/BOg/U=
+
+Name: res/V7.xml
+SHA-256-Digest: rUrCbJT9wz+256uonez9Vk1OhRZLQZZM1lqIygYpFpU=
+
+Name: res/VM.xml
+SHA-256-Digest: uqw4qdoC8VfkGiLRJg3MZ94AqyrBmxxSOz4uLiDagx8=
+
+Name: res/VN.xml
+SHA-256-Digest: Tv0RHEZsMG8w78aFUmFlFKC9Z/lofnWgWrrZLoOrADY=
+
+Name: res/VT.xml
+SHA-256-Digest: d08cUopisrgkhhew4E6yntnVFbGhW8uUP72dKnjdGt4=
+
+Name: res/Vd.png
+SHA-256-Digest: axORqjyGkYoLojlXSjy95H2oochtQJhq0cy40SlJrEE=
+
+Name: res/Vl.png
+SHA-256-Digest: PNhXQ2YpwkohfowGeIVYVGDzg80mayXsO/VbCS07nWs=
+
+Name: res/W4.9.png
+SHA-256-Digest: LT/AkT4nh2evbMSWxAUvtBVRVRe5iV77xg1h2zbuDFc=
+
+Name: res/Wh.png
+SHA-256-Digest: 1ssVVPW0aB3JWl129uVaLmwE+jNAMmADOTjqGXIB+1s=
+
+Name: res/Wp.xml
+SHA-256-Digest: zDWwmtPYWWY1B7swRJCQj4XH2LNF7iCD1JD+basZ4sw=
+
+Name: res/Ws.xml
+SHA-256-Digest: 31DG/2dwyNhZngpA1fPLATJW6mEjhFh5MG94w1bldvw=
+
+Name: res/Wz.png
+SHA-256-Digest: CQsGDP85kI0loMHZzOc6AnIW9ZgX2k1UaD/6HCQfy1A=
+
+Name: res/X3.9.png
+SHA-256-Digest: AWFnOjThX49WOflxGS8Kvo7T13nFKfLI2CwSKg/RiQk=
+
+Name: res/X4.9.png
+SHA-256-Digest: 0wfx4Rlt9rFyJVyVUZYtsaAg+FYVZrS2m2o3I77gR2s=
+
+Name: res/XD.png
+SHA-256-Digest: 1yHcKjRuilUBTXHs+6/uNXXpv8wttTwmyIav++VVzc0=
+
+Name: res/XE.xml
+SHA-256-Digest: 5JtCPuNc/2PQPSJlNf45HxosnC6plHQloKOzu81WtG0=
+
+Name: res/XG.png
+SHA-256-Digest: 5YmrTeNEoEyijX0Xcr+IMHHFxlRIXA1Q5WURi/CzUmA=
+
+Name: res/XG1.png
+SHA-256-Digest: FSo0g5Glm+pxPIOtaPbcXbP4KqyMIArlu45QsUIcUyI=
+
+Name: res/XK.xml
+SHA-256-Digest: CNkmzNh4taEPsA+FCEVwbgf9J6LKoXUWbxYdYX3sDzU=
+
+Name: res/XU.xml
+SHA-256-Digest: WVarb6uKLt8JMFIuzyPDSsYG6XnN0oHOBXFXHs1R0DE=
+
+Name: res/XV.png
+SHA-256-Digest: VSMR1dOmydoNNHydBU+Gll4fFVjtf52Yd0ODzBgsKZM=
+
+Name: res/XW.xml
+SHA-256-Digest: ZtpNQqXmJ6O6XI2fZCNbJV0i6srEHj8TuSMyTbIWNRU=
+
+Name: res/XY.xml
+SHA-256-Digest: n60JCBAbx/bGgGv8YHrrXt3hXCo5QR92M6tIXYtY2Dk=
+
+Name: res/Xk.png
+SHA-256-Digest: lRkwZytbGPseqLtiwOYKAExjg3jNrFk0BERTOcOGLGw=
+
+Name: res/Xo.xml
+SHA-256-Digest: PxExS9IP0xr3WBx/TkJ1E3/eptASuLd4BEHrpO5X82Y=
+
+Name: res/Xt.png
+SHA-256-Digest: UzobQAXIqqrjoZ8wbpwn68tattuJPRsKXOM149vATm8=
+
+Name: res/Xw.xml
+SHA-256-Digest: 9E5CW6ZwuqMyKUwrqgCX8cmpaTNuxrLXTp97BCPdvaw=
+
+Name: res/Xx.xml
+SHA-256-Digest: /lY52PJCUQU1o5VkqBc6IM7I1ttiO5yko7qDVJFAn30=
+
+Name: res/Y7.9.png
+SHA-256-Digest: uy/Xnm0Q4m9LzfhRWHxobDSFKKznxpqWnFtA1ncSpsY=
+
+Name: res/YG.9.png
+SHA-256-Digest: UhyfF4bD9k2qWpA7WyHKy1n9PREDHe1REyVcJ4xsiM4=
+
+Name: res/YG.xml
+SHA-256-Digest: DkY1LLBIWb4yJVuTW8PRgyReYxu1CqBTzv9gjLuR9Zg=
+
+Name: res/YW.xml
+SHA-256-Digest: cTaKZzReIbiIlJm2j19qET3PMn3iJPti4MNxVUqjyEI=
+
+Name: res/Yt.9.png
+SHA-256-Digest: 1AJUNtHrS3tV5oSqJjjWPr3R3/OWhOJJBrjRG5h3G0M=
+
+Name: res/Yw.9.png
+SHA-256-Digest: FofyqkiPjBBxEEPZNw7rlgmlJ0ALsICVu5wNH3+t0Ag=
+
+Name: res/Yz.png
+SHA-256-Digest: 1wgxtZgVVDsWnLzyxkPnlRxZHG7XEtVYlz6eTlNj/kw=
+
+Name: res/ZI.png
+SHA-256-Digest: anq+1txGagXxrmJxG03/PI41IX07opICQgpdy3/07DU=
+
+Name: res/ZL.9.png
+SHA-256-Digest: zHkC6Gs9n9/lL1Ue24e2gLdECmidDB03HX20HDZvdUE=
+
+Name: res/ZN.9.png
+SHA-256-Digest: aLG4XozSAqIbJt2c2lWH73AlL1QD0pZilTqMrkfEKmM=
+
+Name: res/ZN.ttf
+SHA-256-Digest: CRiiR2T/zzm07N7vifYXICRYbJRk5c77WrBrEoJBM3M=
+
+Name: res/ZN.xml
+SHA-256-Digest: 8gKecmTpCaMMswH2o3/1Rum/nSRNtYxJVhvEnA3G/y0=
+
+Name: res/ZQ.xml
+SHA-256-Digest: khApTZzybZRNSADs58LB2gNBxVTLFXeA3xdh6ohMRfg=
+
+Name: res/ZS.xml
+SHA-256-Digest: cdMnFS3LJR8tg20EsMKi/cU7FkN3g2zKy7KseWd5Hpg=
+
+Name: res/ZY.png
+SHA-256-Digest: 3vI8qFb2ToPjKcImi6Ca7bCPMjMHviqdToO2GdbF5pY=
+
+Name: res/ZZ.xml
+SHA-256-Digest: bas1FcBIPmKxzmv2F/h6rbjzVZ8TUx74nZH+upH2sso=
+
+Name: res/Zg.png
+SHA-256-Digest: zP9emV3qWtJ84uJKy3OvRUI6yJBykAE5uYE2wzeAXO4=
+
+Name: res/Zg.xml
+SHA-256-Digest: inja9OiPU/XRkprun56IXjqYLyRW6uX2a1GXngqZ03A=
+
+Name: res/Zp.xml
+SHA-256-Digest: aP+M8i5ocIePbe0oLxOf2HT4th4Co9CcKQgXLsyuvNE=
+
+Name: res/_3.png
+SHA-256-Digest: 16ASjnNNyQXUKQAu2WGObabBizdLVjBFwu+dN2kps6I=
+
+Name: res/_F.png
+SHA-256-Digest: PanV6Fvrstf2p4kwkim28eG/83E0EEyLVcVtwE5tWnE=
+
+Name: res/_G.xml
+SHA-256-Digest: BN1UkhNw21c3o5eqk6Gz4bhgEq9iqLgjqn7bRg/2bJE=
+
+Name: res/_Y.png
+SHA-256-Digest: 8AROR+PnDH8EmGRqPluggXOg+FWvRcFX6vjgkfsGr1M=
+
+Name: res/_g.png
+SHA-256-Digest: HWb7+Lt5/VEkCeA7LFALUBIIxeJg6xFgM5YN8Sl6oE0=
+
+Name: res/_n.xml
+SHA-256-Digest: NbhilNPWNIBNFL4iZkCgJaCeJISKcYFa2wqe/46J2mQ=
+
+Name: res/_o.xml
+SHA-256-Digest: akoUazxw1+U4p9nuh0FITrDvqL1JPlWKWAtDh577izc=
+
+Name: res/_p.png
+SHA-256-Digest: BRQpjMYnCu4deCBWc4NLZ3n2iR8JqXmPKFT88SAvG2s=
+
+Name: res/_q.png
+SHA-256-Digest: q+dkX0S+Bc995LUON/0udv+oJXuLPMiOv221nOrPiKI=
+
+Name: res/_r.xml
+SHA-256-Digest: b/bst053Wc8lfkXKiO2ZC5rImSiSFw2H6avdzk0GulY=
+
+Name: res/_y.xml
+SHA-256-Digest: Pm0hxS1/hNbyH/S5h810y8S/wcejijdrDYUhHv79nJI=
+
+Name: res/a-.png
+SHA-256-Digest: oPmFbbFiZqBxhCchJmTxc8/0XofEkwjBVClmfTB6uGU=
+
+Name: res/a-.xml
+SHA-256-Digest: wrUQdqPvW56pOM1QP0C1I4VMs2cQ41+dLxB/6Yk9o7w=
+
+Name: res/a0.xml
+SHA-256-Digest: RB/EHeVMirl/mPQHwP2VbL63PULqPU/2uDRSwKpZx2Y=
+
+Name: res/aG.xml
+SHA-256-Digest: bbZ5Vhc9FNJOoISvkNYnOl6LxXSM70ZxHe4yvwFAscU=
+
+Name: res/aM.xml
+SHA-256-Digest: gvX00QVQkfmd2VjoxlSIeE7nbuy6admpPyv+e8P8x18=
+
+Name: res/aU.9.png
+SHA-256-Digest: Pl9GGSNDtQnT+T8E6hz4FEISV9YvprlLuWwdqF2S5uE=
+
+Name: res/aW.xml
+SHA-256-Digest: tKhShn6U8qjtkXsxrighEYetc4yszn6NWXMttHNk7aw=
+
+Name: res/am.xml
+SHA-256-Digest: lSRTcYUrnVyZx5E9UxSWYvu4WiKiXckZQP/HWQA4kjA=
+
+Name: res/ar.png
+SHA-256-Digest: TaL2/g+zAk/qYGIragj/xcY8HoU14F13l+b+PWe0RvI=
+
+Name: res/bL.xml
+SHA-256-Digest: YXPLPY04XxbeuZ/p0tGo7nhsAOnglCSMTnw/5ewQeAg=
+
+Name: res/bM.xml
+SHA-256-Digest: /rDYux2MMy9C4l7s3QXLJlgaVgRZJv8G6gS/B1fEaq0=
+
+Name: res/bX.9.png
+SHA-256-Digest: ghvjHRnIhHYIZ5Urwn21+c8v5/E/lPd4qZu+TVDWOLo=
+
+Name: res/bb.xml
+SHA-256-Digest: 7tYovuvWAeDpagTzkR12aprwlymK9vTHoU0yMSCvJIo=
+
+Name: res/bm.png
+SHA-256-Digest: RLNqyLENoV967HEBdXAeOR2xXUNY4aj0gO1Ubae4MM8=
+
+Name: res/bn.png
+SHA-256-Digest: HiYqJ5xoRJvWixPSTKyaS2kouIDrp/4xg6BusZR5taA=
+
+Name: res/br.xml
+SHA-256-Digest: m8UgFA0NDCzE06XxfVveLl+ziWbgmXRQJLWSWxmGGFI=
+
+Name: res/bt.xml
+SHA-256-Digest: 0BPqNmKvFB4+gqcPhHMM5nEkOyY6gOD7g9xJU6UDOgM=
+
+Name: res/c5.xml
+SHA-256-Digest: yXP2CKvflwXHFRaSleIRBuc8T3082ShRu5DP8d5FfWA=
+
+Name: res/c6.xml
+SHA-256-Digest: U8M1KHCMPkC+hWtYgWv+FAHuASqpBm8hz4Vu9aPlENQ=
+
+Name: res/cV.xml
+SHA-256-Digest: F5qGn9zxJDUbos3FtGKVFjNqHNwz2sXKaYPWRRYBXnI=
+
+Name: res/ca.png
+SHA-256-Digest: n1zA7HF8oGA+3pAuQB+TsE2DhgyqgPBTz1nA4qWOMfo=
+
+Name: res/color-v21/abc_btn_colored_borderless_text_material.xml
+SHA-256-Digest: j27aXAdUL4F/Wru5531fO2tkA7H5bgFmffzfE6JbD7o=
+
+Name: res/color-v23/abc_btn_colored_borderless_text_material.xml
+SHA-256-Digest: MOb92yh6/Jn/sJ+zgQIZzOJDDcIrLCTovAqZDEceTgA=
+
+Name: res/color-v23/abc_btn_colored_text_material.xml
+SHA-256-Digest: RKRxfXYiPKx0LwIt7sC8hUzf8MJJ4dZMB/5qg9YJZDI=
+
+Name: res/color-v23/abc_color_highlight_material.xml
+SHA-256-Digest: Jxf7dbCGKGVSqI/HcBxdZjpsZdFfVH/tp6GAmuPHQRU=
+
+Name: res/color-v23/abc_tint_btn_checkable.xml
+SHA-256-Digest: djCM9RWxuyUrG04sVhbV8idXhuFh96gKonq+CIX8VC8=
+
+Name: res/color-v23/abc_tint_default.xml
+SHA-256-Digest: EsJDqqz3g3GryGY9+z+xR4QFkTjWcon8Nx47nUX/peU=
+
+Name: res/color-v23/abc_tint_edittext.xml
+SHA-256-Digest: xYaYlRRA3RrZ1diYAmpjlgFq8Uc+rGxhnlvrLe7JB5c=
+
+Name: res/color-v23/abc_tint_seek_thumb.xml
+SHA-256-Digest: Am+mDpYqzbhNL+Zh6LMci4hi/QtcaqYQcnOa0zTxj1I=
+
+Name: res/color-v23/abc_tint_spinner.xml
+SHA-256-Digest: Oy7JQbPreMXDdSEzf4UR9Z/sYrcP/XTGc9fz+YTxmgM=
+
+Name: res/color-v23/abc_tint_switch_track.xml
+SHA-256-Digest: 8RJDsv/ZMvm80+m4OLdOif5zHjQ9zfq4ZofOjHZnF78=
+
+Name: res/color/abc_background_cache_hint_selector_material_dark.xml
+SHA-256-Digest: OK7I+4wYPBAFDekxWs23CiMOqiqnDzveHlwKtvuOcHw=
+
+Name: res/color/abc_background_cache_hint_selector_material_light.xml
+SHA-256-Digest: aiJPVzZB+P46AS6Xp4YNIh4ZYuQqELRm+RGiYT/IQfI=
+
+Name: res/color/abc_btn_colored_text_material.xml
+SHA-256-Digest: uC5TvCcrIv/B0aIvZwJkB7qYGdm6xSGDUCB6BQIxMcs=
+
+Name: res/color/abc_hint_foreground_material_dark.xml
+SHA-256-Digest: oOaQAdqD2nYqFlpibnYfexbNkTN85sjSt+bRgjELBMs=
+
+Name: res/color/abc_hint_foreground_material_light.xml
+SHA-256-Digest: 7gnQTaQiiCAJPABTdQUWUjvFUGyK6/HRC1vZOVvjfnc=
+
+Name: res/color/abc_primary_text_disable_only_material_dark.xml
+SHA-256-Digest: I13zu+Rc/y8bB3bhHSszOpyFMC5qROnmFYTja7hoyZs=
+
+Name: res/color/abc_primary_text_disable_only_material_light.xml
+SHA-256-Digest: +N+B7jvstgiwzTp0OOJ9iTD7sL7mvCT7HP50QaZJZ8Q=
+
+Name: res/color/abc_primary_text_material_dark.xml
+SHA-256-Digest: f7/T86sgi2nnO2OUcTjMsmJn3N5wqbBi9bqW3eu0hDI=
+
+Name: res/color/abc_primary_text_material_light.xml
+SHA-256-Digest: Qg7PpkSu+vQeHbUxnYJ3VXwJS0WBF1s/GTTGRZpNJQg=
+
+Name: res/color/abc_search_url_text.xml
+SHA-256-Digest: crU7O0sgKh73iUVmz4wlikB5reXeJHjvSLs+Hw+zLcc=
+
+Name: res/color/abc_secondary_text_material_dark.xml
+SHA-256-Digest: cncAnbwe0qZTFt+UrbPp1lBjYVy8PUa93+JKoGtFcFg=
+
+Name: res/color/abc_secondary_text_material_light.xml
+SHA-256-Digest: ysHCbG29ub2kRxebwM7e0m+cAi/C9YWP3c82RpPmACc=
+
+Name: res/color/abc_tint_btn_checkable.xml
+SHA-256-Digest: gE+XxRxju30oGG4t5ZHYf6tkUtauj5+M+Cw0vyiVEo0=
+
+Name: res/color/abc_tint_default.xml
+SHA-256-Digest: sL3aAR12UyR+lCsjNUNtm2WQrqCks2/PjW6o6BSepFc=
+
+Name: res/color/abc_tint_edittext.xml
+SHA-256-Digest: qWU0Py6Z++V5r5D/AoYMvttGHxfGjoUTLu21dOKVvdg=
+
+Name: res/color/abc_tint_seek_thumb.xml
+SHA-256-Digest: p2T+xa7JJxyDFbZxzEIgG0+tj3mPwkIPOwdT0roK3RA=
+
+Name: res/color/abc_tint_spinner.xml
+SHA-256-Digest: R9Z+wkhHONs4Ziwdr7KuWZ9jQlvkVSEm1iRXVCoXBD4=
+
+Name: res/color/abc_tint_switch_track.xml
+SHA-256-Digest: u1zp+75/Ng7AIxQuwZE1NsAYRz0Ic1QtueHQLdK21pE=
+
+Name: res/color/common_google_signin_btn_text_dark.xml
+SHA-256-Digest: lT7YuFrO522qy8Tm2F3dS35CsBs7S3JZ987/SWcLg0Q=
+
+Name: res/color/common_google_signin_btn_text_light.xml
+SHA-256-Digest: vKnhZGiaGVs5lwkSGwqtXuIkJKl10zfzivS7x9ilv9g=
+
+Name: res/color/common_google_signin_btn_tint.xml
+SHA-256-Digest: +uabLVYqfK74S4sQ8bfUNxSK4m3OVpgCQCQD+mQteiE=
+
+Name: res/color/switch_thumb_material_dark.xml
+SHA-256-Digest: ThK3rmMKnkAGkn3nxzB0CqUzJA5gWyauFnVhMmrhfrw=
+
+Name: res/color/switch_thumb_material_light.xml
+SHA-256-Digest: n4jg8tehOUN/XHlpZfygNBO3cZvpwH6H6qWiZo7CYOA=
+
+Name: res/cv.xml
+SHA-256-Digest: 7x0R3la55mM+FF3Tz86uQ3PVAukYcSwY+THuDmL+G9U=
+
+Name: res/d-.xml
+SHA-256-Digest: 6CSNZQKBmq7UqNzEe2B5z5J5CyG9l7tyWWkGJ4rSQDQ=
+
+Name: res/d3.png
+SHA-256-Digest: NCYYDOvEgXsklHVTLweUuTO2SfLeiHI0MV20ebYmyhQ=
+
+Name: res/d5.9.png
+SHA-256-Digest: tPf3ZO5npkufdyt38rQ03RYH166wJ3wnRy6xoYRETP0=
+
+Name: res/dB.9.png
+SHA-256-Digest: X4cLOj/Bl/3NDKow/R+0h7AV8VqOAmWpBsZLrov+pC8=
+
+Name: res/dM.xml
+SHA-256-Digest: TscKImySvy1eiLxeg0GXwUcPsl8CuUoFsLNlOYBtq+Q=
+
+Name: res/dN.xml
+SHA-256-Digest: 8GjVk1f0bLP+5tixtEqSuTW/55Dn/yMnO62AJMqLTtg=
+
+Name: res/dO.xml
+SHA-256-Digest: YYKoGWjFnl3m8ZoiDCfsDxU3aRE+baAAVBU9Dq9HA7Q=
+
+Name: res/dO1.xml
+SHA-256-Digest: oKPQgnS/uVzky9ABTV19q4al80IfWa0N9EjcKk2UC2E=
+
+Name: res/dQ.xml
+SHA-256-Digest: 6ex+a90MJ21f0V9gBPmEYemuz4aP1//7ezximLVEqGg=
+
+Name: res/dW.png
+SHA-256-Digest: NzFTtPrpTG0YMo4WCa8xS/9JB2WkFJXOoM5ozoyIUzc=
+
+Name: res/dW1.png
+SHA-256-Digest: X6TFL4YFHskBN8+xFOLVk0YMvEqZfToqnYjJSCQcv2Y=
+
+Name: res/dY.png
+SHA-256-Digest: rcX8x/LWlT3N5foU4mTkrgGQrSQflxwIJP1HLu9ZMRM=
+
+Name: res/da.xml
+SHA-256-Digest: lEnlIRuZdW4dubFKCo3clA4XqjUL3Ifh+JD4rasveXw=
+
+Name: res/df.xml
+SHA-256-Digest: 9XEKZE3dqmL1sZHyKdxeXtCiKErKdgjZN0NU3US1bAU=
+
+Name: res/do.xml
+SHA-256-Digest: 44ejl2uvByfOeLmtmiwrDCJxxNSwPNLwR2zh7MCy9Fs=
+
+Name: res/dt.png
+SHA-256-Digest: /5eTl7XwWnWmw7ZA9VIhIqVcQzmWQlt0/zaui1wivJI=
+
+Name: res/e6.ttf
+SHA-256-Digest: BY1SyYcyScOFEGEJcBMTAVisl6A0KiXwhA+7hzb4Ss8=
+
+Name: res/eA.xml
+SHA-256-Digest: VJFwI4cxcGUrXVv3KytUrGcAPIXP2IEX0MPxDw+jj2g=
+
+Name: res/eN.png
+SHA-256-Digest: Y2hxamp1l0l6mI2tGd9gNFbrxgXsgA78qiPRPlYrICQ=
+
+Name: res/eR.png
+SHA-256-Digest: 8Lt1PhOw5Ghs/assiwNEe9czT3GN9N551sxFzIQwaHE=
+
+Name: res/eT.9.png
+SHA-256-Digest: XskZ9NYaQlmuOeFiFcmK75nt6OwV4E9kktYgM+5T30c=
+
+Name: res/eV.png
+SHA-256-Digest: wmn4oEf34eZgqTpTDfy1SS1jYb0L+EXcwnsZ1H8w5lk=
+
+Name: res/eV1.png
+SHA-256-Digest: sQzEheDDZkLBEp/9pGoDVsSvWZX/meK5aUFWJEA3egs=
+
+Name: res/ej.9.png
+SHA-256-Digest: I01gUKYW+vBTI5TWE5iAGmHj2AFVuhFSNMFAGICVfAQ=
+
+Name: res/eo.xml
+SHA-256-Digest: /fPobIjcOi35TeeLorOXmpYgXjd3qv+JB7gTg6uxH8k=
+
+Name: res/er.xml
+SHA-256-Digest: 4pbGTB1yA15eQJviiqpk8mgKhpjBbeHMzON2/AjkdyY=
+
+Name: res/ev.9.png
+SHA-256-Digest: fY4g8MPDUNGZtHtS6DwMIQdjqqAM280DqJg6ID7Eh/0=
+
+Name: res/f9.png
+SHA-256-Digest: 2+Aef8qJYO7vLdol+Lo1Oo+fmZCg3A+8oR0sJKR3LgE=
+
+Name: res/fM.9.png
+SHA-256-Digest: 4wVioI/t45QEfryrOKZmu/e1EA2H6mH0Im4qZXNA5vc=
+
+Name: res/fN.png
+SHA-256-Digest: p7bYB853J9NJN89OuLD2IzupHYrxssZ+m3pr5RgNHLU=
+
+Name: res/fb.png
+SHA-256-Digest: wZi6ZQiPlWaar0LB9Syjoz3tIUeVb9pXGNf3D50FOP8=
+
+Name: res/fq.png
+SHA-256-Digest: 3CwMbNHAIpPVf19I+G/c2uTzhMITI3hfBjvyUYYcrwU=
+
+Name: res/g7.png
+SHA-256-Digest: RZdJeE6VD0s1yE5zNghdivoy23z7StsdVFrGCaROsC4=
+
+Name: res/g8.png
+SHA-256-Digest: nuBjTHRGd0fjpyMdAiMDfgPhTE9vufjrgJQp2Sg3T4g=
+
+Name: res/gK.9.png
+SHA-256-Digest: 1oQuhzjcBlhintcgUlNOmOVvDUMlB7PkncmdSFCBZ4o=
+
+Name: res/gK.png
+SHA-256-Digest: L7/iAJWiyrJlwSDRfJPtQ2TQlIwnQF+8oE4AnG7C8CU=
+
+Name: res/gL.xml
+SHA-256-Digest: rDD3R4ygLr9DnP4U8nRCSzU9m/f+kwR7ikpckAdgyow=
+
+Name: res/gR.xml
+SHA-256-Digest: CMXk7pTVozyol3XxbgJ2lUZqoCqjv0+6dMIXo8gB+DE=
+
+Name: res/gZ.9.png
+SHA-256-Digest: aoglcMM9FncWpotVo1GuHYbNVotwHFbBdelA6UA3lAs=
+
+Name: res/gZ.xml
+SHA-256-Digest: zuNyV+tnNYvq9ztLyMAo3XuuMlY60VzlfP/7fUVucPA=
+
+Name: res/gZ1.xml
+SHA-256-Digest: lU/gPZ+iSNU4Nk5jf+lRQtq2IEQMxdFgymyyhHXmAeY=
+
+Name: res/gb.xml
+SHA-256-Digest: 7UW2d19fR/KZ6zgBS8QzgLcw5Ukc7y6bxkDe2gYJCiM=
+
+Name: res/gc.xml
+SHA-256-Digest: wRo3XZcAB82bSeNDJjrwioURwBxnXgE+EY0AOsmFsNs=
+
+Name: res/gj.9.png
+SHA-256-Digest: 3LGM/WrL1x5Uaitr70P00Njhnb9NtsVkFLYQHET4tvc=
+
+Name: res/gt.9.png
+SHA-256-Digest: 4d6M3JwChFP8QHgrNOjZavxWlGvRuPwnqXQ8gWk3UmM=
+
+Name: res/gv.png
+SHA-256-Digest: yA44xVTO9yG6PWJSG0bpV3XfozZzakXPDk+NZNYfmAg=
+
+Name: res/h4.xml
+SHA-256-Digest: /hwWsdZofElRsKxRzhxHtHwavo5yHfYehU9BNrYKAKA=
+
+Name: res/h7.9.png
+SHA-256-Digest: q1qmcC3eFk7zmzez8e8hxqREBolHG6oKAuhNeawrdNs=
+
+Name: res/hD.xml
+SHA-256-Digest: mzvbPlHz2PE5lUR7PvB8Ue0ff8W0a6Sbpttb5WVcAlk=
+
+Name: res/hE.png
+SHA-256-Digest: X5HxidnqL/hF0dsdsPu0TXpOoZKIZF6HVuyB01nv2iA=
+
+Name: res/hG.xml
+SHA-256-Digest: o8+rae9cwESr1OW9pxdhVwQlr8+jZ8kDHgnVUeARGVU=
+
+Name: res/hH.png
+SHA-256-Digest: fGoAvDsM7UIZmEUzK1R6bHIQ6C5QpW3zSMUIu0fhiYM=
+
+Name: res/hP.9.png
+SHA-256-Digest: 0UkBjMWIitv5fbfr/SY91H2fuWyb8+XkCGl9ug6pMIA=
+
+Name: res/hP.xml
+SHA-256-Digest: Wfw54fZq4qZCYAsd4FaPOzNc8R5jaPG0NuoGO0oVE/g=
+
+Name: res/hP1.xml
+SHA-256-Digest: 0oin44h+G8NyrQZrwDYWaOtI+hr2cWboqfXVds4y8qU=
+
+Name: res/hZ.9.png
+SHA-256-Digest: RCS3zaJUq49+WpXv4fsm1vD/QAx+j0Q7zuQ4PXSh0sE=
+
+Name: res/hh.9.png
+SHA-256-Digest: VgNwO+zQL7GURQAi8FCEGOLOYWo7QXsiQ8U1NL8x/Xg=
+
+Name: res/hk.png
+SHA-256-Digest: I7P+rKI1wTZ21g18oCh5cToQp+8LwjRgugByVxhIle8=
+
+Name: res/hq.xml
+SHA-256-Digest: nzUEjk1kX9cyTXBb+xBHj8oJH85vClKEKmBDFO6D1oQ=
+
+Name: res/hq1.xml
+SHA-256-Digest: z23kw3fwDDEQQ1rLuC1pIq4qmPx5VdN1lMhLUhrLp7Q=
+
+Name: res/hv.png
+SHA-256-Digest: 904vXFREsPeTYvvyrmHzRdC/+1yFVf064fIe1lNCXCE=
+
+Name: res/i0.png
+SHA-256-Digest: +5q2MMBPFSVjCaHqzf6Xphkw4/A9RUMIolB5zFY/O78=
+
+Name: res/i6.9.png
+SHA-256-Digest: S6jZLJr02Tws4b6OymohGU6ldnCOxGkRowXkIKBtvLU=
+
+Name: res/iG.png
+SHA-256-Digest: ttF+5WMpg+cVTkCi7iUPq9fgKjnmp2wLYyIrT2Gsdr0=
+
+Name: res/iO.png
+SHA-256-Digest: mV106r14DlWm/SooDNFe20t/wRrgTSKJJjyjD6Tkl2g=
+
+Name: res/iQ.png
+SHA-256-Digest: 4By7vJZtZvCalXoBzJ4C6H0EDKBZsAmu2o9BjysNTBE=
+
+Name: res/iQ.xml
+SHA-256-Digest: YDACns6+IYQ7g7y4sorSgNO9+4Ei3MPq2nk1yJIVN8Q=
+
+Name: res/iR.9.png
+SHA-256-Digest: JMwKAWY5QFHreFRLTLNB/8EdIdex+lgXj00j4kR5bZk=
+
+Name: res/iV.png
+SHA-256-Digest: zd9rZc3RE6Ot7/JCGU7am0Hl/J0QyI8ka9B4aJF0amI=
+
+Name: res/iW.png
+SHA-256-Digest: CNz1r7ZEbT3RbzazlYNnc0aVYVhd8DDOvRUl6pKoCls=
+
+Name: res/ii.xml
+SHA-256-Digest: i/xhYIo8MyZoGRmB8zc7O5JNnaNyQuuoyVy5RSDZTQg=
+
+Name: res/io.9.png
+SHA-256-Digest: XK25bgy6/zlGE5KTnf8JpfONRzqbzDQ0Alzc5hrCqkE=
+
+Name: res/ip.xml
+SHA-256-Digest: 8phi1XH2bSbOnlZWacIuJumGQAHAfZU6oN4oVfstllY=
+
+Name: res/j3.xml
+SHA-256-Digest: bL/ve6fGXOSYNr+Zwx5Zfy85BupjmSD5yPqtT5D1oCg=
+
+Name: res/j4.png
+SHA-256-Digest: PSFxYzJjWwRemBa+d1Qr1Wvjnq/4rSnTZFxVO67hxPs=
+
+Name: res/jS.9.png
+SHA-256-Digest: WcVqjrbM5WPnz5osrFHxWJMQSXBgs6psU03nKJdwC7s=
+
+Name: res/jS1.9.png
+SHA-256-Digest: PQ3o4/om1u/2mf/aTtFUJlwH3q2zL6/4lG4dawoSRH8=
+
+Name: res/je.9.png
+SHA-256-Digest: qkYOEIWrVQGtqq99Thr/zixMLMFrMqbNqPkq/kHOfaI=
+
+Name: res/jq.png
+SHA-256-Digest: jE+0G6YIpN2osRveR8XKpN9nkI3EOpDYikpDVMo7vUQ=
+
+Name: res/jy.xml
+SHA-256-Digest: h5aA2//d4jIBbEobtBDGFbmt3a6zDnQA+L3uVFBgFFk=
+
+Name: res/k1.xml
+SHA-256-Digest: orio+Y9ph8RnP+uUs0HSEi1vwWs6pqPU7+Q8Q0AV+n4=
+
+Name: res/k8.xml
+SHA-256-Digest: GDYYTjThQdIRcLnJnQ+ziPKZceSKz+CWaBQbwesHbxY=
+
+Name: res/kE.xml
+SHA-256-Digest: WrLDwrTEx0qZp3JwR5hz076nau25OrHdPF5MzLIialk=
+
+Name: res/kF.xml
+SHA-256-Digest: 8xJkflwZnryjkLldaO3dJmafjrgvY/YELZ4mfIJecJc=
+
+Name: res/kJ.9.png
+SHA-256-Digest: +m8t8ZR76OBYAy4mGJHaQn/Q1FptpH6jF5Kjsucqfpg=
+
+Name: res/k_.xml
+SHA-256-Digest: NOQEJUeocYT+rn8xQo8MzkYaFH5pZTOyKH9ksyIv4hM=
+
+Name: res/ke.png
+SHA-256-Digest: PAxOI2K/j7hLU7SmYMrqZQr8Vdl7wxWw54nXaAQ4dkU=
+
+Name: res/kf.png
+SHA-256-Digest: pXJ7teaQlz5zkqE92+tSeF/X3LXsyKMj2oKCeGJK5Ds=
+
+Name: res/kj.xml
+SHA-256-Digest: rT1XFXsPqTxjobccca2T8UfRDhFLWkkOLaWwioa87c8=
+
+Name: res/km.png
+SHA-256-Digest: mPizZuc1UarrdfxeJ1w1HbQzY34EW+dpYwTQbGDnuVE=
+
+Name: res/kn.xml
+SHA-256-Digest: +kKKQC7YeLWoWRMlf5z5Un/0BAG8eWcvl0NgZEjGDqo=
+
+Name: res/kp.png
+SHA-256-Digest: YEaKcdQth9RyJ2RfuftJe+d1V/nJY1q5yNAtqxrTFaM=
+
+Name: res/l6.png
+SHA-256-Digest: kQNv+S9Ulp+KOkBwn18UhQLh2qQs38/vWrku0EfkJcQ=
+
+Name: res/lN.xml
+SHA-256-Digest: zUznUuBtjr1o4iu5Df/Od8/L+Cb+YQm85WDHg14+SCA=
+
+Name: res/lP.9.png
+SHA-256-Digest: KCvU3ykYr7krKLqWNjD3baXFUF5m4inJ65hEElNc+eE=
+
+Name: res/lP.xml
+SHA-256-Digest: H+atoaqb3pHarYQ/kkWyA4S3NkZzX6GLz7nlAo5GPw4=
+
+Name: res/lR.xml
+SHA-256-Digest: XOBrLZS1ugTCWayF6mVWkTGSzf8+fDWbCtepEsipJ+A=
+
+Name: res/lX.png
+SHA-256-Digest: Y/871xPTCtUejLDys+Wv6lOEyKmCxr2lx6RkaVYTGUU=
+
+Name: res/lp.xml
+SHA-256-Digest: aimCIjiEMRMJxwSvFcDOMdBSPbv9G53htAHP8h9oseM=
+
+Name: res/ls.xml
+SHA-256-Digest: Q4tuFQOMwFyUjq1inXVX2wGLf69c5TpXK9CRk1VCfIc=
+
+Name: res/ly.png
+SHA-256-Digest: rrL+wtLArisyMqHR1ezau0XEWxvBsLaizEKbtXtkYjQ=
+
+Name: res/m0.png
+SHA-256-Digest: atw/xjQc0I0fSDPRcrLA0S/my+PEUAhmTufzrBLpIZA=
+
+Name: res/m3.png
+SHA-256-Digest: SwrnPdjkPMaJZaqM2+VAopH71YMMQHMGFYSke91wrOE=
+
+Name: res/mD.xml
+SHA-256-Digest: a8zKIy6S3yqX9cjNbrq+cf7WgchTK5/nWbfppK1ww1U=
+
+Name: res/mG.png
+SHA-256-Digest: /xn9Ougvrc2Tsx1EG0cYKmRCrh2WzCZfCPvon7o97MI=
+
+Name: res/mQ.xml
+SHA-256-Digest: UynEpib8WlbFs7vIFKImZo6P05KnDoN/rD8Y0z1e+3U=
+
+Name: res/mY.xml
+SHA-256-Digest: kwkze18OFeg0TXdw+PZw7DJEALkK65K1A6k1EUtAcDc=
+
+Name: res/ma.png
+SHA-256-Digest: yhV5mWqTeif8IkG9wRo+0604NMiX/tTVXDH3v2phhyc=
+
+Name: res/mm.9.png
+SHA-256-Digest: jZomT77lydUhMKhGgB+G2CJGVawn0T8tceVT3Xxiy3U=
+
+Name: res/n0.png
+SHA-256-Digest: 3ZbObw3xQRLi9vsfQlK3v0zcOWcdxjRtbM5VQD0WY+c=
+
+Name: res/nC.9.png
+SHA-256-Digest: lMpuRaNdfMZZJ8KPPimvG8N6xYiz//9Io3Tx8QwKLo4=
+
+Name: res/nI.9.png
+SHA-256-Digest: mCy9jp27FJcWlR1hMhZhR4Zay+eyDqAJ7mYki5c5w7M=
+
+Name: res/nJ.xml
+SHA-256-Digest: AM5tTqIx19KbE55r8hBBmjH41cgV3sdl5d4UGvcrU3E=
+
+Name: res/nP.xml
+SHA-256-Digest: UoEJepsZtQisJavAeJtG8fmReUe5pHobXmHUcwdqnZc=
+
+Name: res/nT.xml
+SHA-256-Digest: 4JNsHT9hAqof+1aHDW+t/XT/t+jI5PXvj5jU/XUDWfY=
+
+Name: res/nf.png
+SHA-256-Digest: XAZjHpXnRUpVPTObUa94SCgQPJ0YgBHhu6NbiYJhmxw=
+
+Name: res/ni.png
+SHA-256-Digest: KRRMa4YMKFZyIq0kMLqDnlbkR1KGdgLmMZ3XyTzDLXU=
+
+Name: res/nn.xml
+SHA-256-Digest: I7IUe1nehdGZqjQWmGvIpZHE9Vw5F1/RAfSUGvXrET4=
+
+Name: res/nv.png
+SHA-256-Digest: HbRQKoXxWlmSVZF2yn22nW9k5IYSWeRIt6NME8i7DSY=
+
+Name: res/nz.xml
+SHA-256-Digest: zHPAsredhT7+csaDFVKrz7wI1LaG/mj5Ckn/Mxi7P5s=
+
+Name: res/o4.png
+SHA-256-Digest: RorUso65bBQSZWbyuhBJUhmsiYtSu53TxfzyYeXQB1w=
+
+Name: res/o9.9.png
+SHA-256-Digest: xN70i+wsu8UBAw9Derk4SWbkIR1Q9mtvGw0RTzo8UA4=
+
+Name: res/o9.xml
+SHA-256-Digest: zOpKOkCBJNljJflS3mHiglqAzcxJTwMd+VSZvnPG1kc=
+
+Name: res/oC.png
+SHA-256-Digest: BssPwfqHylIZHeDoy4+5FXTAVS7ODPAT+VX1jOBrRgY=
+
+Name: res/oO.9.png
+SHA-256-Digest: PQuNWqJ+rAqVS//zn6mTSAlVLIudXHoZXmh3Uy+Duss=
+
+Name: res/oP.xml
+SHA-256-Digest: IphE7KLpvjpXLzDf+WCPOP1quOU/6rktADMi4kgrhpw=
+
+Name: res/oZ.xml
+SHA-256-Digest: ZOp4oSsFKyvNsCrbrsVM958XVRIJBoiY2oyHVcRnSCk=
+
+Name: res/o_.9.png
+SHA-256-Digest: NeDBpkAPpqDg2Eyj3rkLlrUg4ONjjxUAP/9ALll9pNU=
+
+Name: res/o_.png
+SHA-256-Digest: a1VUR0HebYM+WOO1lN52i0Q7KXq6Ff+6NGszN/3G7/g=
+
+Name: res/oi.xml
+SHA-256-Digest: fGtUGGxUCK3clZq5s5oUXm8PYAUw9D91cUfpEgvFvNc=
+
+Name: res/op.9.png
+SHA-256-Digest: WAQabzuYIT9miCon49clywXPSaVbAooj5s3EEClaqEc=
+
+Name: res/p5.png
+SHA-256-Digest: cteYHbwJAbYkNJ7HUPSebexHtsHxqDj8A/pp4+mOBRs=
+
+Name: res/p6.xml
+SHA-256-Digest: gh1m6nDud6pcGYClteCmL1iRYbH6kwKTd8jK6iEvkqM=
+
+Name: res/p7.xml
+SHA-256-Digest: Vf0+7W7+w0DEpbROFWP9eh7mfeFpcUiH1eBr+RI0MPU=
+
+Name: res/pI.xml
+SHA-256-Digest: reCqf+ssG7k+ojwD0WYA4C0E2Xw02UUYeMVvOlGcxSU=
+
+Name: res/pJ.xml
+SHA-256-Digest: s4vMkUnwYj4cgduq5bNvG5U4YN8jcs+cZC54Geo3VQU=
+
+Name: res/pU.xml
+SHA-256-Digest: jxSzvZ2njEriNB2vgHwxE2ddtT7r4teuGjsNMz3aS70=
+
+Name: res/pW.png
+SHA-256-Digest: fU0ZAous+cJvXu0y2mbeZjWQar59FA3PIfmb+nfxrcA=
+
+Name: res/pY.png
+SHA-256-Digest: comdJbPREOxyXJIQlwzV3MQCgF/npLS+fAUpq/6i7RY=
+
+Name: res/pk.png
+SHA-256-Digest: VkrnWSCHxisUz19xwVW1N0b/CxXRPc7QDiLMgXZ+gx4=
+
+Name: res/pm.xml
+SHA-256-Digest: VSiMo8edc2YlyJ/74Zc0iye7x8w5lawCNOzaO8EOouA=
+
+Name: res/pn.png
+SHA-256-Digest: AFr2N9TxOu3eXtDBsFxKdvoNVAdjZWI7L4fXXv88MuI=
+
+Name: res/pq.xml
+SHA-256-Digest: evk38ITm7O5HYVFbMRXqCO8Mv1D1AYhZ80sU9ADJrqo=
+
+Name: res/ps.9.png
+SHA-256-Digest: pO2yppPYxVpyQeTpaNVsr5ARLyr/U6wzNtMdddx4JI4=
+
+Name: res/py.9.png
+SHA-256-Digest: V5ZrrZLQIZQ2ErvsYrjxRsVPoU22avbk3unxGP/WyaM=
+
+Name: res/qD.9.png
+SHA-256-Digest: nXF+UhFbEQ2XlG8QtmpaeJw0fX30i+/pjWFrjoZnR8I=
+
+Name: res/qG.png
+SHA-256-Digest: 3tBx7gJvuJUiBGfn5H7iONvskYX070Z9XrTls7oOabw=
+
+Name: res/qQ.xml
+SHA-256-Digest: bOz/3m9+2cTEAbdX1jUx1Mh3+DOsNzwj2C+KH8Lhxcc=
+
+Name: res/qj.xml
+SHA-256-Digest: g5PGFaUOhf4k2dhtlSvVVxzd15HZwYVQ+VQ8inwzSTY=
+
+Name: res/qp.png
+SHA-256-Digest: esME+NF4/6BMMVI9Pzoz6BomytfxAoAYJfjS7WWTlPo=
+
+Name: res/qx.xml
+SHA-256-Digest: PIaBQWScABqaZAf/tjolWuHmsQtkWYZRgBzuSFZDtiI=
+
+Name: res/qz.xml
+SHA-256-Digest: b37nCf0/oDVs07FwNLCPDy+YarvfWFKddccbJM9Qkks=
+
+Name: res/rW.xml
+SHA-256-Digest: eyMDxRHm6xM5bhVy2lMGMC6Cj/zLu4rD3cYGg8tbj2E=
+
+Name: res/rY.xml
+SHA-256-Digest: a7M+a3OKAHsSi4DmUuB9L7MgVejiHnH0TcPdrK4DaCg=
+
+Name: res/rj.9.png
+SHA-256-Digest: 1pBtpYAP5gj09a6EY/0IwuGHfb9B9x0+mZDLmJqtxH4=
+
+Name: res/rs.xml
+SHA-256-Digest: QrM1lHLTqo9zdCQ5nIJWeBeesYd1wxL3petQ5LFKQ1A=
+
+Name: res/rx.xml
+SHA-256-Digest: SKsFy0QlaBaW67q+DozDbuCPCyWcLDN1hDhR6gkbWAM=
+
+Name: res/rz.xml
+SHA-256-Digest: OzDIP1R4lEe9fHIJTFk8QrVqB0O2834J6d1+yJd9baw=
+
+Name: res/s0.png
+SHA-256-Digest: q3rr/PR2A3pE6XpoI6Z5LgpcNbDz9RC5oMyrXJBKjC0=
+
+Name: res/s1.xml
+SHA-256-Digest: OcMII/quBi6Ta4CE3WAC4xXy53y8SBokXJUZRQ+qIjo=
+
+Name: res/s3.9.png
+SHA-256-Digest: WNh8iwrR1U/5T32YarUg0ZIdr1ucWiRdL95x2rvPKys=
+
+Name: res/s4.png
+SHA-256-Digest: 1eXEOpJvzeOHckSW+ACyXe+a9z+xaM2pinDRyuMYSmo=
+
+Name: res/sA.9.png
+SHA-256-Digest: eP6XrXoWy++VZcHXGbJ/V7udKuczEDhJSUizW+coS44=
+
+Name: res/sA.png
+SHA-256-Digest: RN5h9TIJqe0KcHPMLOniladJYNdeZ0QYGNFGEY3PnPY=
+
+Name: res/sA.xml
+SHA-256-Digest: NZT6jSmCsguU2fL8uwkdC8nd6nlsSm1/TmCQB7I0QpA=
+
+Name: res/sT.xml
+SHA-256-Digest: UsnGzG/Uaz9+lUPLufWclQ6lJIaK6zkPUEzT+vSSaOc=
+
+Name: res/sY.xml
+SHA-256-Digest: wXCe2GBIhxJL0x/VPpM85833NadT0Uc+ZYSB7pmNXAs=
+
+Name: res/sc.png
+SHA-256-Digest: sbHiu+HDH7gnETmUCRtay7unqcLokIk7PDrGNiYtL6Q=
+
+Name: res/sg.9.png
+SHA-256-Digest: hmScwoMSCNPloImOa6Fh0DDzYy+zLOAKDXjTdhteQE4=
+
+Name: res/sn.xml
+SHA-256-Digest: I7FZpL9VLPoTOSGXv3/VGfoUGr/q/2BxI62JbVj0I28=
+
+Name: res/sy.png
+SHA-256-Digest: ptgAycp9uxhYyAo28Wdf+zRX7+dYqz6MDqxHAT6zBFw=
+
+Name: res/t5.xml
+SHA-256-Digest: yd64FsOF0AbecwsbGs37/yanuvt1AAslf0NmgSsyQtk=
+
+Name: res/t8.xml
+SHA-256-Digest: AoZvAJvTnyskwnQMBFrHvjIOnbbC1Ute5qSTy7v2U0U=
+
+Name: res/t81.xml
+SHA-256-Digest: qbRwrH2vuTNVgkEsmoyACxeFDl1HAw5OX9+QjPhVRLE=
+
+Name: res/tG.png
+SHA-256-Digest: uIRo51uH7XkQ6z362qocQa+gVNAjiWt1SC5LPqS8QWo=
+
+Name: res/tL.xml
+SHA-256-Digest: R0cyV/uTMy1W5r2g7we+W16J99IRy50H0TDoreTz6xA=
+
+Name: res/tS.png
+SHA-256-Digest: 94aujbwAE+U5j6QKpKDDrKPS3tHrsAsVfLJLeotsf8A=
+
+Name: res/tU.9.png
+SHA-256-Digest: oYX08RGCq9wlF6CbVlpLi5VspcisfGVxk9hygk9lKQE=
+
+Name: res/tZ.9.png
+SHA-256-Digest: E84rdvt2/1v5JPozgr7NIf4TJI5dcohfkeOtzs84Els=
+
+Name: res/tm.png
+SHA-256-Digest: nzcrAik0QokmIbiRsJkYhKmQMyN4kvz8KyTQSza/AFY=
+
+Name: res/to.xml
+SHA-256-Digest: zwo6H6WHzmf+7NOgYh3wpU0bLd57zVa04d8KpNzb2WY=
+
+Name: res/tr.9.png
+SHA-256-Digest: RB69PuaY/IPdvY6Kr3gSwVuaAjnBxB+1AXNW6bk5LBA=
+
+Name: res/tv.xml
+SHA-256-Digest: acUvca+tROyjHovsfnBB6IoNSsXDgvvH+ZbCdrtJ7n0=
+
+Name: res/u0.xml
+SHA-256-Digest: tSGASVl81n5tuO1VziwnnOvRdCZbC08yw3KGBFKpxQk=
+
+Name: res/u01.xml
+SHA-256-Digest: ObdcGhkrLaYSgAlHpGSpmnZBCYm/FDQ8k3+8R4va/EY=
+
+Name: res/u2.xml
+SHA-256-Digest: 26Q/HMARa3/22WX+XrrG9pGFQvj0Xsuvzf8N/i1YmW8=
+
+Name: res/uJ.xml
+SHA-256-Digest: a6iyjcDS1NDZlokOmuYyBp1iF7hDGrvnGluFcWBUsOQ=
+
+Name: res/uJ1.xml
+SHA-256-Digest: 84Xw2px6yRDTyUvxcpn2Dj1pz9+RLbMIjM7knFLvh50=
+
+Name: res/uL.9.png
+SHA-256-Digest: fSR1qC6c2ScHNRvCFPVlas73FxEC8Sy43yP+X1KQB98=
+
+Name: res/uO.xml
+SHA-256-Digest: u/zl9803L1an6FUty6pxmUDbeLPCNxu7eVycL9LO/Hs=
+
+Name: res/uR.png
+SHA-256-Digest: QFxpUsnqbEKPhuYfIsMIqjyYviKzfwUTDuy79hOIqGA=
+
+Name: res/uh.png
+SHA-256-Digest: ++UUeHQF3R/HWpMieZqJGJnNyojeP4EvxFNXLTMHEb0=
+
+Name: res/uj.9.png
+SHA-256-Digest: RMkQN7yTi0NvsiMuunYBMlv60XNmsiHvwt8puofDvMs=
+
+Name: res/up.xml
+SHA-256-Digest: rCL1oyJUZofWp/HswzBIAkbjPJN9AgeQ0wyqlk1djXw=
+
+Name: res/us.9.png
+SHA-256-Digest: C6CtliSNfqMdG6cVZz7ZkYgixC5d5X8rlKoOg56neHU=
+
+Name: res/ut.9.png
+SHA-256-Digest: OY+LCeN1RV7C37AFvzZP+vfgc6eljkotZ6PDRmk4eWs=
+
+Name: res/uu.9.png
+SHA-256-Digest: A5W74bnGqEmOCpkZmReX+eKLzCpakfkUbgbE/Dq7glg=
+
+Name: res/v0.xml
+SHA-256-Digest: Mj8O0KIMDISPNJm6vLInZ8BT4L8aQW4noaEQihn0oGQ=
+
+Name: res/v2.png
+SHA-256-Digest: V8zTnKT9MT9oLFcHCY6XAHg5wxDY7W/EPOsck2m0dZI=
+
+Name: res/v4.9.png
+SHA-256-Digest: 3x2B3orVHd2hVQTy1lDgC4eIgqepk3qwOe5BaUNnsxU=
+
+Name: res/vG.xml
+SHA-256-Digest: WybT5P5i8dlzUDtVhbnWVnsonfT341MpqycoRGy4RE0=
+
+Name: res/vI.xml
+SHA-256-Digest: eR7Nmg2eJCN+IYel+LkEQ3VGKktTh4UL+spE5kGoVto=
+
+Name: res/vJ.xml
+SHA-256-Digest: HPVToiJJ0e5FBX7cEs8RN5eQuZQQ8PWErm/JXU2OOCw=
+
+Name: res/vL.9.png
+SHA-256-Digest: iJF/Ed3DFFXUw+nUfPXolEt1Mj6bZDWEhvfEdWFa0mQ=
+
+Name: res/vZ.xml
+SHA-256-Digest: aQcUQzHvelQPWHbOcdAz6bsVJWdPopczHMWEfaQYAeE=
+
+Name: res/va.png
+SHA-256-Digest: Hr/ntl14uGGWpZI2OP/qp6ZvfY6fFW1qv8hNtg7jI/M=
+
+Name: res/vm.xml
+SHA-256-Digest: gH421Vn6Dgb2drq7v9dW2wZZCt6JBpAoy27qzZFfSrs=
+
+Name: res/vo.png
+SHA-256-Digest: lLJnER9x2XkQE9NbEFNtbJCVDCWMH9uVWujGa5p1+rE=
+
+Name: res/vq.png
+SHA-256-Digest: pxUEexysJCsuosiMItOW/BNpURKNHJEWNgXk1G2DSMw=
+
+Name: res/vq.xml
+SHA-256-Digest: cfxTIjyhUxFNn+Nr9U6VMEW6CL4QezS7o1xDZ7Ek8bo=
+
+Name: res/vx.png
+SHA-256-Digest: B6mFhShdl/BE+7vRk9z7QcZRCF+vEojEMbcQW9eDb4o=
+
+Name: res/vz.9.png
+SHA-256-Digest: J2noqmXS2MtHRGGRkAdQYSXts+I/zs0DNb5+VqEWSyM=
+
+Name: res/w2.9.png
+SHA-256-Digest: zdLIr0oGcIIEt+uBkBV1/rTVCAJHbRx1e9ewwA00i6Q=
+
+Name: res/wL.9.png
+SHA-256-Digest: Fnczj8a7Pt9a5F72PWQNjepEis1aN4FQq1q4yXNpao4=
+
+Name: res/wN.9.png
+SHA-256-Digest: 89kX0D6bRPilfdJq5rkoDf5tOwqnusUjkeIuHqtESUY=
+
+Name: res/wX.xml
+SHA-256-Digest: jggdDhUMX5k7lgKWmKIW0qYU/EzRz/AturZDo9w2TFc=
+
+Name: res/w_.png
+SHA-256-Digest: tRmXhX07KXNRrAoS80/0Onw3EjmYv7fg/NNnb2RVYZ0=
+
+Name: res/wc.png
+SHA-256-Digest: 6/c7Jxb7Ftqnj+A2KjSo+pWSXbCM56L4mrBC/PI2PIk=
+
+Name: res/we.png
+SHA-256-Digest: 1Nq91/D/C76ECaf2CDWFYndGxlnY08QJQqh4l6FsSU0=
+
+Name: res/wo.png
+SHA-256-Digest: td36+orLq5g7ti9lKjsaGeNRutgISmbkNdizin2X4to=
+
+Name: res/wo.xml
+SHA-256-Digest: oMVV7Iqtoi4Ijcem9otiEVk2g36P+J4G9FG8zhi2dTo=
+
+Name: res/x3.9.png
+SHA-256-Digest: MU/akWxWMAEIl/024QQgSW/eVlDhadYJrjkIZvHPnlg=
+
+Name: res/x3.xml
+SHA-256-Digest: RlsR2cNH/ouMUrkFUA1YezqHA8anrQQ8agLyU9R3nyM=
+
+Name: res/xN.xml
+SHA-256-Digest: HMINwKH1+CNBMxDRfPduDaP9hWNfxcnuRcAB72AvW5Y=
+
+Name: res/xR.9.png
+SHA-256-Digest: 1E7IrsHDLrRgk8W5CFawM36QRR0RwXQTKyMwpy79Uj4=
+
+Name: res/xa.9.png
+SHA-256-Digest: Qq/IjmwORChdawoFmh4tWSYG0FGFsfWI365Xd+wZqeg=
+
+Name: res/xj.xml
+SHA-256-Digest: 4M6pgGtAgO2PCGNM4vmS/qXSpgQT4y0qouR/apHH5Fg=
+
+Name: res/xk.xml
+SHA-256-Digest: 7P0reL7qfWEHYGOAeYNcxmKtCzNleXkbtulsDXYrMO0=
+
+Name: res/xp.xml
+SHA-256-Digest: /wxaG35U62tINX55q8lQWAiOQyxYYTrLnJ9AI1haKOI=
+
+Name: res/xx.png
+SHA-256-Digest: a+pkKWeSZ2lylftQpi/zY11jv7p1Sb7HL+inxF1B6Jc=
+
+Name: res/y-.xml
+SHA-256-Digest: gyNnkro59cQqIpqFAfgvP3hzSWa9A+pEQlPHANSzwdE=
+
+Name: res/y4.xml
+SHA-256-Digest: Xnhsz4VJZhQki9OhNRWfRapb3ZHZgoM2r/ETljxh9nY=
+
+Name: res/y6.xml
+SHA-256-Digest: ZBgCIIXcUq1o07hGFPvZO80/neqN7GbgZn0/vNgVbBE=
+
+Name: res/y8.xml
+SHA-256-Digest: I2W541JQcZqXtzdOPRVozfkJK+yEZA7vvCCXi2KfZl8=
+
+Name: res/yH.9.png
+SHA-256-Digest: n1JX502WrhvijjJVvj8g2/tLO4V5iYGiUVs5QJhvpRg=
+
+Name: res/yI.xml
+SHA-256-Digest: b6mn9L5dE354Dyrb5OozDNi+V3Lo88/hb1vOKh44MxI=
+
+Name: res/yP.png
+SHA-256-Digest: vSBmCXA2ppcBodxtbqBN66U2bYRAbg4cTTBfBnPsHms=
+
+Name: res/yV.xml
+SHA-256-Digest: FWMdnbtrZcPvBU88kzqk5Lf0ifO6pMvsMBkvCtlBKR4=
+
+Name: res/yY.9.png
+SHA-256-Digest: JAadyijeLuRr5HjIH/e9l3d/psNgb4zAjoMorAjGnfE=
+
+Name: res/yY.xml
+SHA-256-Digest: GPa0Y2GgKY/G91BJxQUoIrTnTG0Q96m/iOHWI7R1Jbw=
+
+Name: res/yg.9.png
+SHA-256-Digest: ArRY6Ps1HdM1o/JQyqJFYOF3Hd4LB0/ALJZ5bbizeLU=
+
+Name: res/ym.xml
+SHA-256-Digest: GXv+pzjq2ZsM/kzYuV7GiBuiHOmCGxqkCRcZLhg6Z1g=
+
+Name: res/yn.png
+SHA-256-Digest: f4YrSO7QVC1lSmtSxUsdA7Ekd9XU5qZP3x9VnCGlawg=
+
+Name: res/ys.png
+SHA-256-Digest: E0RtOPuFO12bAmmRwEspw0xJrZmlPloplG9a/r1AZfk=
+
+Name: res/z-.9.png
+SHA-256-Digest: uxQm1BnumCR1dbsj/FBNwlX+1eV+s88sj2I/mP1rpVI=
+
+Name: res/z9.9.png
+SHA-256-Digest: HSatBZUQDwsjDhyX/txtDssKOBP34/Sg79rzmrMV7mY=
+
+Name: res/zE.png
+SHA-256-Digest: 5QtjamV0mxPTAYFh9U3+J/9TPajgVookP947r5Ul5QE=
+
+Name: res/zO.png
+SHA-256-Digest: /MeekIqsogVn+uIqkjFyoQhr+bTe8Sup1/trAklpJBA=
+
+Name: res/zQ.xml
+SHA-256-Digest: dhCaWjuNnPVLJ6RHOO/z3N7Q7M5y/jKa5DS20wR1EB8=
+
+Name: res/zV.9.png
+SHA-256-Digest: hWpJFQLYmckZMFNpD9BetIwdJYcREZR4rTV41MWo3DQ=
+
+Name: res/zZ.xml
+SHA-256-Digest: a4AS5Nc6BQ8It1hERdjT7K9kMS/tk+Ye8W53nlLSXf4=
+
+Name: res/zq.xml
+SHA-256-Digest: 6KbQNbbkDOOPQ52nTgYHFSn4a9SJlpDY7zwdme6R/ZY=
+
+Name: res/zw.9.png
+SHA-256-Digest: 95mVKri9sIWcQ7q5Y11H9vxN+20Uh/XBdZdjnjpfev0=
+
+Name: resources.arsc
+SHA-256-Digest: VLuH8iU+//n9xVbW33keYce9iPJnD3Zz7FY6DfqMoQc=
+
+Name: steamworks4j-natives.jar
+SHA-256-Digest: 7IPGSxFaVug0VO5ZQs/1uuW8eC0RIlhu1opLwFFAhGs=
+
+Name: transport-api.properties
+SHA-256-Digest: rg9AddD1sd6fAR+GAu81u8Hzm/wJMfHnm9vKhV/4Fn4=
+
+Name: transport-backend-cct.properties
+SHA-256-Digest: NM8HJ/q1K2M3iLWKgyd3AS4+92TyvfApAHZYjLMH5yY=
+
+Name: transport-runtime.properties
+SHA-256-Digest: PvhlN0BAcu5T2ZrSqkg0I5Zu9Y7xMJjvgURZZZFbIo8=
+
+Name: universal_request_store.proto
+SHA-256-Digest: 7kmLW0Q7mOWYwLewiFEt4gPXHtOWQlGAL36wKECaD5U=
+
+Name: webview_configuration_store.proto
+SHA-256-Digest: jZeneZDGls9zRQFA4vLMrgE8w0ZH8EYi2iuYpr3+giU=
+
